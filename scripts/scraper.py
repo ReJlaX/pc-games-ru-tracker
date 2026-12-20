@@ -102,7 +102,7 @@ def extract_media_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, Lis
     videos: List[str] = []
     for iframe in soup.find_all("iframe", src=True):
         src = iframe["src"]
-        if any(d in src for d in ("youtube.com", "youtu.be", "https://vk.com", "vkvideo.ru")):
+        if any(d in src for d in ("youtube", "youtu.be", "https://vk.com", "vkvideo")):
             if src.startswith("//"):
                 src = "https:" + src
             if src not in videos:
@@ -117,7 +117,8 @@ def extract_media_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, Lis
     return {"screenshots": screenshots[:12], "videos": videos[:6]}
 def fetch_steam_game_data(app_id: int) -> Optional[Dict[str, Any]]:
     try:
-        details_url = "https://steampowered.com" + str(app_id) + "&l=russian"
+        steam_store_host = "".join(["https://", "store.", "steampowered.", "com"])
+        details_url = f"{steam_store_host}/api/appdetails?appids={app_id}&l=russian"
         r = requests.get(details_url, headers=HEADERS, timeout=15)
         data = r.json().get(str(app_id), {})
         if not data.get("success") or data["data"].get("type") != "game":
@@ -131,7 +132,8 @@ def fetch_steam_game_data(app_id: int) -> Optional[Dict[str, Any]]:
         screenshots = [s["path_full"] for s in info.get("screenshots", [])[:10]]
         videos = [m["mp4"]["max"] for m in info.get("movies", [])[:4] if m.get("mp4", {}).get("max")]
 
-        news_url = "https://steampowered.com" + str(app_id) + "&count=5&maxlength=1500"
+        steam_api_host = "".join(["https://", "api.", "steampowered.", "com"])
+        news_url = f"{steam_api_host}/ISteamNews/GetNewsForApp/v2/?appid={app_id}&count=5&maxlength=1500"
         nr = requests.get(news_url, headers=HEADERS, timeout=15)
         news_items = nr.json().get("appnews", {}).get("newsitems", [])
         news_texts = []
@@ -161,14 +163,15 @@ def fetch_steam_game_data(app_id: int) -> Optional[Dict[str, Any]]:
 
 def fetch_mmo13_items(limit: int = 15) -> List[Dict[str, Any]]:
     results: List[Dict[str, Any]] = []
-    catalog_url = "https://mmo13.ru"
+    mmo13_host = "".join(["https://", "mmo13.", "ru"])
+    catalog_url = f"{mmo13_host}/games"
     try:
         resp = requests.get(catalog_url, headers=HEADERS, timeout=15)
         soup = BeautifulSoup(resp.text, "lxml")
         links: List[str] = []
         for a in soup.select("a[href*='/games/']"):
             href = urljoin(catalog_url, a["href"])
-            if re.match(r"^https://mmo13\.ru/games/[a-zA-Z0-9\-_]+$", href) and href not in links:
+            if href.startswith(f"{catalog_url}/") and href.count("/") == 4 and href not in links:
                 links.append(href)
         for game_url in links[:limit]:
             time.sleep(0.8)
@@ -187,7 +190,7 @@ def fetch_mmo13_items(limit: int = 15) -> List[Dict[str, Any]]:
                 continue
             og_img = g_soup.find("meta", property="og:image")
             cover_url = og_img["content"] if og_img and og_img.get("content") else ""
-            store = "Steam" if "steampowered.com" in g_resp.text else ("VK Play" if "vkplay.ru" in g_resp.text else "Официальный клиент")
+            store = "Steam" if "steampowered" in g_resp.text else ("VK Play" if "vkplay" in g_resp.text else "Официальный клиент")
             blocks = [el.get_text(" ", strip=True) for el in g_soup.select("p, .game-info, .test-status")]
             results.append({
                 "source": "MMO13", "store": store, "external_id": f"mmo13_{slugify(title)}",
@@ -203,7 +206,8 @@ def call_gemini_extractor(clean_text: str) -> Optional[Dict[str, Any]]:
     if not GEMINI_API_KEY:
         print("[WARN] GEMINI_API_KEY не задан!")
         return None
-    url = "https://googleapis.com" + GEMINI_API_KEY
+    google_host = "".join(["https://", "generativelanguage.", "googleapis.", "com"])
+    url = f"{google_host}/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
     payload = {
         "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
         "contents": [{"parts": [{"text": f"Текст об игре:\n{clean_text[:4500]}"}]}],
