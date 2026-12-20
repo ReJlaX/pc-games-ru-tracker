@@ -1,0 +1,71 @@
+{
+  "updated_at_msk": "2026-12-20T20:08:11+03:00",
+  "total_games": 5,
+  "games": [
+    {
+      "id": "palworld",
+      "title": "Palworld",
+      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+      "current_stage": "Анонс",
+      "date_start": null,
+      "date_end": null,
+      "store": "Steam",
+      "ru_localization": true,
+      "genre": "Экшены, Приключенческие игры, Инди",
+      "has_conflict": false,
+      "updated_at": "2026-12-20T20:08:11+03:00"
+    },
+    {
+      "id": "the-first-descendant",
+      "title": "The First Descendant",
+      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/defeb6250e6fafc1fec7967914c28b9715d6e639/header.jpg?t=1797403569",
+      "current_stage": "Анонс",
+      "date_start": null,
+      "date_end": null,
+      "store": "Steam",
+      "ru_localization": true,
+      "genre": "Экшены, Приключенческие игры, Ролевые игры",
+      "has_conflict": false,
+      "updated_at": "2026-12-20T20:08:11+03:00"
+    },
+    {
+      "id": "once-human",
+      "title": "Once Human",
+      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/8af850ebf637ea738add68231db67ce451b1fadf/header.jpg?t=1797302355",
+      "current_stage": "Анонс",
+      "date_start": null,
+      "date_end": null,
+      "store": "Steam",
+      "ru_localization": true,
+      "genre": "Экшены, Приключенческие игры, Казуальные игры",
+      "has_conflict": false,
+      "updated_at": "2026-12-20T20:08:11+03:00"
+    },
+    {
+      "id": "marvel-rivals",
+      "title": "Marvel Rivals",
+      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
+      "current_stage": "Анонс",
+      "date_start": null,
+      "date_end": null,
+      "store": "Steam",
+      "ru_localization": true,
+      "genre": "Экшены, Приключенческие игры, Казуальные игры",
+      "has_conflict": false,
+      "updated_at": "2026-12-20T20:08:11+03:00"
+    },
+    {
+      "id": "kritika-zero",
+      "title": "KRITIKA: ZERO",
+      "cover_url": "https://mmo13.ru/download/games/1/535.webp",
+      "current_stage": "Анонс",
+      "date_start": null,
+      "date_end": null,
+      "store": "Steam",
+      "ru_localization": true,
+      "genre": "MMO / Экшен",
+      "has_conflict": false,
+      "updated_at": "2026-12-20T20:08:11+03:00"
+    }
+  ]
+}
