@@ -1,0 +1,48 @@
+{
+  "id": "allods-online",
+  "title": "Allods Online",
+  "cover_url": "https://mmo13.ru/download/games/1/80.webp",
+  "store": "Steam",
+  "ru_localization": false,
+  "genre": "MMO / Экшен",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-20T20:27:18+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "MMO13",
+        "date_start": null,
+        "date_end": null,
+        "region": "РФ",
+        "access_type": "открытый",
+        "wipe_info": "нет данных",
+        "summary": "Игра находится в стадии релиза и распространяется по модели Free-to-Play. Проект представляет собой российскую MMORPG с фэнтезийным сеттингом и противостоянием двух фракций.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://mmo13.ru/images/big/games/1/80.webp?1795174081",
+            "https://mmo13.ru/download/content/201503/image_5517d97524d328.95955394.jpg",
+            "https://mmo13.ru/download/content/201503/image_5517d9755afbe7.79860540.jpg",
+            "https://mmo13.ru/download/content/201503/image_5517d9758e1bf0.73519034.jpg",
+            "https://mmo13.ru/download/content/201503/image_5517d975bb0fe5.09506878.jpg",
+            "https://mmo13.ru/download/content/202611/image_6b002ec2d48b46.68202698.webp",
+            "https://mmo13.ru/download/content/202611/image_6b002ec343bab1.60077480.webp",
+            "https://mmo13.ru/download/content/202611/image_6b002ec39bce92.29864124.webp",
+            "https://mmo13.ru/download/content/202611/image_6b002ec460c746.66420653.webp",
+            "https://mmo13.ru/download/content/202611/image_6b002ec4d60959.86647015.webp",
+            "https://mmo13.ru/download/content/202611/image_6b002ec5922b38.86968228.webp",
+            "https://mmo13.ru/download/content/202611/image_6b002ec5c70c56.87979586.webp"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-20T20:27:18+03:00"
+      }
+    ]
+  }
+}

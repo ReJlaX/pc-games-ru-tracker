@@ -1,0 +1,50 @@
+{
+  "id": "crossout",
+  "title": "Crossout",
+  "cover_url": "https://mmo13.ru/download/games/1/967.webp",
+  "store": "Steam",
+  "ru_localization": false,
+  "genre": "MMO / Экшен",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-20T20:27:18+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "MMO13",
+        "date_start": null,
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "открытый",
+        "wipe_info": "нет данных",
+        "summary": "ММО-экшен с элементами крафтинга и выживания в сеттинге постапокалипсиса от Targem Games и Gaijin Entertainment. Игра находится в стадии релиза с поддержкой PvP и PvE режимов.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://mmo13.ru/images/big/games/1/967.webp?1796989751",
+            "https://mmo13.ru/download/content/201505/image_555d8d902b3fe0.18612226.jpg",
+            "https://mmo13.ru/download/content/201505/image_555d8d905cae84.64413825.jpg",
+            "https://mmo13.ru/download/content/201505/image_555d8d9089bf37.32262906.jpg",
+            "https://mmo13.ru/download/content/201505/image_555d8d90b4a8b3.72215347.jpg",
+            "https://mmo13.ru/download/content/202612/image_6b1be337e1b058.51699196.webp",
+            "https://mmo13.ru/download/content/202612/image_6b1be3383f7dc4.86769847.webp",
+            "https://mmo13.ru/download/content/202612/image_6b1be3388f21c5.28867751.webp",
+            "https://mmo13.ru/download/content/202612/image_6b1be338e87169.06174911.webp",
+            "https://mmo13.ru/download/content/202612/image_6b1be339494cd9.90139720.webp",
+            "https://mmo13.ru/download/content/202612/image_6b1be339a2b011.89217752.webp",
+            "https://mmo13.ru/download/content/202612/image_6b1be339ef66f5.16176160.webp"
+          ],
+          "videos": [
+            "https://www.youtube.com/embed/5_paxIamxO0"
+          ]
+        },
+        "parsed_at": "2026-12-20T20:27:18+03:00"
+      }
+    ]
+  }
+}

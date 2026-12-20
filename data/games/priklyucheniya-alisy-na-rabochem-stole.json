@@ -1,0 +1,44 @@
+{
+  "id": "priklyucheniya-alisy-na-rabochem-stole",
+  "title": "Приключения Алисы на рабочем столе",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/e8c4d4a061f7e137f6d10ca24ff8dd8a41a7e30d/header.jpg?t=1797756621",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Инди, Ролевые игры",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-20T20:27:18+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-20",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "summary": "Игра находится на стадии разработки с запланированным выходом в Steam 20 декабря 2026 года. Для игроков доступна публичная демоверсия с регулярными обновлениями механик.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/fab59e545ae124b10492b08bb1919cc50c8c240c/ss_fab59e545ae124b10492b08bb1919cc50c8c240c.1920x1080.jpg?t=1797756621",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/1c832d205710b9cfe977b64f3d5c371afdc98ef3/ss_1c832d205710b9cfe977b64f3d5c371afdc98ef3.1920x1080.jpg?t=1797756621",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/eb84123732e8dfd83f2ef93b1819b02d7552d310/ss_eb84123732e8dfd83f2ef93b1819b02d7552d310.1920x1080.jpg?t=1797756621",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/5172184f0c6f6f1af7dd75cc48ad1805a3047c98/ss_5172184f0c6f6f1af7dd75cc48ad1805a3047c98.1920x1080.jpg?t=1797756621",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/7287fe6741995283424f0a30bb36eeed0881cca7/ss_7287fe6741995283424f0a30bb36eeed0881cca7.1920x1080.jpg?t=1797756621",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/ae457d0181c22187d85729beecdbfa3fc9e78403/ss_ae457d0181c22187d85729beecdbfa3fc9e78403.1920x1080.jpg?t=1797756621",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/85837191729e7d5aeea479b23859ac004b1f96d9/ss_85837191729e7d5aeea479b23859ac004b1f96d9.1920x1080.jpg?t=1797756621",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/6ad70dca2e0f87a5b6568bd88bfc8021ba6112af/ss_6ad70dca2e0f87a5b6568bd88bfc8021ba6112af.1920x1080.jpg?t=1797756621"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-20T20:27:18+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

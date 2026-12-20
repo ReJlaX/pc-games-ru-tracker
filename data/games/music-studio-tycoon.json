@@ -1,0 +1,46 @@
+{
+  "id": "music-studio-tycoon",
+  "title": "Music Studio Tycoon",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/189094f0388c4fe7e0d6a827e66bce21ba86b8fa/header.jpg?t=1797369498",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Инди, Симуляторы, Стратегии",
+  "current_stage": "Ранний доступ",
+  "has_conflict": false,
+  "updated_at": "2026-12-20T20:27:18+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-21",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "summary": "Игра выйдет в Ранний доступ в Steam 21 декабря 2026 года. Игрок управляет музыкальным лейблом, развивая артистов и принимая бизнес-решения.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/a83deaf872e03b431d4cd3ec9c3cb3e3f1c102fc/ss_a83deaf872e03b431d4cd3ec9c3cb3e3f1c102fc.1920x1080.jpg?t=1797369498",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/b8db57ad99188c2fc9f406c10943d1117af4969c/ss_b8db57ad99188c2fc9f406c10943d1117af4969c.1920x1080.jpg?t=1797369498",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/1eb2efd65ae820030d0a05a7c5130723354b3600/ss_1eb2efd65ae820030d0a05a7c5130723354b3600.1920x1080.jpg?t=1797369498",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/d37d64c8f4aff4e7872d2a3b51a7a59e6cca7f48/ss_d37d64c8f4aff4e7872d2a3b51a7a59e6cca7f48.1920x1080.jpg?t=1797369498",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/572a4526827a1caa89ca2f3ef8a609a8b30631d5/ss_572a4526827a1caa89ca2f3ef8a609a8b30631d5.1920x1080.jpg?t=1797369498",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/df0b20f184066595d66b71e765ae71d584b8b89c/ss_df0b20f184066595d66b71e765ae71d584b8b89c.1920x1080.jpg?t=1797369498",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/893b787ab57c394b3c6dea91e90f35ea0fd1152a/ss_893b787ab57c394b3c6dea91e90f35ea0fd1152a.1920x1080.jpg?t=1797369498",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/fdbdc7e5bd1b2f5db696ea9f26b5fc17a548807f/ss_fdbdc7e5bd1b2f5db696ea9f26b5fc17a548807f.1920x1080.jpg?t=1797369498",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/a2498924f79bb6eb4f67ad875f1cfd9ef8f06dcc/ss_a2498924f79bb6eb4f67ad875f1cfd9ef8f06dcc.1920x1080.jpg?t=1797369498",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/1a7eca2296bedef4ad5fcda12b1928fe45b83111/ss_1a7eca2296bedef4ad5fcda12b1928fe45b83111.1920x1080.jpg?t=1797369498"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-20T20:27:18+03:00"
+      }
+    ],
+    "Релиз": []
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "warframe",
+  "title": "Warframe",
+  "cover_url": "https://mmo13.ru/download/games/1/105.webp",
+  "store": "Steam",
+  "ru_localization": false,
+  "genre": "MMO / Экшен",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-20T20:27:18+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "MMO13",
+        "date_start": null,
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "открытый",
+        "wipe_info": "нет данных",
+        "summary": "Игра находится в стадии релиза и регулярно получает ежемесячные обновления с новым контентом.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://mmo13.ru/images/big/games/1/105.webp?1797075981",
+            "https://mmo13.ru/download/content/201505/image_555bd90b6f25f8.89088368.jpg",
+            "https://mmo13.ru/download/content/201505/image_555bd90d1e6604.80971811.jpg",
+            "https://mmo13.ru/download/content/201505/image_555bd90ebf5df8.11248547.jpg",
+            "https://mmo13.ru/download/content/201505/image_555bd910d466d0.39745349.jpg",
+            "https://mmo13.ru/download/content/202612/image_6b1d340d5236f7.57098434.webp",
+            "https://mmo13.ru/download/content/202612/image_6b1d340dbd5b86.16513527.webp",
+            "https://mmo13.ru/download/content/202612/image_6b1d340e606a49.83365182.webp",
+            "https://mmo13.ru/download/content/202612/image_6b1d340eacba78.09630597.webp",
+            "https://mmo13.ru/download/content/202612/image_6b1d340f0bab25.62460818.webp",
+            "https://mmo13.ru/download/content/202612/image_6b1d340f626363.22421927.webp",
+            "https://img.youtube.com/vi/oox1KZ3rwWE/mqdefault.jpg"
+          ],
+          "videos": [
+            "https://www.youtube.com/embed/oox1KZ3rwWE"
+          ]
+        },
+        "parsed_at": "2026-12-20T20:27:18+03:00"
+      }
+    ]
+  }
+}

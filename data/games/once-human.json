@@ -1,0 +1,46 @@
+{
+  "id": "once-human",
+  "title": "Once Human",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/8af850ebf637ea738add68231db67ce451b1fadf/header.jpg?t=1797302355",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Казуальные игры",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-20T20:27:18+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2024-07-09",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "открытый",
+        "wipe_info": "нет данных",
+        "summary": "Игра находится в стадии релиза, разработчики выпускают патчи с исправлением багов и обновления игрового магазина.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/bc4aeeecf389f6427cbd55474794973144886b0c/ss_bc4aeeecf389f6427cbd55474794973144886b0c.1920x1080.jpg?t=1797302355",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/57bc69c54dbef229fbc8e5e5583a8b1f918ef8aa/ss_57bc69c54dbef229fbc8e5e5583a8b1f918ef8aa.1920x1080.jpg?t=1797302355",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/d4a1bcb2b2ce32e46fed9f6b0d5024762bfa5cc2/ss_d4a1bcb2b2ce32e46fed9f6b0d5024762bfa5cc2.1920x1080.jpg?t=1797302355",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/02e89ca867b2e81c1349e950e2a70382b6ab79ee/ss_02e89ca867b2e81c1349e950e2a70382b6ab79ee.1920x1080.jpg?t=1797302355",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/ae02d8ce10f7613c9132227271298ad8266707dc/ss_ae02d8ce10f7613c9132227271298ad8266707dc.1920x1080.jpg?t=1797302355",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/ss_c22678575e3790f85d1ee047022bfef5c3555056.1920x1080.jpg?t=1797302355",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/ss_bab7e8dff3944d83d08310b47b8facb64a7abca9.1920x1080.jpg?t=1797302355",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/ss_1ae7debe7f68a4cdde727d984d9e724f65767d66.1920x1080.jpg?t=1797302355",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/bd735ae180637a693851f7162174fd02a6e669fd/ss_bd735ae180637a693851f7162174fd02a6e669fd.1920x1080.jpg?t=1797302355",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/c01807e6fbec97aa278b54b8ff1c10e093ebc9be/ss_c01807e6fbec97aa278b54b8ff1c10e093ebc9be.1920x1080.jpg?t=1797302355"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-20T20:27:18+03:00"
+      }
+    ]
+  }
+}

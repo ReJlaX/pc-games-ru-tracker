@@ -1,0 +1,50 @@
+{
+  "id": "neverwinter",
+  "title": "Neverwinter",
+  "cover_url": "https://mmo13.ru/download/games/1/64.webp",
+  "store": "Steam",
+  "ru_localization": false,
+  "genre": "MMO / Экшен",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-20T20:27:18+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "MMO13",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "summary": "Neverwinter — бесплатная MMORPG в сеттинге Dungeons & Dragons от Cryptic Studios с динамичной боевой системой non-target и развитыми PvP/PvE-активностями.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://mmo13.ru/images/big/games/1/64.webp?1797419500",
+            "https://mmo13.ru/download/content/201504/image_552305a916afd7.73451088.jpg",
+            "https://mmo13.ru/download/content/201504/image_552305a98eda46.31180464.jpg",
+            "https://mmo13.ru/download/content/201504/image_552305a9d02cc8.11666021.jpg",
+            "https://mmo13.ru/download/content/201504/image_552305aa111a30.12406178.jpg",
+            "https://mmo13.ru/download/content/202612/image_6b2271ed1bfd90.80486135.webp",
+            "https://mmo13.ru/download/content/202612/image_6b2271ed8e4cb5.95163386.webp",
+            "https://mmo13.ru/download/content/202612/image_6b2271ede57af8.40768920.webp",
+            "https://mmo13.ru/download/content/202612/image_6b2271ee634468.62005016.webp",
+            "https://mmo13.ru/download/content/202612/image_6b2271eebb5693.95027845.webp",
+            "https://mmo13.ru/download/content/202612/image_6b2271ef25d8d9.96037720.webp",
+            "https://mmo13.ru/download/content/202612/image_6b2271ef78ec18.42090727.webp"
+          ],
+          "videos": [
+            "https://www.youtube.com/embed/0jKDeuceqqg"
+          ]
+        },
+        "parsed_at": "2026-12-20T20:27:18+03:00"
+      }
+    ]
+  }
+}

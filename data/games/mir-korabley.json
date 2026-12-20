@@ -1,0 +1,50 @@
+{
+  "id": "mir-korabley",
+  "title": "Мир кораблей",
+  "cover_url": "https://mmo13.ru/download/games/122/121215.webp",
+  "store": "Steam",
+  "ru_localization": false,
+  "genre": "MMO / Экшен",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-20T20:27:18+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "MMO13",
+        "date_start": null,
+        "date_end": null,
+        "region": "РФ",
+        "access_type": "открытый",
+        "wipe_info": "нет данных",
+        "summary": "Многопользовательский экшен о морских сражениях 20-го века находится в релизе и регулярно получает контентные обновления.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://mmo13.ru/images/big/games/122/121215.webp?1797538947",
+            "https://mmo13.ru/download/content/202612/image_6b24448445b359.28665003.webp",
+            "https://mmo13.ru/download/content/202612/image_6b244484add1d8.94785502.webp",
+            "https://mmo13.ru/download/content/202612/image_6b2444852c1247.78815950.webp",
+            "https://mmo13.ru/download/content/202612/image_6b244485a385e1.10956074.webp",
+            "https://mmo13.ru/download/content/202612/image_6b2444862334a3.82664127.webp",
+            "https://mmo13.ru/download/content/202612/image_6b244486b13401.92378406.webp",
+            "https://mmo13.ru/download/content/202612/image_6b244487495892.28894994.webp",
+            "https://mmo13.ru/download/content/202612/image_6b244487bfc7f1.16896554.webp",
+            "https://img.youtube.com/vi/ZuAPloA91SY/mqdefault.jpg",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257096348/a9139da44013deb981d4d0476dc89345068228cb/movie_600x337.jpg?t=1739185802",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257152330/a6841da672040087945ae7ba1dd950285e530786/movie_600x337.jpg?t=1749231600"
+          ],
+          "videos": [
+            "https://www.youtube.com/embed/ZuAPloA91SY"
+          ]
+        },
+        "parsed_at": "2026-12-20T20:27:18+03:00"
+      }
+    ]
+  }
+}
