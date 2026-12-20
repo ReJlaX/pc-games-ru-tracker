@@ -3,6 +3,7 @@ import json
 import os
 import re
 import time
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -24,7 +25,7 @@ HEADERS = {
 
 BAN_WORDS = (
     "браузерная", "браузерный", "браузерные", "html5", "webgl",
-    "эмулятор", "только android", "только ios", "мобильная эксклюзив"
+    "только android", "только ios", "мобильная эксклюзив", "игра для браузера"
 )
 ASIA_ONLY_MARKERS = (
     "только в китае", "только для китая", "китайский релиз без",
@@ -34,9 +35,11 @@ STAGES_ORDER = ["Анонс", "Альфа", "ЗБТ", "ОБТ", "Ранний д
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 
 SYSTEM_PROMPT = (
-    "Ты экстрактор фактов об этапах разработки ПК-игр для РУ-сегмента. "
+    "Ты экстрактор фактов об этапах разработки клиентских ПК-игр для РУ-сегмента. "
     "Извлеки из текста ТОЛЬКО подтверждённые факты о текущей/ближайшей стадии игры. "
-    "Верни СТРОГО валидный JSON без markdown с полями: "
+    "Если в тексте речь не о конкретной ПК-игре (подборка, скидки), верни {\"skip\": true}. "
+    "Иначе верни СТРОГО валидный JSON без markdown с полями: "
+    "game_title (официальное название игры), "
     "stage (Анонс, Альфа, ЗБТ, ОБТ, Ранний доступ или Релиз), "
     "date_start (YYYY-MM-DD или null, выдумывать даты ЗАПРЕЩЕНО), "
     "date_end (YYYY-MM-DD или null), "
@@ -80,20 +83,24 @@ def slugify(title: str) -> str:
 
 def now_msk_iso() -> str:
     return datetime.now(MSK_TZ).strftime("%Y-%m-%dT%H:%M:%S+03:00")
-
-def passes_hard_filters(title: str, raw_text: str, platforms: List[str], ru_loc: bool) -> Tuple[bool, str]:
-    text_lower = f"{title} {raw_text}".lower()
+def passes_hard_filters(title: str, meta_text: str, platforms: List[str], ru_loc: bool) -> Tuple[bool, str]:
+    title_lower = title.lower()
+    if any(skip in title_lower for skip in ("топ 100", "скидки на игры", "подборка", "дайджест")):
+        return False, "NOT_A_SINGLE_GAME"
+    check_text = f"{title} {meta_text}".lower()
     if not any(p.lower() in ("pc", "windows", "пк") for p in platforms):
         return False, "NO_PC_PLATFORM"
     for bad in BAN_WORDS:
-        if bad in text_lower:
+        if bad in check_text:
             return False, f"BAN_WORD:{bad}"
+    if "эмулятор" in title_lower or "на эмуляторе" in check_text:
+        return False, "BAN_WORD:emulator"
     for asia in ASIA_ONLY_MARKERS:
-        if asia in text_lower:
+        if asia in check_text:
             return False, f"ASIA_ONLY:{asia}"
     if not ru_loc:
-        ru_hints = ("русский язык", "русские субтитры", "локализация на русский", "на русском языке", "vk play")
-        if not any(h in text_lower for h in ru_hints):
+        ru_hints = ("русск", "локализация", "в россии", "на ру", "vk play")
+        if not any(h in check_text for h in ru_hints):
             return False, "NO_RU_LOCALIZATION"
     return True, "OK"
 
@@ -102,7 +109,7 @@ def extract_media_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, Lis
     videos: List[str] = []
     for iframe in soup.find_all("iframe", src=True):
         src = iframe["src"]
-        if any(d in src for d in ("youtube", "youtu.be", "https://vk.com", "vkvideo")):
+        if any(d in src for d in ("youtube", "youtu.be", "vk.com", "vkvideo")):
             if src.startswith("//"):
                 src = "https:" + src
             if src not in videos:
@@ -115,6 +122,22 @@ def extract_media_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, Lis
                 if full_url not in screenshots:
                     screenshots.append(full_url)
     return {"screenshots": screenshots[:12], "videos": videos[:6]}
+
+def discover_steam_trending_ids() -> List[int]:
+    ids: List[int] = []
+    try:
+        host = "".join(["https://", "store.", "steampowered.", "com"])
+        r = requests.get(f"{host}/api/featuredcategories?l=russian", headers=HEADERS, timeout=15)
+        data = r.json()
+        for cat in ("coming_soon", "top_sellers", "new_releases"):
+            for item in data.get(cat, {}).get("items", [])[:10]:
+                app_id = item.get("id")
+                if isinstance(app_id, int) and app_id not in ids:
+                    ids.append(app_id)
+    except Exception as e:
+        print(f"[WARN Steam discover] {e}")
+    return ids[:20]
+
 def fetch_steam_game_data(app_id: int) -> Optional[Dict[str, Any]]:
     try:
         steam_store_host = "".join(["https://", "store.", "steampowered.", "com"])
@@ -127,13 +150,19 @@ def fetch_steam_game_data(app_id: int) -> Optional[Dict[str, Any]]:
         platforms = ["PC"] if info.get("platforms", {}).get("windows") else []
         ru_loc = "русский" in info.get("supported_languages", "").lower()
         title = info.get("name", "")
+        short_desc = info.get("short_description", "")
+        ok, reason = passes_hard_filters(title, short_desc, platforms, ru_loc)
+        if not ok:
+            print(f"[SKIP Steam {app_id}] {title} -> {reason}")
+            return None
+
         genres = [g["description"] for g in info.get("genres", [])]
         cover_url = info.get("header_image", "")
         screenshots = [s["path_full"] for s in info.get("screenshots", [])[:10]]
         videos = [m["mp4"]["max"] for m in info.get("movies", [])[:4] if m.get("mp4", {}).get("max")]
 
         steam_api_host = "".join(["https://", "api.", "steampowered.", "com"])
-        news_url = f"{steam_api_host}/ISteamNews/GetNewsForApp/v2/?appid={app_id}&count=5&maxlength=1500"
+        news_url = f"{steam_api_host}/ISteamNews/GetNewsForApp/v2/?appid={app_id}&count=4&maxlength=1200"
         nr = requests.get(news_url, headers=HEADERS, timeout=15)
         news_items = nr.json().get("appnews", {}).get("newsitems", [])
         news_texts = []
@@ -145,23 +174,17 @@ def fetch_steam_game_data(app_id: int) -> Optional[Dict[str, Any]]:
         rel = info.get("release_date", {})
         combined_text = (
             f"Название: {title}\nСтатус Steam: {rel.get('date', 'не указана')} (coming_soon={rel.get('coming_soon')})\n"
-            f"Описание: {info.get('short_description', '')}\nНовости:\n" + "\n".join(news_texts)
+            f"Описание: {short_desc}\nНовости:\n" + "\n".join(news_texts)
         )
-        ok, reason = passes_hard_filters(title, combined_text, platforms, ru_loc)
-        if not ok:
-            print(f"[SKIP Steam {app_id}] {title} -> {reason}")
-            return None
         return {
-            "source": "Steam", "store": "Steam", "external_id": f"steam_{app_id}",
-            "title": title, "cover_url": cover_url, "ru_localization": True,
-            "genre": ", ".join(genres[:3]) if genres else "Не указан",
+            "source": "Steam", "store": "Steam", "title": title, "cover_url": cover_url,
+            "ru_localization": True, "genre": ", ".join(genres[:3]) if genres else "Не указан",
             "clean_text": combined_text, "media": {"screenshots": screenshots, "videos": videos}
         }
     except Exception as e:
         print(f"[ERR Steam {app_id}] {e}")
         return None
-
-def fetch_mmo13_items(limit: int = 15) -> List[Dict[str, Any]]:
+def fetch_mmo13_items(limit: int = 12) -> List[Dict[str, Any]]:
     results: List[Dict[str, Any]] = []
     mmo13_host = "".join(["https://", "mmo13.", "ru"])
     catalog_url = f"{mmo13_host}/games"
@@ -174,7 +197,7 @@ def fetch_mmo13_items(limit: int = 15) -> List[Dict[str, Any]]:
             if href.startswith(f"{catalog_url}/") and href.count("/") == 4 and href not in links:
                 links.append(href)
         for game_url in links[:limit]:
-            time.sleep(0.8)
+            time.sleep(0.7)
             g_resp = requests.get(game_url, headers=HEADERS, timeout=15)
             g_soup = BeautifulSoup(g_resp.text, "lxml")
             h1 = g_soup.find("h1")
@@ -183,8 +206,8 @@ def fetch_mmo13_items(limit: int = 15) -> List[Dict[str, Any]]:
             title = h1.get_text(strip=True)
             page_text = g_soup.get_text(" ", strip=True)
             platforms = ["PC"] if re.search(r"\b(PC|ПК|Windows)\b", page_text, re.IGNORECASE) else []
-            ru_loc = bool(re.search(r"Русский\s*(язык|интерфейс|субтитры|озвучка|: Да)", page_text, re.IGNORECASE))
-            ok, reason = passes_hard_filters(title, page_text[:4000], platforms, ru_loc)
+            ru_loc = bool(re.search(r"(Язык|Локализация)[^.]{0,40}Русск|Русский\s*(язык|интерфейс|субтитры|озвучка)", page_text, re.IGNORECASE))
+            ok, reason = passes_hard_filters(title, page_text[:1500], platforms, ru_loc)
             if not ok:
                 print(f"[SKIP MMO13] {title} -> {reason}")
                 continue
@@ -193,21 +216,54 @@ def fetch_mmo13_items(limit: int = 15) -> List[Dict[str, Any]]:
             store = "Steam" if "steampowered" in g_resp.text else ("VK Play" if "vkplay" in g_resp.text else "Официальный клиент")
             blocks = [el.get_text(" ", strip=True) for el in g_soup.select("p, .game-info, .test-status")]
             results.append({
-                "source": "MMO13", "store": store, "external_id": f"mmo13_{slugify(title)}",
-                "title": title, "cover_url": cover_url, "ru_localization": ru_loc,
-                "genre": "MMO / Экшен", "clean_text": f"Название: {title}\n" + "\n".join(blocks)[:4500],
+                "source": "MMO13", "store": store, "title": title, "cover_url": cover_url,
+                "ru_localization": ru_loc, "genre": "MMO / Экшен",
+                "clean_text": f"Название: {title}\n" + "\n".join(blocks)[:4000],
                 "media": extract_media_from_soup(g_soup, game_url)
             })
     except Exception as e:
         print(f"[ERR MMO13] {e}")
     return results
 
+def fetch_ru_news_rss() -> List[Dict[str, Any]]:
+    results: List[Dict[str, Any]] = []
+    stage_keywords = ("збт", "обт", "альфа", "ранний доступ", "раннем доступе", "бета-тест", "тестирование", "дата выхода", "релиз")
+    feeds = [
+        ("GoHa.ru", "".join(["https://", "www.", "goha.", "ru/rss/news"])),
+        ("StopGame.ru", "".join(["https://", "stopgame.", "ru/rss/rss_news.xml"])),
+        ("Shazoo.ru", "".join(["https://", "shazoo.", "ru/feed"])),
+    ]
+    for source_name, feed_url in feeds:
+        try:
+            r = requests.get(feed_url, headers=HEADERS, timeout=15)
+            root = ET.fromstring(r.content)
+            for item in root.findall(".//item")[:25]:
+                title = (item.findtext("title") or "").strip()
+                desc_html = item.findtext("description") or ""
+                desc = BeautifulSoup(desc_html, "lxml").get_text(" ", strip=True)
+                full_lower = f"{title} {desc}".lower()
+                if not any(k in full_lower for k in stage_keywords):
+                    continue
+                ok, _ = passes_hard_filters(title, desc, ["PC"], True)
+                if not ok:
+                    continue
+                enclosure = item.find("enclosure")
+                cover_url = enclosure.attrib.get("url", "") if enclosure is not None else ""
+                results.append({
+                    "source": source_name, "store": "ПК-клиент", "title": title,
+                    "cover_url": cover_url, "ru_localization": True, "genre": "ПК-игра",
+                    "clean_text": f"Источник: {source_name}\nЗаголовок: {title}\nТекст: {desc[:3000]}",
+                    "media": {"screenshots": [cover_url] if cover_url else [], "videos": []}
+                })
+        except Exception as e:
+            print(f"[WARN RSS {source_name}] {e}")
+    return results[:15]
+
 def call_gemini_extractor(clean_text: str) -> Optional[Dict[str, Any]]:
     if not GEMINI_API_KEY:
-        print("[WARN] GEMINI_API_KEY не задан!")
         return None
     google_host = "".join(["https://", "generativelanguage.", "googleapis.", "com"])
-    url = f"{google_host}/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+    url = f"{google_host}/v1beta/models/gemini-3.5-flash-lite:generateContent?key={GEMINI_API_KEY}"
     payload = {
         "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
         "contents": [{"parts": [{"text": f"Текст об игре:\n{clean_text[:4500]}"}]}],
@@ -222,49 +278,58 @@ def call_gemini_extractor(clean_text: str) -> Optional[Dict[str, Any]]:
         print(f"[AI Gemini ERR] {e}")
     return None
 
-def merge_and_save_game(item: Dict[str, Any], hashes: Dict[str, str], updated_at: str) -> Dict[str, Any]:
-    game_id = slugify(item["title"])
+def merge_and_save_game(item: Dict[str, Any], hashes: Dict[str, str], updated_at: str) -> Optional[Dict[str, Any]]:
+    raw_hash_key = f"{slugify(item['title'])}:{item['source']}"
+    new_hash = compute_sha256(item["clean_text"])
+    if new_hash == hashes.get(raw_hash_key):
+        return None
+
+    print(f"[AI EXTRACT] {item['title']} ({item['source']})")
+    ai_fact = call_gemini_extractor(item["clean_text"])
+    time.sleep(1.5)
+    if not ai_fact:
+        return None
+
+    hashes[raw_hash_key] = new_hash
+    if ai_fact.get("skip"):
+        return None
+
+    canonical_title = (ai_fact.get("game_title") or item["title"]).strip()
+    game_id = slugify(canonical_title)
     game_file = GAMES_DIR / f"{game_id}.json"
+
     card = load_json(game_file, {
-        "id": game_id, "title": item["title"], "cover_url": item["cover_url"],
+        "id": game_id, "title": canonical_title, "cover_url": item["cover_url"],
         "store": item["store"], "ru_localization": item["ru_localization"],
         "genre": item["genre"], "current_stage": "Анонс", "has_conflict": False,
         "updated_at": updated_at, "stages": {s: [] for s in STAGES_ORDER}
     })
-    hash_key = f"{game_id}:{item['source']}"
-    new_hash = compute_sha256(item["clean_text"])
-    if new_hash == hashes.get(hash_key) and game_file.exists():
-        print(f"[CACHE HIT] {item['title']} ({item['source']})")
-    else:
-        print(f"[AI EXTRACT] {item['title']} ({item['source']})")
-        ai_fact = call_gemini_extractor(item["clean_text"])
-        time.sleep(1.5)
-        if ai_fact:
-            hashes[hash_key] = new_hash
-            stage = ai_fact.get("stage", "Анонс")
-            if stage not in STAGES_ORDER:
-                stage = "Анонс"
-            entries = card["stages"].setdefault(stage, [])
-            new_start = ai_fact.get("date_start")
-            for e in entries:
-                if e.get("source") != item["source"] and e.get("date_start") and new_start and e.get("date_start") != new_start:
-                    card["has_conflict"] = True
-            block = {
-                "source": item["source"], "date_start": new_start, "date_end": ai_fact.get("date_end"),
-                "region": ai_fact.get("region", "Не указан"), "access_type": ai_fact.get("access_type", "не указано"),
-                "wipe_info": ai_fact.get("wipe_info", "нет данных"), "summary": ai_fact.get("summary", ""),
-                "confidence": ai_fact.get("confidence", "unconfirmed"), "media": item["media"], "parsed_at": updated_at
-            }
-            entries = [e for e in entries if e.get("source") != item["source"]] + [block]
-            card["stages"][stage] = entries
-            for s in reversed(STAGES_ORDER):
-                if card["stages"].get(s):
-                    card["current_stage"] = s
-                    break
-            card["updated_at"] = updated_at
-            if item["cover_url"]:
-                card["cover_url"] = item["cover_url"]
-            save_json(game_file, card)
+
+    stage = ai_fact.get("stage", "Анонс")
+    if stage not in STAGES_ORDER:
+        stage = "Анонс"
+    entries = card["stages"].setdefault(stage, [])
+    new_start = ai_fact.get("date_start")
+    for e in entries:
+        if e.get("source") != item["source"] and e.get("date_start") and new_start and e.get("date_start") != new_start:
+            card["has_conflict"] = True
+
+    block = {
+        "source": item["source"], "date_start": new_start, "date_end": ai_fact.get("date_end"),
+        "region": ai_fact.get("region", "Не указан"), "access_type": ai_fact.get("access_type", "не указано"),
+        "wipe_info": ai_fact.get("wipe_info", "нет данных"), "summary": ai_fact.get("summary", ""),
+        "confidence": ai_fact.get("confidence", "unconfirmed"), "media": item["media"], "parsed_at": updated_at
+    }
+    entries = [e for e in entries if e.get("source") != item["source"]] + [block]
+    card["stages"][stage] = entries
+    for s in reversed(STAGES_ORDER):
+        if card["stages"].get(s):
+            card["current_stage"] = s
+            break
+    card["updated_at"] = updated_at
+    if item["cover_url"] and not card.get("cover_url"):
+        card["cover_url"] = item["cover_url"]
+    save_json(game_file, card)
 
     curr_blocks = card["stages"].get(card["current_stage"], [])
     latest = curr_blocks[-1] if curr_blocks else {}
@@ -281,22 +346,27 @@ def main() -> None:
     updated_at = now_msk_iso()
     hashes = load_json(HASHES_FILE, {})
     index_map = {g["id"]: g for g in load_json(INDEX_FILE, {"games": []}).get("games", [])}
+
     watchlist_file = DATA_DIR / "watchlist_steam.json"
-    steam_ids = load_json(watchlist_file, [2358720, 1623730, 2074920, 2139460, 2767030])
-    if not watchlist_file.exists():
-        save_json(watchlist_file, steam_ids)
+    base_ids = load_json(watchlist_file, [])
+    discovered_ids = discover_steam_trending_ids()
+    all_steam_ids = list(dict.fromkeys(base_ids + discovered_ids))
+    save_json(watchlist_file, all_steam_ids[:60])
 
     items: List[Dict[str, Any]] = []
-    for app_id in steam_ids:
+    for app_id in all_steam_ids[:20]:
         it = fetch_steam_game_data(app_id)
         if it:
             items.append(it)
-        time.sleep(0.5)
-    items.extend(fetch_mmo13_items(limit=15))
+        time.sleep(0.4)
+
+    items.extend(fetch_mmo13_items(limit=12))
+    items.extend(fetch_ru_news_rss())
 
     for it in items:
         entry = merge_and_save_game(it, hashes, updated_at)
-        index_map[entry["id"]] = entry
+        if entry:
+            index_map[entry["id"]] = entry
 
     save_json(HASHES_FILE, hashes)
     save_json(INDEX_FILE, {
