@@ -62,7 +62,7 @@ SYSTEM_PROMPT = (
     "Иначе верни СТРОГО валидный JSON без markdown с полями: "
     "game_title (официальное название игры), "
     "stage (Анонс, Альфа, ЗБТ, ОБТ, Ранний доступ или Релиз), "
-    "date_start (YYYY-MM-DD или null, выдумывать даты ЗАПРЕЩЕНО), "
+    "date_start (YYYY-MM-DD или null, выдумывать даты ЗАПРЕНО), "
     "date_end (YYYY-MM-DD или null), "
     "region (РФ, СНГ, Глобальный с РФ или Не указан), "
     "access_type (открытый, ключи, наборы, предзаказ или не указано), "
@@ -73,11 +73,9 @@ SYSTEM_PROMPT = (
     "confidence (confirmed или unconfirmed)."
 )
 
-
 def ensure_dirs() -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     GAMES_DIR.mkdir(parents=True, exist_ok=True)
-
 
 def load_json(path: Path, default: Any) -> Any:
     if path.exists():
@@ -87,15 +85,12 @@ def load_json(path: Path, default: Any) -> Any:
             return default
     return default
 
-
 def save_json(path: Path, payload: Any) -> None:
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-
 
 def compute_sha256(text: str) -> str:
     normalized = re.sub(r"\s+", " ", text).strip().lower()
     return hashlib.sha256(normalized.encode("utf-8")).hexdigest()
-
 
 def slugify(title: str) -> str:
     slug = re.sub(r"[^a-zA-Z0-9а-яА-ЯёЁ]+", "-", title.lower()).strip("-")
@@ -109,10 +104,8 @@ def slugify(title: str) -> str:
     res = "".join(translit.get(ch, ch) for ch in slug)
     return re.sub(r"-+", "-", res).strip("-") or "game"
 
-
 def now_msk_iso() -> str:
     return datetime.now(MSK_TZ).strftime("%Y-%m-%dT%H:%M:%S+03:00")
-
 
 def passes_hard_filters(title: str, meta_text: str, platforms: List[str], ru_loc: bool) -> Tuple[bool, str]:
     title_lower = title.lower()
@@ -146,11 +139,21 @@ def parse_steam_extra(info: Dict[str, Any], app_id: int) -> Dict[str, Any]:
     else:
         price_text = "Платная"
 
-    videos = [
-        m["mp4"]["max"]
-        for m in info.get("movies", [])[:4]
-        if isinstance(m.get("mp4"), dict) and m["mp4"].get("max")
-    ]
+    videos: List[str] = []
+    for m in info.get("movies", [])[:4]:
+        mp4 = m.get("mp4") if isinstance(m.get("mp4"), dict) else {}
+        webm = m.get("webm") if isinstance(m.get("webm"), dict) else {}
+        v_url = (
+            mp4.get("max")
+            or mp4.get("480")
+            or webm.get("max")
+            or webm.get("480")
+            or m.get("hls_h264")
+            or m.get("dash_h264")
+            or ""
+        )
+        if isinstance(v_url, str) and v_url.startswith("http") and v_url not in videos:
+            videos.append(v_url)
 
     beta_how_to = ""
     beta_url = ""
@@ -165,7 +168,6 @@ def parse_steam_extra(info: Dict[str, Any], app_id: int) -> Dict[str, Any]:
         "beta_how_to": beta_how_to,
         "beta_url": beta_url,
     }
-
 
 def extract_media_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, List[str]]:
     screenshots: List[str] = []
@@ -185,7 +187,6 @@ def extract_media_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, Lis
                 if full_url not in screenshots:
                     screenshots.append(full_url)
     return {"screenshots": screenshots[:12], "videos": videos[:6]}
-
 
 def enrich_media_from_steam(item: Dict[str, Any], canonical_title: str) -> None:
     if item.get("source") == "Steam":
@@ -229,7 +230,6 @@ def enrich_media_from_steam(item: Dict[str, Any], canonical_title: str) -> None:
         except Exception:
             pass
 
-
 def discover_steam_trending_ids() -> List[int]:
     ids: List[int] = []
     try:
@@ -244,7 +244,6 @@ def discover_steam_trending_ids() -> List[int]:
     except Exception as e:
         print(f"[WARN Steam discover] {e}")
     return ids[:20]
-
 
 def fetch_steam_game_data(app_id: int) -> Optional[Dict[str, Any]]:
     try:
@@ -352,7 +351,6 @@ def fetch_mmo13_items(limit: int = 12) -> List[Dict[str, Any]]:
         print(f"[ERR MMO13] {e}")
     return results
 
-
 def fetch_ru_news_rss() -> List[Dict[str, Any]]:
     results: List[Dict[str, Any]] = []
     stage_keywords = ("збт", "обт", "альфа", "ранний доступ", "раннем доступе", "бета-тест", "тестирование", "дата выхода", "релиз")
@@ -396,7 +394,6 @@ def fetch_ru_news_rss() -> List[Dict[str, Any]]:
             print(f"[WARN RSS {source_name}] {e}")
     return results[:15]
 
-
 def call_gemini_extractor(clean_text: str) -> Optional[Dict[str, Any]]:
     if not GEMINI_API_KEY:
         return None
@@ -415,7 +412,6 @@ def call_gemini_extractor(clean_text: str) -> Optional[Dict[str, Any]]:
     except Exception as e:
         print(f"[AI Gemini ERR] {e}")
     return None
-
 
 def merge_and_save_game(item: Dict[str, Any], hashes: Dict[str, str], updated_at: str) -> Optional[Dict[str, Any]]:
     raw_hash_key = f"{slugify(item['title'])}:{item['source']}"
@@ -526,7 +522,69 @@ def merge_and_save_game(item: Dict[str, Any], hashes: Dict[str, str], updated_at
         "updated_at": card["updated_at"]
     }
 
+def backfill_existing_cards(index_map: Dict[str, Any], limit: int = 25) -> int:
+    enriched_count = 0
+    for gid, idx_entry in list(index_map.items()):
+        if enriched_count >= limit:
+            break
+        has_video = bool(idx_entry.get("trailer_url"))
+        has_price = bool(idx_entry.get("price_text")) or bool(idx_entry.get("is_free"))
+        if has_video and has_price:
+            continue
+        gfile = GAMES_DIR / f"{gid}.json"
+        if not gfile.exists():
+            continue
+        card = load_json(gfile, {})
+        if not card:
+            continue
+        tmp_item = {
+            "source": "Backfill",
+            "cover_url": card.get("cover_url", ""),
+            "genre": card.get("genre", ""),
+            "is_free": card.get("is_free", False),
+            "price_text": card.get("price_text", ""),
+            "beta_how_to": card.get("beta_how_to", ""),
+            "beta_url": card.get("beta_url", ""),
+            "media": {"screenshots": [], "videos": []}
+        }
+        enrich_media_from_steam(tmp_item, card.get("title", ""))
+        new_videos = tmp_item.get("media", {}).get("videos", [])
+        changed = False
 
+        if new_videos:
+            curr_stage = card.get("current_stage", "Анонс")
+            entries = card.get("stages", {}).get(curr_stage, [])
+            if entries:
+                old_v = entries[-1].setdefault("media", {}).get("videos", [])
+                entries[-1]["media"]["videos"] = list(dict.fromkeys(new_videos + old_v))[:6]
+            idx_entry["trailer_url"] = new_videos[0]
+            changed = True
+
+        if tmp_item.get("is_free") and not card.get("is_free"):
+            card["is_free"] = True
+            idx_entry["is_free"] = True
+            changed = True
+        if tmp_item.get("price_text") and not card.get("price_text"):
+            card["price_text"] = tmp_item["price_text"]
+            idx_entry["price_text"] = tmp_item["price_text"]
+            changed = True
+        if tmp_item.get("beta_how_to") and not card.get("beta_how_to"):
+            card["beta_how_to"] = tmp_item["beta_how_to"]
+            card["beta_url"] = tmp_item.get("beta_url", "")
+            idx_entry["beta_how_to"] = tmp_item["beta_how_to"]
+            idx_entry["beta_url"] = tmp_item.get("beta_url", "")
+            changed = True
+        if tmp_item.get("cover_url") and not card.get("cover_url"):
+            card["cover_url"] = tmp_item["cover_url"]
+            idx_entry["cover_url"] = tmp_item["cover_url"]
+            changed = True
+
+        if changed:
+            save_json(gfile, card)
+            print(f"[BACKFILL OK] {card.get('title')} -> price={card.get('price_text')} | videos={len(new_videos)}")
+        enriched_count += 1
+        time.sleep(0.35)
+    return enriched_count
 def main() -> None:
     ensure_dirs()
     updated_at = now_msk_iso()
@@ -658,6 +716,8 @@ def main() -> None:
             process_item(it)
         time.sleep(0.4)
 
+    bf_done = backfill_existing_cards(index_map, limit=25)
+
     state["steam_cursor"] = cursor
     save_json(STATE_FILE, state)
     save_json(HASHES_FILE, hashes)
@@ -666,8 +726,7 @@ def main() -> None:
         "total_games": len(index_map),
         "games": sorted(index_map.values(), key=lambda x: x.get("updated_at", ""), reverse=True)
     })
-    print(f"Done! Total games: {len(index_map)} | AI calls: {ai_calls}/{MAX_AI_CALLS_PER_RUN} | Steam checks: {steam_checks}/{MAX_STEAM_CHECKS_PER_RUN} | Next cursor: {cursor}/{total_wl}")
-
+    print(f"Done! Total games: {len(index_map)} | AI calls: {ai_calls}/{MAX_AI_CALLS_PER_RUN} | Steam checks: {steam_checks}/{MAX_STEAM_CHECKS_PER_RUN} | Backfilled: {bf_done} | Next cursor: {cursor}/{total_wl}")
 
 if __name__ == "__main__":
     main()
