@@ -1,0 +1,41 @@
+{
+  "id": "torpedia",
+  "title": "Torpedia",
+  "cover_url": "",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "ПК-игра",
+  "is_free": false,
+  "price_text": "",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Ранний доступ",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T22:59:00+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [
+      {
+        "source": "GoHa.ru",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Одиночный симулятор управления подводной лодкой Torpedia от студии RocketWerkz вышел в ранний доступ на собственной платформе Ahwoo.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T22:59:00+03:00"
+      }
+    ],
+    "Релиз": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "fuwamee-ovechiy-novyy-god",
+  "title": "Fuwamee: Овечий Новый год!",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566670/a71855244f12363573c2bd332e6a5a5a1b6a5f3a/header_russian.jpg?t=1797870635",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Казуальные игры, Инди",
+  "is_free": false,
+  "price_text": "~94,07 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T22:59:00+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-21",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра выходит в Steam 21 декабря 2026 года. Включает одиннадцать коротких мини-игр про овечек с поддержкой одиночного и кооперативного/соревновательного режима.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566670/28905f28ee6facc47e23f11fb5eb2de476df89a9/ss_28905f28ee6facc47e23f11fb5eb2de476df89a9.1920x1080.jpg?t=1797870635",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566670/766941cf34f3213d1f0e9f07ac9872b52061c57b/ss_766941cf34f3213d1f0e9f07ac9872b52061c57b.1920x1080.jpg?t=1797870635",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566670/b0a647f792a69dd8e6b15bd54fab6a714eb98f32/ss_b0a647f792a69dd8e6b15bd54fab6a714eb98f32.1920x1080.jpg?t=1797870635",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566670/e7b84fadd86a8d4d527bb42c73dc9b06308bf92b/ss_e7b84fadd86a8d4d527bb42c73dc9b06308bf92b.1920x1080.jpg?t=1797870635",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566670/c58acf8a127fb55083a5bd244067ff2a445d895a/ss_c58acf8a127fb55083a5bd244067ff2a445d895a.1920x1080.jpg?t=1797870635",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566670/0a75fe62fe5649fff58352698fa782a605af9d30/ss_0a75fe62fe5649fff58352698fa782a605af9d30.1920x1080.jpg?t=1797870635",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566670/6d2bd9783008b86c2da6e4e9026b08e2e959ea3f/ss_6d2bd9783008b86c2da6e4e9026b08e2e959ea3f.1920x1080.jpg?t=1797870635",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566670/3eec08b058ec6ad326b57ab494294410c324f1b4/ss_3eec08b058ec6ad326b57ab494294410c324f1b4.1920x1080.jpg?t=1797870635",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566670/e003f6635b7c7b0443e44b9491f8831dd9d87b10/ss_e003f6635b7c7b0443e44b9491f8831dd9d87b10.1920x1080.jpg?t=1797870635",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566670/93e841ed03e0f33206dc7c4bd452c331b531d487/ss_93e841ed03e0f33206dc7c4bd452c331b531d487.1920x1080.jpg?t=1797870635"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T22:59:00+03:00"
+      }
+    ]
+  }
+}

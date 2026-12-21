@@ -1,0 +1,52 @@
+{
+  "id": "leaf-sorter-revolution",
+  "title": "Leaf Sorter Revolution",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497210/4aabc18aa8c8d46d1724ac2ce7531366a6c5f9b2/header.jpg?t=1797861410",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди, Симуляторы",
+  "is_free": false,
+  "price_text": "~272 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T22:59:00+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-21",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "открытый",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Состоялся релиз игры Leaf Sorter Revolution на платформе Steam для ПК.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497210/cc501bb58a785ecc8253292a14676f78e6a47348/ss_cc501bb58a785ecc8253292a14676f78e6a47348.1920x1080.jpg?t=1797861410",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497210/1a16601d7adb33ee14a0990d7fc6a019ecd24d34/ss_1a16601d7adb33ee14a0990d7fc6a019ecd24d34.1920x1080.jpg?t=1797861410",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497210/76b7fb5ba9d2d99a4b1eccbfa1bbde8a46b8717a/ss_76b7fb5ba9d2d99a4b1eccbfa1bbde8a46b8717a.1920x1080.jpg?t=1797861410",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497210/6e6822feac9e4860642e509f2a2a4ebf10cd28e5/ss_6e6822feac9e4860642e509f2a2a4ebf10cd28e5.1920x1080.jpg?t=1797861410",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497210/526db05c1ef3e4688028a7a9a15df2a5d7c860ce/ss_526db05c1ef3e4688028a7a9a15df2a5d7c860ce.1920x1080.jpg?t=1797861410",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497210/a4b7a5baa4ef7f007364b4c9bfc497b65c7f8372/ss_a4b7a5baa4ef7f007364b4c9bfc497b65c7f8372.1920x1080.jpg?t=1797861410",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497210/c2e5570b953ce7d2a10ef90e39025dc4f1bec93c/ss_c2e5570b953ce7d2a10ef90e39025dc4f1bec93c.1920x1080.jpg?t=1797861410",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497210/275270f9273e0adbfbf5dab6316b53a9e624b2ad/ss_275270f9273e0adbfbf5dab6316b53a9e624b2ad.1920x1080.jpg?t=1797861410",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497210/ecc6a287d5ffc3b400d08a4477b2176ac8c1c454/ss_ecc6a287d5ffc3b400d08a4477b2176ac8c1c454.1920x1080.jpg?t=1797861410",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497210/f45dc136ff8c146eb0aafbb63afd3c7191349a58/ss_f45dc136ff8c146eb0aafbb63afd3c7191349a58.1920x1080.jpg?t=1797861410"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T22:59:00+03:00"
+      }
+    ]
+  }
+}

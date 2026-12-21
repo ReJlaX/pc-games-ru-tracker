@@ -1,0 +1,52 @@
+{
+  "id": "ea-sports-fc-27",
+  "title": "EA SPORTS FC™ 27",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Симуляторы, Спорт",
+  "is_free": false,
+  "price_text": "Платная",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T22:59:00+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-09-24",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в релизе, в новостях публикуются планы обновлений для сезонов 4 и 5.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/5adfa6a72f1ba6f269580d106ef6d6a760aa5119/ss_5adfa6a72f1ba6f269580d106ef6d6a760aa5119.1920x1080.jpg?t=1797596813",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288/ss_a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288.1920x1080.jpg?t=1797596813",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/1a9117db4e8d864dbcee4c377aa12d832f6660c8/ss_1a9117db4e8d864dbcee4c377aa12d832f6660c8.1920x1080.jpg?t=1797596813",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/8b060e82405b4c33c0fae74113d09a21d001e95a/ss_8b060e82405b4c33c0fae74113d09a21d001e95a.1920x1080.jpg?t=1797596813",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/f390f1ffc3aad9710f5824b30868278e97213d38/ss_f390f1ffc3aad9710f5824b30868278e97213d38.1920x1080.jpg?t=1797596813",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ccd88260677c782de8123f8f8b82b4ac1ad69963/ss_ccd88260677c782de8123f8f8b82b4ac1ad69963.1920x1080.jpg?t=1797596813",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/355cc351a503a81c19ab33deaf6f3b8c223e4453/ss_355cc351a503a81c19ab33deaf6f3b8c223e4453.1920x1080.jpg?t=1797596813",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/f3e109f380b7de00f561cb47db15e0eca7432b9e/ss_f3e109f380b7de00f561cb47db15e0eca7432b9e.1920x1080.jpg?t=1797596813",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/59fc6fd21c2a692b27bf585a95c62dfcf708e5d1/ss_59fc6fd21c2a692b27bf585a95c62dfcf708e5d1.1920x1080.jpg?t=1797596813",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/6947a982f3e91132ef4c3b6c7738e995c7d9e13b/ss_6947a982f3e91132ef4c3b6c7738e995c7d9e13b.1920x1080.jpg?t=1797596813"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T22:59:00+03:00"
+      }
+    ]
+  }
+}

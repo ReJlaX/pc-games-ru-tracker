@@ -1,0 +1,49 @@
+{
+  "id": "cry-wolf",
+  "title": "Cry Wolf",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076310/351a159cf8ba4443186e069392d52da7a441f5ba/header.jpg?t=1797858438",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Инди, Стратегии, Бесплатные",
+  "is_free": true,
+  "price_text": "Бесплатно",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T22:59:00+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-21",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Cry Wolf заявлена к выходу 21 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076310/bc0e3f3e7a859da45d3102ca483484e497c34702/ss_bc0e3f3e7a859da45d3102ca483484e497c34702.1920x1080.jpg?t=1797858438",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076310/3c3fafa9b3336f117beaaa058814e1ee664ba3cd/ss_3c3fafa9b3336f117beaaa058814e1ee664ba3cd.1920x1080.jpg?t=1797858438",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076310/a2c19c79ad938d75c7ed06fcf9f0e5c0fe3b37da/ss_a2c19c79ad938d75c7ed06fcf9f0e5c0fe3b37da.1920x1080.jpg?t=1797858438",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076310/e6e744774159e69fab4732d89fc1002166b62017/ss_e6e744774159e69fab4732d89fc1002166b62017.1920x1080.jpg?t=1797858438",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076310/af00f76fd4d1cf9a45510fddfb148998dcdb2599/ss_af00f76fd4d1cf9a45510fddfb148998dcdb2599.1920x1080.jpg?t=1797858438",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076310/a38cd225a7c71a2d25ac2e1ffdfdad900488ae0a/ss_a38cd225a7c71a2d25ac2e1ffdfdad900488ae0a.1920x1080.jpg?t=1797858438",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076310/7c2922f398001e461d589ef7cef92eb80906f131/ss_7c2922f398001e461d589ef7cef92eb80906f131.1920x1080.jpg?t=1797858438"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T22:59:00+03:00"
+      }
+    ]
+  }
+}

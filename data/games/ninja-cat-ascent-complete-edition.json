@@ -1,0 +1,50 @@
+{
+  "id": "ninja-cat-ascent-complete-edition",
+  "title": "Ninja Cat Ascent Complete Edition",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007800/1ddfdbb5cf796fb868f8fea09ffe5ed3b1e32c34/header.jpg?t=1796889029",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Казуальные игры, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T22:59:00+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-21",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в стадии анонса с датой выхода в Steam 21 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007800/e444af5e98cbbc970fd4b1ee8761a4dbafa4c941/ss_e444af5e98cbbc970fd4b1ee8761a4dbafa4c941.1920x1080.jpg?t=1796889029",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007800/563ab2f90442ca59c8c8759aa3350004261bf843/ss_563ab2f90442ca59c8c8759aa3350004261bf843.1920x1080.jpg?t=1796889029",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007800/e260eda1bd40a3bd3d4c269dfa02ff2c307b4489/ss_e260eda1bd40a3bd3d4c269dfa02ff2c307b4489.1920x1080.jpg?t=1796889029",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007800/8516b3dd5159c4d2e4b55d27372f44ebaf1831d5/ss_8516b3dd5159c4d2e4b55d27372f44ebaf1831d5.1920x1080.jpg?t=1796889029",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007800/0b6b601521244578b5bdda4c6d0b0600b436621d/ss_0b6b601521244578b5bdda4c6d0b0600b436621d.1920x1080.jpg?t=1796889029",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007800/996641c52db047cec934115a8abac15fdf13f4f1/ss_996641c52db047cec934115a8abac15fdf13f4f1.1920x1080.jpg?t=1796889029",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007800/5ee4900ba837b41d5093bd321b756cd6cb5accad/ss_5ee4900ba837b41d5093bd321b756cd6cb5accad.1920x1080.jpg?t=1796889029",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007800/ebf37768baff37d4dd394a1047363ddb839269ad/ss_ebf37768baff37d4dd394a1047363ddb839269ad.1920x1080.jpg?t=1796889029"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T22:59:00+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}
