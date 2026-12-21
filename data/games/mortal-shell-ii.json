@@ -44,7 +44,12 @@
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/20cf47b479113b64ef1284ccdaaf049989073000/ss_20cf47b479113b64ef1284ccdaaf049989073000.1920x1080.jpg?t=1795971855",
             "https://images.stopgame.ru/news/2026/12/21/r4UbZWIag.jpg"
           ],
-          "videos": []
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/2584270/554060256/568e22ae7c0eb7b4f72ba8012dcc9020c46a822a/1787224838/hls_264_master.m3u8?t=1787230803",
+            "https://video.akamai.steamstatic.com/store_trailers/2584270/1535639271/31fce23cf12e836db5d4ce359ba48a6d6725f3fa/1792487915/hls_264_master.m3u8?t=1792501894",
+            "https://video.akamai.steamstatic.com/store_trailers/2584270/262780156/ca4e54aeb63f049e74a1fd22b77735890a876b94/1787667229/hls_264_master.m3u8?t=1787749755",
+            "https://video.akamai.steamstatic.com/store_trailers/2584270/1593038830/d6ebb2c55818a88ee387afd4f5549b03b9ca14ef/1786957622/hls_264_master.m3u8?t=1787230805"
+          ]
         },
         "parsed_at": "2026-12-21T23:01:07+03:00"
       }

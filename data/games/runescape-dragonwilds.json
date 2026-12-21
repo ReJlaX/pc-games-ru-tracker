@@ -1,7 +1,7 @@
 {
   "id": "runescape-dragonwilds",
   "title": "RuneScape: Dragonwilds",
-  "cover_url": "",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/247639e2b2512f68a0f9b456145b1dd89020f5f4/header_alt_assets_5.jpg?t=1796724404",
   "store": "ПК-клиент",
   "ru_localization": true,
   "genre": "ПК-игра",
@@ -26,10 +26,16 @@
         "confidence": "confirmed",
         "media": {
           "screenshots": [],
-          "videos": []
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/1374490/185137305/32e2fc9e29bed69ea98334d0a122266ab4e1fb81/1796514503/hls_264_master.m3u8?t=1796724403",
+            "https://video.akamai.steamstatic.com/store_trailers/1374490/1041681910/319600eec8d42cd140158ed4a8034b3ce74d135f/1788355172/hls_264_master.m3u8?t=1789462848",
+            "https://video.akamai.steamstatic.com/store_trailers/1374490/1573582104/e8022344c9d77e75b1f45c06fcdf4846d488ad77/1789053882/hls_264_master.m3u8?t=1789462848",
+            "https://video.akamai.steamstatic.com/store_trailers/1374490/75031452/2372d12b4184fe7aa853c938d069cb5ee348d9f2/1780655956/hls_264_master.m3u8?t=1780696629"
+          ]
         },
         "parsed_at": "2026-12-21T17:21:35+03:00"
       }
     ]
-  }
+  },
+  "price_text": "~1190 руб."
 }

@@ -32,7 +32,10 @@
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/eaf4bf793869d5e14faa6f041d09fcf696e54047/ss_eaf4bf793869d5e14faa6f041d09fcf696e54047.1920x1080.jpg?t=1797864978",
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/c2c287c85ff6867899297386f8ecbaa1c2e0e2ff/ss_c2c287c85ff6867899297386f8ecbaa1c2e0e2ff.1920x1080.jpg?t=1797864978"
           ],
-          "videos": []
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/3230430/2031659686/99116ba60ceb62614b110f4f62342f19c025712f/1797008025/hls_264_master.m3u8?t=1797012546",
+            "https://video.akamai.steamstatic.com/store_trailers/3230430/2022497889/74cb5caa370ab1594588d190035773e3dc22755f/1750883060/hls_264_master.m3u8?t=1751886338"
+          ]
         },
         "parsed_at": "2026-12-21T17:59:33+03:00"
       }
@@ -42,5 +45,6 @@
     "ОБТ": [],
     "Ранний доступ": [],
     "Релиз": []
-  }
+  },
+  "price_text": "Скоро"
 }

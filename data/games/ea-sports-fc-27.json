@@ -43,7 +43,10 @@
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/59fc6fd21c2a692b27bf585a95c62dfcf708e5d1/ss_59fc6fd21c2a692b27bf585a95c62dfcf708e5d1.1920x1080.jpg?t=1797596813",
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/6947a982f3e91132ef4c3b6c7738e995c7d9e13b/ss_6947a982f3e91132ef4c3b6c7738e995c7d9e13b.1920x1080.jpg?t=1797596813"
           ],
-          "videos": []
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/4080220/1900282602/3682a522ac27a81f43ccbd532a56c76a1d3f2425/1790352546/hls_264_master.m3u8?t=1790353906",
+            "https://video.akamai.steamstatic.com/store_trailers/4080220/1363878536/8694e560583523587f1c13c04bd480ad364b30ab/1788365732/hls_264_master.m3u8?t=1790290776"
+          ]
         },
         "parsed_at": "2026-12-21T22:59:00+03:00"
       }

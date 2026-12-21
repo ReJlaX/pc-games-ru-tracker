@@ -1,7 +1,7 @@
 {
   "id": "path-of-exile-2",
   "title": "Path of Exile 2",
-  "cover_url": "",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797031047",
   "store": "ПК-клиент",
   "ru_localization": true,
   "genre": "ПК-игра",
@@ -26,10 +26,17 @@
         "confidence": "confirmed",
         "media": {
           "screenshots": [],
-          "videos": []
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/2694490/448308184/f5a86807fbafca52108f142b8ee7b9e0ec40d2b9/1797027314/hls_264_master.m3u8?t=1797030960",
+            "https://video.akamai.steamstatic.com/store_trailers/2694490/435752081/9a36f030505903330020f379c1103748c9f2000c/1795038087/hls_264_master.m3u8?t=1795039023",
+            "https://video.akamai.steamstatic.com/store_trailers/2694490/1436840122/ad7c0be7d0638207ea32db009837ddcd487e07a4/1795037247/hls_264_master.m3u8?t=1795039024",
+            "https://video.akamai.steamstatic.com/store_trailers/2694490/229883350/9c6f021b905deb6968ff3beacdc8feaad6a46ded/1793993444/hls_264_master.m3u8?t=1794003936"
+          ]
         },
         "parsed_at": "2026-12-21T17:21:35+03:00"
       }
     ]
-  }
+  },
+  "is_free": true,
+  "price_text": "Бесплатно"
 }

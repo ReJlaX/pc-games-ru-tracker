@@ -37,10 +37,16 @@
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/ss_b55ee5728556d1b52135af967ff5f6c58f64daf6.1920x1080.jpg?t=1708624856",
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/ss_9d1b215bc41b2fc152e68c045c7b9a4d288d2464.1920x1080.jpg?t=1708624856"
           ],
-          "videos": []
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/1326470/541725/76f298f949c4ae5b4257fa2056112f8d34285799/1750672622/hls_264_master.m3u8?t=1677175226",
+            "https://video.akamai.steamstatic.com/store_trailers/1326470/452653/26cd55f7bd9aa55412f8b5fa91b9595b31855830/1750672607/hls_264_master.m3u8?t=1651692528",
+            "https://video.akamai.steamstatic.com/store_trailers/1326470/452652/f4a8153a2aa101c8594446b339036cb3d28cf601/1750672607/hls_264_master.m3u8?t=1651692533",
+            "https://video.akamai.steamstatic.com/store_trailers/1326470/452649/778a07f24e46b06fa82e33b781e31f209a828ce7/1750672601/hls_264_master.m3u8?t=1651692538"
+          ]
         },
         "parsed_at": "2026-12-21T17:59:33+03:00"
       }
     ]
-  }
+  },
+  "price_text": "~297 руб."
 }

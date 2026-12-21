@@ -37,10 +37,16 @@
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/e2c34987fa3f3893480afed747b0c2ede52e5a31/ss_e2c34987fa3f3893480afed747b0c2ede52e5a31.1920x1080.jpg?t=1797307552",
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/348aae38bc825f667656e5f9c1287761c1d339f7/ss_348aae38bc825f667656e5f9c1287761c1d339f7.1920x1080.jpg?t=1797307552"
           ],
-          "videos": []
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/1623730/1248102289/5810f9197a1aa0ad560333997b04947d443c7bcd/1783607226/hls_264_master.m3u8?t=1783652949",
+            "https://video.akamai.steamstatic.com/store_trailers/1623730/1843924597/b5700fe6816f3cf7a0fd30d3dc1e13434a5c899c/1797305713/hls_264_master.m3u8?t=1797307549",
+            "https://video.akamai.steamstatic.com/store_trailers/1623730/1835768144/fe4d152e82cc30c4a0c6b66de7a4326410e0cf5d/1780700542/hls_264_master.m3u8?t=1780701306",
+            "https://video.akamai.steamstatic.com/store_trailers/1623730/1418319105/d12bcbd6577661c0cb44e09cf732f86685682ea3/1796373290/hls_264_master.m3u8?t=1796374665"
+          ]
         },
         "parsed_at": "2026-12-21T17:21:35+03:00"
       }
     ]
-  }
+  },
+  "price_text": "~770 руб."
 }

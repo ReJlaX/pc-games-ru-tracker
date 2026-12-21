@@ -1,0 +1,54 @@
+{
+  "id": "homeguard",
+  "title": "Homeguard",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502660/dbd7f021349064bc736d8c182e0641ac312b75b7/header.jpg?t=1797857116",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Казуальные игры, Инди",
+  "is_free": false,
+  "price_text": "~348 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-22T00:15:21+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-21",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра вышла в полноценный релиз 21 декабря 2026 года. Доступны одиночный режим и кооператив.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502660/2ce76445080c4b25408fa2a2d523745034ffdedd/ss_2ce76445080c4b25408fa2a2d523745034ffdedd.1920x1080.jpg?t=1797857116",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502660/9cd4dedbc10d9e99ffb6f29812a02c75777f70bd/ss_9cd4dedbc10d9e99ffb6f29812a02c75777f70bd.1920x1080.jpg?t=1797857116",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502660/7cb13c55b89a7397a0f4df24e4cac5df30f69979/ss_7cb13c55b89a7397a0f4df24e4cac5df30f69979.1920x1080.jpg?t=1797857116",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502660/4e6ac9491f6be754e2672b9c8ee51101f73f2f02/ss_4e6ac9491f6be754e2672b9c8ee51101f73f2f02.1920x1080.jpg?t=1797857116",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502660/6ed83f87c118562d42b7b79cf9912bc433fcc2a9/ss_6ed83f87c118562d42b7b79cf9912bc433fcc2a9.1920x1080.jpg?t=1797857116",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502660/cd0e9e4bd8148215921f132459f85106c5b99df6/ss_cd0e9e4bd8148215921f132459f85106c5b99df6.1920x1080.jpg?t=1797857116",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502660/64a5fe82cc55a5d3bec2121c09b84fd3bcf4cc07/ss_64a5fe82cc55a5d3bec2121c09b84fd3bcf4cc07.1920x1080.jpg?t=1797857116",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502660/6ac365d9dd6a94da0b6a4d03a958e4f1650030be/ss_6ac365d9dd6a94da0b6a4d03a958e4f1650030be.1920x1080.jpg?t=1797857116",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502660/920bd81c5f0aa1d567e4b46daa9ecde3e2743686/ss_920bd81c5f0aa1d567e4b46daa9ecde3e2743686.1920x1080.jpg?t=1797857116",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502660/486ef574305f833d61d2de5b0176e78f010457bb/ss_486ef574305f833d61d2de5b0176e78f010457bb.1920x1080.jpg?t=1797857116"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/4502660/1384550839/b079c8c27379ab3e79ffcc63bd3c9dbfef245c47/1797719841/hls_264_master.m3u8?t=1797720203"
+          ]
+        },
+        "parsed_at": "2026-12-22T00:15:21+03:00"
+      }
+    ]
+  }
+}
