@@ -62,7 +62,7 @@ SYSTEM_PROMPT = (
     "Иначе верни СТРОГО валидный JSON без markdown с полями: "
     "game_title (официальное название игры), "
     "stage (Анонс, Альфа, ЗБТ, ОБТ, Ранний доступ или Релиз), "
-    "date_start (YYYY-MM-DD или null, выдумывать даты ЗАПРЕНО), "
+    "date_start (YYYY-MM-DD или null, выдумывать даты ЗАПРЕЩЕНО), "
     "date_end (YYYY-MM-DD или null), "
     "region (РФ, СНГ, Глобальный с РФ или Не указан), "
     "access_type (открытый, ключи, наборы, предзаказ или не указано), "
@@ -191,9 +191,9 @@ def extract_media_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, Lis
 def enrich_media_from_steam(item: Dict[str, Any], canonical_title: str) -> None:
     if item.get("source") == "Steam":
         return
-        clean_q = canonical_title.split(":")[0].strip() if ":" in canonical_title else canonical_title.strip()
     host = "".join(["https://", "store.", "steampowered.", "com"])
-    for q in dict.fromkeys([canonical_title.strip(), clean_q]):
+    queries = list(dict.fromkeys([canonical_title.strip(), canonical_title.split(":")[0].strip()]))
+    for q in queries:
         if len(q) < 3:
             continue
         try:
@@ -229,7 +229,6 @@ def enrich_media_from_steam(item: Dict[str, Any], canonical_title: str) -> None:
                         return
         except Exception:
             pass
-
 def discover_steam_trending_ids() -> List[int]:
     ids: List[int] = []
     try:
@@ -451,6 +450,7 @@ def merge_and_save_game(item: Dict[str, Any], hashes: Dict[str, str], updated_at
         "updated_at": updated_at,
         "stages": {s: [] for s in STAGES_ORDER}
     })
+
     stage = ai_fact.get("stage", "Анонс")
     if stage not in STAGES_ORDER:
         stage = "Анонс"
@@ -521,7 +521,6 @@ def merge_and_save_game(item: Dict[str, Any], hashes: Dict[str, str], updated_at
         "has_conflict": card["has_conflict"],
         "updated_at": card["updated_at"]
     }
-
 def backfill_existing_cards(index_map: Dict[str, Any], limit: int = 25) -> int:
     enriched_count = 0
     for gid, idx_entry in list(index_map.items()):
@@ -585,6 +584,7 @@ def backfill_existing_cards(index_map: Dict[str, Any], limit: int = 25) -> int:
         enriched_count += 1
         time.sleep(0.35)
     return enriched_count
+
 def main() -> None:
     ensure_dirs()
     updated_at = now_msk_iso()
