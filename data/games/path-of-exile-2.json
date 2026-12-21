@@ -1,0 +1,35 @@
+{
+  "id": "path-of-exile-2",
+  "title": "Path of Exile 2",
+  "cover_url": "",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "ПК-игра",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T17:21:35+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "GoHa.ru",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "summary": "Состоялся релиз игры версии 1.0. Команда разработчиков приступила к исправлению эндгейма и балансу первой лиги.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T17:21:35+03:00"
+      }
+    ]
+  }
+}

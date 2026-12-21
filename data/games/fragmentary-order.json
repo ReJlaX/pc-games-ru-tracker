@@ -1,0 +1,37 @@
+{
+  "id": "fragmentary-order",
+  "title": "Fragmentary Order",
+  "cover_url": "https://images.stopgame.ru/news/2026/12/21/LNM4Cm06.jpg",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "ПК-игра",
+  "current_stage": "Альфа",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T17:21:35+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [
+      {
+        "source": "StopGame.ru",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "summary": "Запуск альфа-версии игры Fragmentary Order был отложен на неопределенный срок для проведения финальных улучшений и оптимизации сборки.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://images.stopgame.ru/news/2026/12/21/LNM4Cm06.jpg"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T17:21:35+03:00"
+      }
+    ],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}
