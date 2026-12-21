@@ -1,7 +1,59 @@
 {
-  "updated_at_msk": "2026-12-21T17:21:35+03:00",
-  "total_games": 20,
+  "updated_at_msk": "2026-12-21T17:59:33+03:00",
+  "total_games": 24,
   "games": [
+    {
+      "id": "atomic-heart-the-cube",
+      "title": "Atomic Heart: The CUBE",
+      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/79832148243732e804e2dda26509583e2206090c/header.jpg?t=1797864978",
+      "current_stage": "Анонс",
+      "date_start": null,
+      "date_end": null,
+      "store": "VK Play / Steam",
+      "ru_localization": true,
+      "genre": "Шутер / Экшен",
+      "has_conflict": false,
+      "updated_at": "2026-12-21T17:59:33+03:00"
+    },
+    {
+      "id": "shovel-that-snow-nordic-cleaner",
+      "title": "Shovel That Snow: Nordic Cleaner",
+      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/846d8a3b4438a43ff528957ff83559ccfe8f9b1f/header.jpg?t=1797833017",
+      "current_stage": "Анонс",
+      "date_start": null,
+      "date_end": null,
+      "store": "Steam",
+      "ru_localization": true,
+      "genre": "Казуальные игры, Инди, Симуляторы",
+      "has_conflict": false,
+      "updated_at": "2026-12-21T17:59:33+03:00"
+    },
+    {
+      "id": "sons-of-the-forest",
+      "title": "Sons Of The Forest",
+      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+      "current_stage": "Релиз",
+      "date_start": "2024-02-22",
+      "date_end": null,
+      "store": "Steam",
+      "ru_localization": true,
+      "genre": "Экшены, Приключенческие игры, Инди",
+      "has_conflict": false,
+      "updated_at": "2026-12-21T17:59:33+03:00"
+    },
+    {
+      "id": "bodycam",
+      "title": "Bodycam",
+      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "current_stage": "Ранний доступ",
+      "date_start": "2024-06-07",
+      "date_end": null,
+      "store": "Steam",
+      "ru_localization": true,
+      "genre": "Экшены, Инди, Многопользовательские игры",
+      "has_conflict": false,
+      "updated_at": "2026-12-21T17:59:33+03:00"
+    },
     {
       "id": "palworld",
       "title": "Palworld",

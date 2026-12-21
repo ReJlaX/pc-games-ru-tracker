@@ -1,0 +1,46 @@
+{
+  "id": "atomic-heart-the-cube",
+  "title": "Atomic Heart: The CUBE",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/79832148243732e804e2dda26509583e2206090c/header.jpg?t=1797864978",
+  "store": "VK Play / Steam",
+  "ru_localization": true,
+  "genre": "Шутер / Экшен",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T17:59:33+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Редакция NRuGamez",
+        "date_start": null,
+        "date_end": null,
+        "region": "РФ / СНГ",
+        "access_type": "Ожидается",
+        "wipe_info": "нет данных",
+        "summary": "Официальный анонс новой игры во вселенной Atomic Heart от студии Mundfish. Дата выхода пока не объявлена.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/6cccf5234fe045a4c5d126e3558440e0a731b4d0/ss_6cccf5234fe045a4c5d126e3558440e0a731b4d0.1920x1080.jpg?t=1797864978",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/554e15364cea88c932ebda3d9ab0204c36b3e64f/ss_554e15364cea88c932ebda3d9ab0204c36b3e64f.1920x1080.jpg?t=1797864978",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/a2475c2499198ed8ca00567e784c5d0e4c7e654e/ss_a2475c2499198ed8ca00567e784c5d0e4c7e654e.1920x1080.jpg?t=1797864978",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/24d7a18edf6500cfc7a5b47dfa2cb2e9d87a53b4/ss_24d7a18edf6500cfc7a5b47dfa2cb2e9d87a53b4.1920x1080.jpg?t=1797864978",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/2158053339cb9a8cee2dc28d13f76149f29a3c05/ss_2158053339cb9a8cee2dc28d13f76149f29a3c05.1920x1080.jpg?t=1797864978",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/78c01ca3f04d9c0f9b793a49016fb13b7a6f31d2/ss_78c01ca3f04d9c0f9b793a49016fb13b7a6f31d2.1920x1080.jpg?t=1797864978",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/a9788f3bff3431ec3a9b0b4e55cb4a31254d789f/ss_a9788f3bff3431ec3a9b0b4e55cb4a31254d789f.1920x1080.jpg?t=1797864978",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/252fbd1c3298d5cfb72f9043ada8be8ca76758f7/ss_252fbd1c3298d5cfb72f9043ada8be8ca76758f7.1920x1080.jpg?t=1797864978",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/eaf4bf793869d5e14faa6f041d09fcf696e54047/ss_eaf4bf793869d5e14faa6f041d09fcf696e54047.1920x1080.jpg?t=1797864978",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230430/c2c287c85ff6867899297386f8ecbaa1c2e0e2ff/ss_c2c287c85ff6867899297386f8ecbaa1c2e0e2ff.1920x1080.jpg?t=1797864978"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T17:59:33+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}
