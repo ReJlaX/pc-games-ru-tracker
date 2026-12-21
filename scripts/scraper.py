@@ -191,7 +191,7 @@ def extract_media_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, Lis
 def enrich_media_from_steam(item: Dict[str, Any], canonical_title: str) -> None:
     if item.get("source") == "Steam":
         return
-    clean_q = re.sub(r"[:\-–\]\s*.*$", "", canonical_title).strip() if ":" in canonical_title else canonical_title.strip()
+        clean_q = canonical_title.split(":")[0].strip() if ":" in canonical_title else canonical_title.strip()
     host = "".join(["https://", "store.", "steampowered.", "com"])
     for q in dict.fromkeys([canonical_title.strip(), clean_q]):
         if len(q) < 3:
