@@ -3,6 +3,8 @@ name: Daily PC RU Games Scraper (14:00 MSK)
 on:
   schedule:
     - cron: '0 11 * * *'
+    - cron: '15 11 * * *'
+    - cron: '35 11 * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,10 +17,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
