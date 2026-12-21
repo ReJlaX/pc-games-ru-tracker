@@ -1,0 +1,52 @@
+{
+  "id": "clayboo",
+  "title": "Clayboo",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/5d6093266cacdbf7384434dca05c076e38e6f0bf/header.jpg?t=1797782471",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Казуальные игры",
+  "is_free": false,
+  "price_text": "~135,63 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T23:01:07+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-21",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Clayboo вышла в релиз в Steam 21 декабря 2026 года. Демоверсия игры была удалена из магазина в связи с выходом полной версии.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/a92620b03c6c4b1bb03de47d173eb46013b9c493/ss_a92620b03c6c4b1bb03de47d173eb46013b9c493.1920x1080.jpg?t=1797782471",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/b3620962118a24835df1f79b09d40d06cbe9b4d4/ss_b3620962118a24835df1f79b09d40d06cbe9b4d4.1920x1080.jpg?t=1797782471",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/8ff69460c0059b19e81fd1b8e70e69cb5bea8911/ss_8ff69460c0059b19e81fd1b8e70e69cb5bea8911.1920x1080.jpg?t=1797782471",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/770c122f8b41b51080799371cd5b937bc3f49c77/ss_770c122f8b41b51080799371cd5b937bc3f49c77.1920x1080.jpg?t=1797782471",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/f0a97cc7a3a1359c9726379f075315743804f062/ss_f0a97cc7a3a1359c9726379f075315743804f062.1920x1080.jpg?t=1797782471",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/94b2376019f72fc6bab1882691026f51493fc927/ss_94b2376019f72fc6bab1882691026f51493fc927.1920x1080.jpg?t=1797782471",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/bb50da5f6ebba14b085eb8ed1617d4ddc92113d7/ss_bb50da5f6ebba14b085eb8ed1617d4ddc92113d7.1920x1080.jpg?t=1797782471",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/ca1975413ef54b4c3b04e7728211b63c14308594/ss_ca1975413ef54b4c3b04e7728211b63c14308594.1920x1080.jpg?t=1797782471",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/d5e4021b22dbb2401585c1177a0de02eca45593a/ss_d5e4021b22dbb2401585c1177a0de02eca45593a.1920x1080.jpg?t=1797782471",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/565ecb2605e1419d3dbdb46e8e3db525b6bcbb5e/ss_565ecb2605e1419d3dbdb46e8e3db525b6bcbb5e.1920x1080.jpg?t=1797782471"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T23:01:07+03:00"
+      }
+    ]
+  }
+}

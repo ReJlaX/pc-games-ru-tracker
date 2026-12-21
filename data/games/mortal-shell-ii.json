@@ -1,0 +1,53 @@
+{
+  "id": "mortal-shell-ii",
+  "title": "Mortal Shell II",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/0a4c23b70ced29fac344186ea564dae67c80cfd6/header.jpg?t=1795971855",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Экшены, Ролевые игры",
+  "is_free": false,
+  "price_text": "~1609 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T23:01:07+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "StopGame.ru",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Продажи ролевого экшена Mortal Shell II превысили 1 миллион копий за 4 месяца после релиза.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/a38e76ebe240fb97b0d81e5a38569c0991d3ca63/ss_a38e76ebe240fb97b0d81e5a38569c0991d3ca63.1920x1080.jpg?t=1795971855",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/25aef0e6c4291d8708b53c5e8aaa66bc9859592f/ss_25aef0e6c4291d8708b53c5e8aaa66bc9859592f.1920x1080.jpg?t=1795971855",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/c00a163b2843460386cad95df44de5d47a79fc26/ss_c00a163b2843460386cad95df44de5d47a79fc26.1920x1080.jpg?t=1795971855",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/c38138e1c7c7c84636a08b2729bd983728f2c597/ss_c38138e1c7c7c84636a08b2729bd983728f2c597.1920x1080.jpg?t=1795971855",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/5d8abca2b0c59292425e091aeb013f1eca948cbb/ss_5d8abca2b0c59292425e091aeb013f1eca948cbb.1920x1080.jpg?t=1795971855",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/8109ee13458b04eb59cad18872996c3f802e7d7f/ss_8109ee13458b04eb59cad18872996c3f802e7d7f.1920x1080.jpg?t=1795971855",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/8297dcfff135bf0d0ab519bf535b183979c1b718/ss_8297dcfff135bf0d0ab519bf535b183979c1b718.1920x1080.jpg?t=1795971855",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/cb7f0b41a6bbe71705bd0971dcaa0df3dd146381/ss_cb7f0b41a6bbe71705bd0971dcaa0df3dd146381.1920x1080.jpg?t=1795971855",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/3888851f686fdda4dd9831ec309056bc79b03413/ss_3888851f686fdda4dd9831ec309056bc79b03413.1920x1080.jpg?t=1795971855",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/20cf47b479113b64ef1284ccdaaf049989073000/ss_20cf47b479113b64ef1284ccdaaf049989073000.1920x1080.jpg?t=1795971855",
+            "https://images.stopgame.ru/news/2026/12/21/r4UbZWIag.jpg"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T23:01:07+03:00"
+      }
+    ]
+  }
+}

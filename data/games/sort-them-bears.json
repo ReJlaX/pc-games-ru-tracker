@@ -1,0 +1,50 @@
+{
+  "id": "sort-them-bears",
+  "title": "Sort Them Bears",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656960/9f8ee3ef81d990a57c9019b67b4da0c2f6bb5376/header.jpg?t=1796728362",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди, Симуляторы",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "Бесплатная демоверсия игры доступна в Steam.",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T23:01:07+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": null,
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "открытый",
+        "wipe_info": "нет данных",
+        "beta_how_to": "Бесплатная демоверсия игры доступна в Steam.",
+        "beta_url": "",
+        "summary": "Вышла бесплатная демоверсия игры Sort Them Bears в Steam, включающая четыре дисплея для сортировки мишек и постройку миниатюрного кафе.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656960/dafc8248ec289ce8b96380624240d02b502da27d/ss_dafc8248ec289ce8b96380624240d02b502da27d.1920x1080.jpg?t=1796728362",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656960/1ab9b2bfa3b292b848ceac20182a6d5ef8a4257c/ss_1ab9b2bfa3b292b848ceac20182a6d5ef8a4257c.1920x1080.jpg?t=1796728362",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656960/7ed90b93f16247ca437c080e32a8344ffccd5d4e/ss_7ed90b93f16247ca437c080e32a8344ffccd5d4e.1920x1080.jpg?t=1796728362",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656960/0c19a0ab7be6c74bc054b2b9c1c594a004eece43/ss_0c19a0ab7be6c74bc054b2b9c1c594a004eece43.1920x1080.jpg?t=1796728362",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656960/188cf18d0f8dbd3b370129b163ec311b8c29eb61/ss_188cf18d0f8dbd3b370129b163ec311b8c29eb61.1920x1080.jpg?t=1796728362",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656960/adc6330730226febdd2aafe56ae16d9d3cf3ed62/ss_adc6330730226febdd2aafe56ae16d9d3cf3ed62.1920x1080.jpg?t=1796728362",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656960/6c3b7d68a87b93a4f42010d15c47d547b3afe389/ss_6c3b7d68a87b93a4f42010d15c47d547b3afe389.1920x1080.jpg?t=1796728362",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656960/85fff71647f009d0747c72179bd51408c4361cf9/ss_85fff71647f009d0747c72179bd51408c4361cf9.1920x1080.jpg?t=1796728362"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T23:01:07+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

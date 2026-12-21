@@ -1,0 +1,52 @@
+{
+  "id": "stoneera",
+  "title": "StoneEra",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/c3bb3801fe3dd23baeb60995d43f91c2cd8f2637/header.jpg?t=1797831316",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Инди, Симуляторы, Стратегии",
+  "is_free": false,
+  "price_text": "~343,20 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T23:01:07+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-20",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Состоялся полноценный релиз воксельного симулятора колонии StoneEra версии 1.0. Игра охватывает четыре эпохи развития поселения от каменного века до электрификации.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/86701bf12da3cd05f8f7990e960464d4a975f7a8/ss_86701bf12da3cd05f8f7990e960464d4a975f7a8.1920x1080.jpg?t=1797831316",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/c77ba699a15288540e6b13cdb4c98dc7d655335b/ss_c77ba699a15288540e6b13cdb4c98dc7d655335b.1920x1080.jpg?t=1797831316",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/6a9257bfc3cc4bff484bf35550915c5ca14d6fb0/ss_6a9257bfc3cc4bff484bf35550915c5ca14d6fb0.1920x1080.jpg?t=1797831316",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/9c1a9b7ba1a0c215c0820b9395c5e72c5adb46d6/ss_9c1a9b7ba1a0c215c0820b9395c5e72c5adb46d6.1920x1080.jpg?t=1797831316",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/f0539885a09d25a152229d615ad4c671d42b840d/ss_f0539885a09d25a152229d615ad4c671d42b840d.1920x1080.jpg?t=1797831316",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/7bc9251ce29f6a8ef7f7d4170208014c41b4a290/ss_7bc9251ce29f6a8ef7f7d4170208014c41b4a290.1920x1080.jpg?t=1797831316",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/15b829ade71cb1054904864cf5264028416e94e3/ss_15b829ade71cb1054904864cf5264028416e94e3.1920x1080.jpg?t=1797831316",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/fe4cc92a9e06acd9b6d4db0e22547daa2fcc67a7/ss_fe4cc92a9e06acd9b6d4db0e22547daa2fcc67a7.1920x1080.jpg?t=1797831316",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/546b02e04a6ce0ebb47bddd37fbd952ee7a9580a/ss_546b02e04a6ce0ebb47bddd37fbd952ee7a9580a.1920x1080.jpg?t=1797831316",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057770/2049fa00eeb6209a0402a58e4248b2b7068783d9/ss_2049fa00eeb6209a0402a58e4248b2b7068783d9.1920x1080.jpg?t=1797831316"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T23:01:07+03:00"
+      }
+    ]
+  }
+}

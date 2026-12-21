@@ -1,0 +1,52 @@
+{
+  "id": "final-buzzer-idle-basketball-manager",
+  "title": "Final Buzzer : Idle Basketball Manager",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708690/e379182c7b74e3bb8500191ae014cde7832a90be/header.jpg?t=1788225982",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди, Симуляторы",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T23:01:07+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в разработке, статус в Steam — «Скоро выйдет». Точная дата релиза не объявлена.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708690/15fe87228c009008fba56867ec26c57ce8be29df/ss_15fe87228c009008fba56867ec26c57ce8be29df.1920x1080.jpg?t=1788225982",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708690/79a7916c8713cf595d8e4a4ae0e2bcd9b5099b1b/ss_79a7916c8713cf595d8e4a4ae0e2bcd9b5099b1b.1920x1080.jpg?t=1788225982",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708690/298fa3ad67476324b0e48ec6ff16d2d457bcd2c9/ss_298fa3ad67476324b0e48ec6ff16d2d457bcd2c9.1920x1080.jpg?t=1788225982",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708690/9315d39b29eef4f5e85aec6ac779500d9c9f7992/ss_9315d39b29eef4f5e85aec6ac779500d9c9f7992.1920x1080.jpg?t=1788225982",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708690/c69c35e4280a9a22378c5499316c5305c992fcf2/ss_c69c35e4280a9a22378c5499316c5305c992fcf2.1920x1080.jpg?t=1788225982",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708690/518e98fde53765a41dac81ae0c96825e329e8c7a/ss_518e98fde53765a41dac81ae0c96825e329e8c7a.1920x1080.jpg?t=1788225982",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708690/c43ef3db0182984f7ca01bb1eee3414a626347c8/ss_c43ef3db0182984f7ca01bb1eee3414a626347c8.1920x1080.jpg?t=1788225982",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708690/9da1cd35b70101db1ff0f26f8761640a3ffb495c/ss_9da1cd35b70101db1ff0f26f8761640a3ffb495c.1920x1080.jpg?t=1788225982",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708690/f6dca785871ac7a247180548e161bddf6c65fb54/ss_f6dca785871ac7a247180548e161bddf6c65fb54.1920x1080.jpg?t=1788225982",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708690/71970b9fee56f20347e9011a2764863018dc4006/ss_71970b9fee56f20347e9011a2764863018dc4006.1920x1080.jpg?t=1788225982"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T23:01:07+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "little-shit-farm",
+  "title": "Little Shit Farm",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595110/7057142897c95d84763bc300e30851803c15673d/header.jpg?t=1797876351",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди, Симуляторы",
+  "is_free": false,
+  "price_text": "~335 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-21T23:01:07+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-21",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "Прогресс из демоверсии переносится в полную игру",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра вышла в релиз в Steam 21 декабря 2026 года. Доступны одиночный режим и кооператив до четырех игроков, сохранения из демоверсии переносятся в полную игру.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595110/1ba83af1d324aceb2701d1298a7d2d35d8b0c0af/ss_1ba83af1d324aceb2701d1298a7d2d35d8b0c0af.1920x1080.jpg?t=1797876351",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595110/befc556b7059ded2432fdf6d8e3b7f1b12388880/ss_befc556b7059ded2432fdf6d8e3b7f1b12388880.1920x1080.jpg?t=1797876351",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595110/8c437dde91281e5cd08fafcf287889f3f09c34c8/ss_8c437dde91281e5cd08fafcf287889f3f09c34c8.1920x1080.jpg?t=1797876351",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595110/3c7b99f835ef896595c6195ad35be9957b4e483d/ss_3c7b99f835ef896595c6195ad35be9957b4e483d.1920x1080.jpg?t=1797876351",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595110/22b49aa2477cbdc0130be079a655d9e7018911ca/ss_22b49aa2477cbdc0130be079a655d9e7018911ca.1920x1080.jpg?t=1797876351",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595110/6b20688e2f23d39096dc52c0e889cf16b44fde12/ss_6b20688e2f23d39096dc52c0e889cf16b44fde12.1920x1080.jpg?t=1797876351",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595110/716f6c328b635eb5aa85465793a7ea3ec260d078/ss_716f6c328b635eb5aa85465793a7ea3ec260d078.1920x1080.jpg?t=1797876351",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595110/2b68674350428755eaae92f23a165acd46bf73e2/ss_2b68674350428755eaae92f23a165acd46bf73e2.1920x1080.jpg?t=1797876351",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595110/35e601aa492050d689318550e8fbe2c873b557ba/ss_35e601aa492050d689318550e8fbe2c873b557ba.1920x1080.jpg?t=1797876351",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595110/7089d96853aeeaf62303640c2591fd20de43ee1f/ss_7089d96853aeeaf62303640c2591fd20de43ee1f.1920x1080.jpg?t=1797876351"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-21T23:01:07+03:00"
+      }
+    ]
+  }
+}

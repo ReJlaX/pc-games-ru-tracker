@@ -1,13 +1,13 @@
 {
   "id": "priklyucheniya-alisy-na-rabochem-stole",
   "title": "Приключения Алисы на рабочем столе",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/e8c4d4a061f7e137f6d10ca24ff8dd8a41a7e30d/header.jpg?t=1797756621",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/e8c4d4a061f7e137f6d10ca24ff8dd8a41a7e30d/header.jpg?t=1797812218",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Инди, Ролевые игры",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-21T17:21:35+03:00",
+  "updated_at": "2026-12-21T23:01:07+03:00",
   "stages": {
     "Анонс": [
       {
@@ -44,10 +44,12 @@
         "source": "Steam",
         "date_start": "2026-12-20",
         "date_end": null,
-        "region": "Глобальный с РФ",
+        "region": "Не указан",
         "access_type": "не указано",
         "wipe_info": "нет данных",
-        "summary": "Игра вышла 20 декабря 2026 года и регулярно получает обновления с улучшением качества жизни и интерфейса.",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра вышла в Steam 20 декабря 2026 года и регулярно получает обновления с улучшениями качества жизни и интерфейса.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -62,8 +64,10 @@
           ],
           "videos": []
         },
-        "parsed_at": "2026-12-21T17:21:35+03:00"
+        "parsed_at": "2026-12-21T23:01:07+03:00"
       }
     ]
-  }
+  },
+  "is_free": false,
+  "price_text": "~156 руб."
 }
