@@ -35,6 +35,10 @@ MANUAL_UPCOMING_GAMES = [
         "genre": "Шутер / Экшен",
         "region": "РФ / СНГ",
         "access_type": "Ожидается",
+        "is_free": False,
+        "price_text": "Уточняется",
+        "beta_how_to": "",
+        "beta_url": "",
         "summary": "Официальный анонс новой игры во вселенной Atomic Heart от студии Mundfish. Дата выхода пока не объявлена.",
         "cover_url": "",
     },
@@ -63,6 +67,8 @@ SYSTEM_PROMPT = (
     "region (РФ, СНГ, Глобальный с РФ или Не указан), "
     "access_type (открытый, ключи, наборы, предзаказ или не указано), "
     "wipe_info (информация о вайпе прогресса или нет данных), "
+    "beta_how_to (если в тексте описано, как подать заявку/попасть на ЗБТ или ОБТ — 1-2 коротких предложения, иначе пустая строка), "
+    "beta_url (прямая ссылка на регистрацию в тесте из текста, если есть, иначе пустая строка), "
     "summary (1-2 сухих факта без воды на русском языке), "
     "confidence (confirmed или unconfirmed)."
 )
@@ -89,6 +95,8 @@ def save_json(path: Path, payload: Any) -> None:
 def compute_sha256(text: str) -> str:
     normalized = re.sub(r"\s+", " ", text).strip().lower()
     return hashlib.sha256(normalized.encode("utf-8")).hexdigest()
+
+
 def slugify(title: str) -> str:
     slug = re.sub(r"[^a-zA-Z0-9а-яА-ЯёЁ]+", "-", title.lower()).strip("-")
     translit = {
@@ -126,6 +134,37 @@ def passes_hard_filters(title: str, meta_text: str, platforms: List[str], ru_loc
         if not any(h in check_text for h in ru_hints):
             return False, "NO_RU_LOCALIZATION"
     return True, "OK"
+def parse_steam_extra(info: Dict[str, Any], app_id: int) -> Dict[str, Any]:
+    is_free = bool(info.get("is_free", False))
+    price_ov = info.get("price_overview") or {}
+    if is_free:
+        price_text = "Бесплатно"
+    elif price_ov.get("final_formatted"):
+        price_text = f"~{price_ov['final_formatted']}"
+    elif info.get("release_date", {}).get("coming_soon"):
+        price_text = "Скоро"
+    else:
+        price_text = "Платная"
+
+    videos = [
+        m["mp4"]["max"]
+        for m in info.get("movies", [])[:4]
+        if isinstance(m.get("mp4"), dict) and m["mp4"].get("max")
+    ]
+
+    beta_how_to = ""
+    beta_url = ""
+    if info.get("playtest"):
+        beta_how_to = "Открыта запись на тестирование Steam Playtest. Нажмите «Запросить доступ» на странице игры в Steam."
+        beta_url = f"https://steampowered.com{app_id}/"
+
+    return {
+        "is_free": is_free,
+        "price_text": price_text,
+        "videos": videos,
+        "beta_how_to": beta_how_to,
+        "beta_url": beta_url,
+    }
 
 
 def extract_media_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, List[str]]:
@@ -149,9 +188,9 @@ def extract_media_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, Lis
 
 
 def enrich_media_from_steam(item: Dict[str, Any], canonical_title: str) -> None:
-    if item["source"] == "Steam":
+    if item.get("source") == "Steam":
         return
-    clean_q = re.sub(r"[:—–\-]\s*.*$", "", canonical_title).strip() if ":" in canonical_title else canonical_title.strip()
+    clean_q = re.sub(r"[:\-–\]\s*.*$", "", canonical_title).strip() if ":" in canonical_title else canonical_title.strip()
     host = "".join(["https://", "store.", "steampowered.", "com"])
     for q in dict.fromkeys([canonical_title.strip(), clean_q]):
         if len(q) < 3:
@@ -163,7 +202,7 @@ def enrich_media_from_steam(item: Dict[str, Any], canonical_title: str) -> None:
                 n_norm = re.sub(r"[^a-zA-Z0-9а-яА-ЯёЁ]", "", it.get("name", "").lower())
                 if q_norm == n_norm or (len(q_norm) >= 5 and (q_norm in n_norm or n_norm in q_norm)):
                     app_id = it.get("id")
-                    dr = requests.get(f"{host}/api/appdetails?appids={app_id}&l=russian", headers=HEADERS, timeout=10)
+                    dr = requests.get(f"{host}/api/appdetails?appids={app_id}&l=russian&cc=RU", headers=HEADERS, timeout=10)
                     d = dr.json().get(str(app_id), {})
                     if d.get("success"):
                         info = d["data"]
@@ -176,9 +215,21 @@ def enrich_media_from_steam(item: Dict[str, Any], canonical_title: str) -> None:
                         genres = [g["description"] for g in info.get("genres", [])[:3]]
                         if genres and item.get("genre") in ("ПК-игра", "Не указан", ""):
                             item["genre"] = ", ".join(genres)
+                        extra = parse_steam_extra(info, int(app_id))
+                        item["is_free"] = extra["is_free"]
+                        if extra["price_text"] not in ("Платная", "Скоро") or not item.get("price_text"):
+                            item["price_text"] = extra["price_text"]
+                        if extra["videos"]:
+                            old_v = item.get("media", {}).get("videos", [])
+                            item.setdefault("media", {})["videos"] = list(dict.fromkeys(extra["videos"] + old_v))[:6]
+                        if extra["beta_how_to"] and not item.get("beta_how_to"):
+                            item["beta_how_to"] = extra["beta_how_to"]
+                            item["beta_url"] = extra["beta_url"]
                         return
         except Exception:
             pass
+
+
 def discover_steam_trending_ids() -> List[int]:
     ids: List[int] = []
     try:
@@ -198,7 +249,7 @@ def discover_steam_trending_ids() -> List[int]:
 def fetch_steam_game_data(app_id: int) -> Optional[Dict[str, Any]]:
     try:
         steam_store_host = "".join(["https://", "store.", "steampowered.", "com"])
-        details_url = f"{steam_store_host}/api/appdetails?appids={app_id}&l=russian"
+        details_url = f"{steam_store_host}/api/appdetails?appids={app_id}&l=russian&cc=RU"
         r = requests.get(details_url, headers=HEADERS, timeout=15)
         data = r.json().get(str(app_id), {})
         if not data.get("success") or data["data"].get("type") != "game":
@@ -216,7 +267,7 @@ def fetch_steam_game_data(app_id: int) -> Optional[Dict[str, Any]]:
         genres = [g["description"] for g in info.get("genres", [])]
         cover_url = info.get("header_image", "")
         screenshots = [s["path_full"] for s in info.get("screenshots", [])[:10]]
-        videos = [m["mp4"]["max"] for m in info.get("movies", [])[:4] if m.get("mp4", {}).get("max")]
+        extra = parse_steam_extra(info, app_id)
 
         steam_api_host = "".join(["https://", "api.", "steampowered.", "com"])
         news_url = f"{steam_api_host}/ISteamNews/GetNewsForApp/v2/?appid={app_id}&count=4&maxlength=1200"
@@ -234,15 +285,22 @@ def fetch_steam_game_data(app_id: int) -> Optional[Dict[str, Any]]:
             f"Описание: {short_desc}\nНовости:\n" + "\n".join(news_texts)
         )
         return {
-            "source": "Steam", "store": "Steam", "title": title, "cover_url": cover_url,
-            "ru_localization": True, "genre": ", ".join(genres[:3]) if genres else "Не указан",
-            "clean_text": combined_text, "media": {"screenshots": screenshots, "videos": videos}
+            "source": "Steam",
+            "store": "Steam",
+            "title": title,
+            "cover_url": cover_url,
+            "ru_localization": ru_loc,
+            "genre": ", ".join(genres[:3]) if genres else "Не указан",
+            "is_free": extra["is_free"],
+            "price_text": extra["price_text"],
+            "beta_how_to": extra["beta_how_to"],
+            "beta_url": extra["beta_url"],
+            "clean_text": combined_text,
+            "media": {"screenshots": screenshots, "videos": extra["videos"]},
         }
     except Exception as e:
         print(f"[ERR Steam {app_id}] {e}")
         return None
-
-
 def fetch_mmo13_items(limit: int = 12) -> List[Dict[str, Any]]:
     results: List[Dict[str, Any]] = []
     mmo13_host = "".join(["https://", "mmo13.", "ru"])
@@ -265,7 +323,7 @@ def fetch_mmo13_items(limit: int = 12) -> List[Dict[str, Any]]:
             title = h1.get_text(strip=True)
             page_text = g_soup.get_text(" ", strip=True)
             platforms = ["PC"] if re.search(r"\b(PC|ПК|Windows)\b", page_text, re.IGNORECASE) else []
-            ru_loc = bool(re.search(r"(Язык|Локализация)[^.]{0,40}Русск|Русский\s*(язык|интерфейс|субтитры|озвучка)", page_text, re.IGNORECASE))
+            ru_loc = bool(re.search(r"(Язык|Локализация)[^.\n]{0,40}Русск|Русский\s*(язык|интерфейс|субтитры|озвучка)", page_text, re.IGNORECASE))
             ok, reason = passes_hard_filters(title, page_text[:1500], platforms, ru_loc)
             if not ok:
                 print(f"[SKIP MMO13] {title} -> {reason}")
@@ -273,12 +331,22 @@ def fetch_mmo13_items(limit: int = 12) -> List[Dict[str, Any]]:
             og_img = g_soup.find("meta", property="og:image")
             cover_url = og_img["content"] if og_img and og_img.get("content") else ""
             store = "Steam" if "steampowered" in g_resp.text else ("VK Play" if "vkplay" in g_resp.text else "Официальный клиент")
+            is_free = bool(re.search(r"(бесплатн|free[- ]to[- ]play|f2p)", page_text[:2000], re.IGNORECASE))
+            price_text = "Бесплатно" if is_free else "Платная"
             blocks = [el.get_text(" ", strip=True) for el in g_soup.select("p, .game-info, .test-status")]
             results.append({
-                "source": "MMO13", "store": store, "title": title, "cover_url": cover_url,
-                "ru_localization": ru_loc, "genre": "ММО / Экшен",
+                "source": "MMO13",
+                "store": store,
+                "title": title,
+                "cover_url": cover_url,
+                "ru_localization": ru_loc,
+                "genre": "ММО / Экшен",
+                "is_free": is_free,
+                "price_text": price_text,
+                "beta_how_to": "",
+                "beta_url": "",
                 "clean_text": f"Название: {title}\n" + "\n".join(blocks)[:4000],
-                "media": extract_media_from_soup(g_soup, game_url)
+                "media": extract_media_from_soup(g_soup, game_url),
             })
     except Exception as e:
         print(f"[ERR MMO13] {e}")
@@ -309,15 +377,26 @@ def fetch_ru_news_rss() -> List[Dict[str, Any]]:
                     continue
                 enclosure = item.find("enclosure")
                 cover_url = enclosure.attrib.get("url", "") if enclosure is not None else ""
+                is_free = bool(re.search(r"(бесплатн|free[- ]to[- ]play|f2p)", full_lower))
                 results.append({
-                    "source": source_name, "store": "ПК-клиент", "title": title,
-                    "cover_url": cover_url, "ru_localization": True, "genre": "ПК-игра",
+                    "source": source_name,
+                    "store": "ПК-клиент",
+                    "title": title,
+                    "cover_url": cover_url,
+                    "ru_localization": True,
+                    "genre": "ПК-игра",
+                    "is_free": is_free,
+                    "price_text": "Бесплатно" if is_free else "",
+                    "beta_how_to": "",
+                    "beta_url": "",
                     "clean_text": f"Источник: {source_name}\nЗаголовок: {title}\nТекст: {desc[:3000]}",
-                    "media": {"screenshots": [cover_url] if cover_url else [], "videos": []}
+                    "media": {"screenshots": [cover_url] if cover_url else [], "videos": []},
                 })
         except Exception as e:
             print(f"[WARN RSS {source_name}] {e}")
     return results[:15]
+
+
 def call_gemini_extractor(clean_text: str) -> Optional[Dict[str, Any]]:
     if not GEMINI_API_KEY:
         return None
@@ -361,12 +440,21 @@ def merge_and_save_game(item: Dict[str, Any], hashes: Dict[str, str], updated_at
     enrich_media_from_steam(item, canonical_title)
 
     card = load_json(game_file, {
-        "id": game_id, "title": canonical_title, "cover_url": item["cover_url"],
-        "store": item["store"], "ru_localization": item["ru_localization"],
-        "genre": item["genre"], "current_stage": "Анонс", "has_conflict": False,
-        "updated_at": updated_at, "stages": {s: [] for s in STAGES_ORDER}
+        "id": game_id,
+        "title": canonical_title,
+        "cover_url": item["cover_url"],
+        "store": item["store"],
+        "ru_localization": item["ru_localization"],
+        "genre": item["genre"],
+        "is_free": item.get("is_free", False),
+        "price_text": item.get("price_text", ""),
+        "beta_how_to": item.get("beta_how_to", ""),
+        "beta_url": item.get("beta_url", ""),
+        "current_stage": "Анонс",
+        "has_conflict": False,
+        "updated_at": updated_at,
+        "stages": {s: [] for s in STAGES_ORDER}
     })
-
     stage = ai_fact.get("stage", "Анонс")
     if stage not in STAGES_ORDER:
         stage = "Анонс"
@@ -376,11 +464,22 @@ def merge_and_save_game(item: Dict[str, Any], hashes: Dict[str, str], updated_at
         if e.get("source") != item["source"] and e.get("date_start") and new_start and e.get("date_start") != new_start:
             card["has_conflict"] = True
 
+    beta_how = (ai_fact.get("beta_how_to") or item.get("beta_how_to") or "").strip()
+    beta_link = (ai_fact.get("beta_url") or item.get("beta_url") or "").strip()
+
     block = {
-        "source": item["source"], "date_start": new_start, "date_end": ai_fact.get("date_end"),
-        "region": ai_fact.get("region", "Не указан"), "access_type": ai_fact.get("access_type", "не указано"),
-        "wipe_info": ai_fact.get("wipe_info", "нет данных"), "summary": ai_fact.get("summary", ""),
-        "confidence": ai_fact.get("confidence", "unconfirmed"), "media": item["media"], "parsed_at": updated_at
+        "source": item["source"],
+        "date_start": new_start,
+        "date_end": ai_fact.get("date_end"),
+        "region": ai_fact.get("region", "Не указан"),
+        "access_type": ai_fact.get("access_type", "не указано"),
+        "wipe_info": ai_fact.get("wipe_info", "нет данных"),
+        "beta_how_to": beta_how,
+        "beta_url": beta_link,
+        "summary": ai_fact.get("summary", ""),
+        "confidence": ai_fact.get("confidence", "unconfirmed"),
+        "media": item["media"],
+        "parsed_at": updated_at
     }
     entries = [e for e in entries if e.get("source") != item["source"]] + [block]
     card["stages"][stage] = entries
@@ -394,16 +493,37 @@ def merge_and_save_game(item: Dict[str, Any], hashes: Dict[str, str], updated_at
         card["cover_url"] = item["cover_url"]
     if item.get("genre") and card.get("genre") in ("ПК-игра", "Не указан", ""):
         card["genre"] = item["genre"]
+    if "is_free" in item:
+        card["is_free"] = item["is_free"]
+    if item.get("price_text"):
+        card["price_text"] = item["price_text"]
+    if beta_how:
+        card["beta_how_to"] = beta_how
+    if beta_link:
+        card["beta_url"] = beta_link
+
     save_json(game_file, card)
 
     curr_blocks = card["stages"].get(card["current_stage"], [])
     latest = curr_blocks[-1] if curr_blocks else {}
+    videos = latest.get("media", {}).get("videos") or item.get("media", {}).get("videos") or []
     return {
-        "id": card["id"], "title": card["title"], "cover_url": card["cover_url"],
-        "current_stage": card["current_stage"], "date_start": latest.get("date_start"),
-        "date_end": latest.get("date_end"), "store": card["store"],
-        "ru_localization": card["ru_localization"], "genre": card["genre"],
-        "has_conflict": card["has_conflict"], "updated_at": card["updated_at"]
+        "id": card["id"],
+        "title": card["title"],
+        "cover_url": card["cover_url"],
+        "current_stage": card["current_stage"],
+        "date_start": latest.get("date_start"),
+        "date_end": latest.get("date_end"),
+        "store": card["store"],
+        "ru_localization": card["ru_localization"],
+        "genre": card["genre"],
+        "is_free": bool(card.get("is_free", False)),
+        "price_text": card.get("price_text", ""),
+        "trailer_url": videos[0] if videos else "",
+        "beta_how_to": card.get("beta_how_to", ""),
+        "beta_url": card.get("beta_url", ""),
+        "has_conflict": card["has_conflict"],
+        "updated_at": card["updated_at"]
     }
 
 
@@ -419,27 +539,66 @@ def main() -> None:
         gid = slugify(title)
         gfile = GAMES_DIR / f"{gid}.json"
         if not gfile.exists() or gid not in index_map:
-            tmp_item = {"source": "Manual", "cover_url": m.get("cover_url", ""), "genre": m.get("genre", "ПК-игра"), "media": {"screenshots": [], "videos": []}}
+            tmp_item = {
+                "source": "Manual",
+                "cover_url": m.get("cover_url", ""),
+                "genre": m.get("genre", "ПК-игра"),
+                "is_free": m.get("is_free", False),
+                "price_text": m.get("price_text", ""),
+                "beta_how_to": m.get("beta_how_to", ""),
+                "beta_url": m.get("beta_url", ""),
+                "media": {"screenshots": [], "videos": []}
+            }
             enrich_media_from_steam(tmp_item, title)
+            videos = tmp_item.get("media", {}).get("videos", [])
             card = {
-                "id": gid, "title": title, "cover_url": tmp_item["cover_url"],
-                "store": m.get("store", "ПК-клиент"), "ru_localization": True,
-                "genre": tmp_item["genre"], "current_stage": m.get("stage", "Анонс"),
-                "has_conflict": False, "updated_at": updated_at,
+                "id": gid,
+                "title": title,
+                "cover_url": tmp_item["cover_url"],
+                "store": m.get("store", "ПК-клиент"),
+                "ru_localization": True,
+                "genre": tmp_item["genre"],
+                "is_free": tmp_item.get("is_free", False),
+                "price_text": tmp_item.get("price_text", ""),
+                "beta_how_to": tmp_item.get("beta_how_to", ""),
+                "beta_url": tmp_item.get("beta_url", ""),
+                "current_stage": m.get("stage", "Анонс"),
+                "has_conflict": False,
+                "updated_at": updated_at,
                 "stages": {s: [] for s in STAGES_ORDER}
             }
             card["stages"][card["current_stage"]] = [{
-                "source": "Редакция NRuGamez", "date_start": None, "date_end": None,
-                "region": m.get("region", "РФ / СНГ"), "access_type": m.get("access_type", "Ожидается"),
-                "wipe_info": "нет данных", "summary": m.get("summary", ""),
-                "confidence": "confirmed", "media": tmp_item["media"], "parsed_at": updated_at
+                "source": "Редакция NRuGamez",
+                "date_start": None,
+                "date_end": None,
+                "region": m.get("region", "РФ / СНГ"),
+                "access_type": m.get("access_type", "Ожидается"),
+                "wipe_info": "нет данных",
+                "beta_how_to": card["beta_how_to"],
+                "beta_url": card["beta_url"],
+                "summary": m.get("summary", ""),
+                "confidence": "confirmed",
+                "media": tmp_item["media"],
+                "parsed_at": updated_at
             }]
             save_json(gfile, card)
             index_map[gid] = {
-                "id": gid, "title": title, "cover_url": card["cover_url"],
-                "current_stage": card["current_stage"], "date_start": None, "date_end": None,
-                "store": card["store"], "ru_localization": True, "genre": card["genre"],
-                "has_conflict": False, "updated_at": updated_at
+                "id": gid,
+                "title": title,
+                "cover_url": card["cover_url"],
+                "current_stage": card["current_stage"],
+                "date_start": None,
+                "date_end": None,
+                "store": card["store"],
+                "ru_localization": True,
+                "genre": card["genre"],
+                "is_free": card["is_free"],
+                "price_text": card["price_text"],
+                "trailer_url": videos[0] if videos else "",
+                "beta_how_to": card["beta_how_to"],
+                "beta_url": card["beta_url"],
+                "has_conflict": False,
+                "updated_at": updated_at
             }
 
     ai_calls = 0
@@ -456,7 +615,8 @@ def main() -> None:
         entry = merge_and_save_game(it, hashes, updated_at)
         if entry:
             index_map[entry["id"]] = entry
-        return True
+            return True
+        return False
 
     watchlist_file = DATA_DIR / "watchlist_steam.json"
     base_ids = load_json(watchlist_file, [])
