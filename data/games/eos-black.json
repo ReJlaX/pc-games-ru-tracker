@@ -1,0 +1,41 @@
+{
+  "id": "eos-black",
+  "title": "EOS Black",
+  "cover_url": "",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "ПК-игра",
+  "is_free": false,
+  "price_text": "",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "ЗБТ",
+  "has_conflict": false,
+  "updated_at": "2026-12-22T20:49:40+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [
+      {
+        "source": "GoHa.ru",
+        "date_start": "2024-12-27",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "27 декабря EOS Black запустит бета-тест осад. Полноценный старт Siege Warfare запланирован на январь 2027 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [],
+          "videos": []
+        },
+        "parsed_at": "2026-12-22T20:49:40+03:00"
+      }
+    ],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

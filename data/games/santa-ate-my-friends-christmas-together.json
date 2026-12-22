@@ -1,0 +1,53 @@
+{
+  "id": "santa-ate-my-friends-christmas-together",
+  "title": "Santa Ate My Friends: Christmas Together",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/d8d7fc0203d59b1ae0070b12bbfc25c09609430d/header.jpg?t=1797607131",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-22T20:49:40+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-22",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Анонсирована кооперативная хоррор-комедия для 1–4 игроков с выходом 22 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/34a79b7246b5b81debc94a5d715713ee9d737964/ss_34a79b7246b5b81debc94a5d715713ee9d737964.1920x1080.jpg?t=1797607131",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/2ba54912370c1b467f3d78f13a8fac4867185b5a/ss_2ba54912370c1b467f3d78f13a8fac4867185b5a.1920x1080.jpg?t=1797607131",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/ddc3c45026a5d02908ae49f23d90ad39763e9435/ss_ddc3c45026a5d02908ae49f23d90ad39763e9435.1920x1080.jpg?t=1797607131",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/f060a1eccf5c77381958985f03be70662997f724/ss_f060a1eccf5c77381958985f03be70662997f724.1920x1080.jpg?t=1797607131",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/9ae7a0fbf72897d9a47899cc7d6712808e4d420d/ss_9ae7a0fbf72897d9a47899cc7d6712808e4d420d.1920x1080.jpg?t=1797607131",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/cc1686d2fbf2ba5f18bd5ffc1cc9383670bd0925/ss_cc1686d2fbf2ba5f18bd5ffc1cc9383670bd0925.1920x1080.jpg?t=1797607131",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/af7a7cab171cd6bb063bef549f7853c6d32222bd/ss_af7a7cab171cd6bb063bef549f7853c6d32222bd.1920x1080.jpg?t=1797607131",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/ead76e66ce266ad80e50a80765ba47c9ffd90f22/ss_ead76e66ce266ad80e50a80765ba47c9ffd90f22.1920x1080.jpg?t=1797607131",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/9bf000aa359dfa1fd5ba16aef885101674561b13/ss_9bf000aa359dfa1fd5ba16aef885101674561b13.1920x1080.jpg?t=1797607131"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5670970/1818654540/e0568a04f24b10301109f57c099b39a997c49de3/1796512343/hls_264_master.m3u8?t=1796562119"
+          ]
+        },
+        "parsed_at": "2026-12-22T20:49:40+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

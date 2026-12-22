@@ -1,0 +1,55 @@
+{
+  "id": "hippos-hate-lava-moon-rescue",
+  "title": "Hippos Hate Lava: Moon Rescue",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606780/747c1c4a73b859c4c6d7dec032bb268c61179923/header.jpg?t=1797825640",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Казуальные игры, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "Нажмите кнопку Request Access на странице игры в Steam, чтобы подать заявку на участие в закрытом тестировании.",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-22T20:49:40+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-22",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "Нажмите кнопку Request Access на странице игры в Steam, чтобы подать заявку на участие в закрытом тестировании.",
+        "beta_url": "",
+        "summary": "Игра находится в разработке, выход запланирован на декабрь 2026 года. Перед релизом проводится небольшое закрытое плейтестирование.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606780/6c7f459943b4d333695c0e315f78c4d6501dcf47/ss_6c7f459943b4d333695c0e315f78c4d6501dcf47.1920x1080.jpg?t=1797825640",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606780/0e6c949af2bfb78d7c11978bed99c738cd0e8d58/ss_0e6c949af2bfb78d7c11978bed99c738cd0e8d58.1920x1080.jpg?t=1797825640",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606780/2d03ed235bdc458b924e41489f60d6cba05be0a2/ss_2d03ed235bdc458b924e41489f60d6cba05be0a2.1920x1080.jpg?t=1797825640",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606780/30ab4f929ac3ab0a0ca96d59f262b1a6975fedbf/ss_30ab4f929ac3ab0a0ca96d59f262b1a6975fedbf.1920x1080.jpg?t=1797825640",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606780/cef19cc35d0986dc44ecc10ee45283e663d0096c/ss_cef19cc35d0986dc44ecc10ee45283e663d0096c.1920x1080.jpg?t=1797825640",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606780/2f0b8233c640f4c83a6b443777be48d3eee4aa98/ss_2f0b8233c640f4c83a6b443777be48d3eee4aa98.1920x1080.jpg?t=1797825640",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606780/b8001207fdd6bcdacb7190feab69752412459ea3/ss_b8001207fdd6bcdacb7190feab69752412459ea3.1920x1080.jpg?t=1797825640",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606780/57f0e25149def9fbb6bb2121b4584ce3d0e30b8f/ss_57f0e25149def9fbb6bb2121b4584ce3d0e30b8f.1920x1080.jpg?t=1797825640",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606780/0b6033be30a1a1ae9b3fe0bd9cae2db2f085ad0e/ss_0b6033be30a1a1ae9b3fe0bd9cae2db2f085ad0e.1920x1080.jpg?t=1797825640",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606780/9a6e82b7964bbad54b1c3b807c109c01d2c8b241/ss_9a6e82b7964bbad54b1c3b807c109c01d2c8b241.1920x1080.jpg?t=1797825640"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5606780/672758626/0e7725aeb88e76352c40756eed375cf38c26477a/1797341623/hls_264_master.m3u8?t=1797347547",
+            "https://video.akamai.steamstatic.com/store_trailers/5606780/2001872756/c731d7a25b771e3617473a787f02fecb76f580fb/1797347234/hls_264_master.m3u8?t=1797347546"
+          ]
+        },
+        "parsed_at": "2026-12-22T20:49:40+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}
