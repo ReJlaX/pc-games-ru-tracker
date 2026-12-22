@@ -1,0 +1,52 @@
+{
+  "id": "geroy-korolevstva-otgoloski",
+  "title": "Герой Королевства: Отголоски",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131800/55c9dfa25404ba05183076531503a056c4b69307/header.jpg?t=1797951721",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Приключенческие игры, Казуальные игры, Инди",
+  "is_free": false,
+  "price_text": "~400 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-22T18:50:53+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-22",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра выходит в полноценный релиз 22 декабря 2026 года после этапа демонстрационной версии.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131800/eb0d50359aea02a02ad0262c5bdd08138646309d/ss_eb0d50359aea02a02ad0262c5bdd08138646309d.1920x1080.jpg?t=1797951721",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131800/c79c3eb63bbc41f029b17d79a79e7d09ba3f856a/ss_c79c3eb63bbc41f029b17d79a79e7d09ba3f856a.1920x1080.jpg?t=1797951721",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131800/a9eee7ce4d92f47d30818467fe13816356fceb17/ss_a9eee7ce4d92f47d30818467fe13816356fceb17.1920x1080.jpg?t=1797951721",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131800/2d3a67b38a09ef059da5c586723429f01c01760a/ss_2d3a67b38a09ef059da5c586723429f01c01760a.1920x1080.jpg?t=1797951721",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131800/de9e4ea3fddb7b367763d497cd9c577396a67004/ss_de9e4ea3fddb7b367763d497cd9c577396a67004.1920x1080.jpg?t=1797951721",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131800/56ab2d967aa4776ae4b25e2ee31c74ab8217b2c7/ss_56ab2d967aa4776ae4b25e2ee31c74ab8217b2c7.1920x1080.jpg?t=1797951721",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131800/1018cad1e9150a4060b3683128272597f5c2a15b/ss_1018cad1e9150a4060b3683128272597f5c2a15b.1920x1080.jpg?t=1797951721",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131800/6fcdf122a3e8577dc8600b62b2218892aca5108f/ss_6fcdf122a3e8577dc8600b62b2218892aca5108f.1920x1080.jpg?t=1797951721"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5131800/85193341/5670e9398c57ce15ec5f07cf0dbb78f9d87d370f/1789724635/hls_264_master.m3u8?t=1789724944"
+          ]
+        },
+        "parsed_at": "2026-12-22T18:50:53+03:00"
+      }
+    ]
+  }
+}

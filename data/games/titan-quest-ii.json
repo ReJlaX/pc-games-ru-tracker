@@ -28,10 +28,16 @@
           "screenshots": [
             "https://images.stopgame.ru/news/2026/12/17/eG2te1T.jpg"
           ],
-          "videos": []
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/1154030/456147547/87fa19d57103482905beeb9f8a76066f7d004516/1790172543/hls_264_master.m3u8?t=1790226434",
+            "https://video.akamai.steamstatic.com/store_trailers/1154030/2099406335/236abf24bbde3cab573f82b12e57626d8696236c/1777283725/hls_264_master.m3u8?t=1777285635",
+            "https://video.akamai.steamstatic.com/store_trailers/1154030/1014729865/14fd466dfe20c0d98bfab705bb6546dd08dfdedb/1753424630/hls_264_master.m3u8?t=1754074729",
+            "https://video.akamai.steamstatic.com/store_trailers/1154030/735749/42bca945ea78c33f5159c1bd7d59e13b44129535/1751196239/hls_264_master.m3u8?t=1722848108"
+          ]
         },
         "parsed_at": "2026-12-21T17:21:35+03:00"
       }
     ]
-  }
+  },
+  "price_text": "~1319 руб."
 }

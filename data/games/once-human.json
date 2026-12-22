@@ -37,10 +37,17 @@
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/bd735ae180637a693851f7162174fd02a6e669fd/ss_bd735ae180637a693851f7162174fd02a6e669fd.1920x1080.jpg?t=1797302355",
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/c01807e6fbec97aa278b54b8ff1c10e093ebc9be/ss_c01807e6fbec97aa278b54b8ff1c10e093ebc9be.1920x1080.jpg?t=1797302355"
           ],
-          "videos": []
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/2139460/346615702/2765525b44925fd61a43b43445b154af07271b5c/1794984656/hls_264_master.m3u8?t=1795054277",
+            "https://video.akamai.steamstatic.com/store_trailers/2139460/658659/d6c272a0074e6e5a5843aa6428ee0a5374ad0efa/1750837294/hls_264_master.m3u8?t=1754647996",
+            "https://video.akamai.steamstatic.com/store_trailers/2139460/665244787/eaf37ad74e6001eb113ca6b87770e4fcc6102d5e/1792639327/hls_264_master.m3u8?t=1792639962",
+            "https://video.akamai.steamstatic.com/store_trailers/2139460/1781919118/330633bfc2ec77089d446159dfa769c5bc85208e/1775700353/hls_264_master.m3u8?t=1775704161"
+          ]
         },
         "parsed_at": "2026-12-20T20:27:18+03:00"
       }
     ]
-  }
+  },
+  "is_free": true,
+  "price_text": "Бесплатно"
 }

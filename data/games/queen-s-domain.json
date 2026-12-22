@@ -28,10 +28,15 @@
           "screenshots": [
             "https://images.stopgame.ru/news/2026/12/17/Vr3ZocKj.jpg"
           ],
-          "videos": []
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/1799840/93229420/5562e283f697bd173d8bed1263923f221bd40d52/1797336463/hls_264_master.m3u8?t=1797517956",
+            "https://video.akamai.steamstatic.com/store_trailers/1799840/1595505907/8f31c901c73ea2dc6084f8295815c5bca4024522/1793272639/hls_264_master.m3u8?t=1793379345",
+            "https://video.akamai.steamstatic.com/store_trailers/1799840/944675660/86fe3a995bfc80adedd61c0c39e4340e6c281b9f/1790672388/hls_264_master.m3u8?t=1790773230"
+          ]
         },
         "parsed_at": "2026-12-21T17:21:35+03:00"
       }
     ]
-  }
+  },
+  "price_text": "~712 руб."
 }

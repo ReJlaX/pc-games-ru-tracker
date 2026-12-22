@@ -1,0 +1,50 @@
+{
+  "id": "funrooms",
+  "title": "FUNROOMS",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3673110/20a0ddce23636046ea0ce2c214f98ddec5f2aa9b/header.jpg?t=1797946368",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Инди, Симуляторы",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-22T18:50:53+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-22",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в разработке, выход в Steam запланирован на 22 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3673110/91a50267666b613982a2cdecbdb2560dd2264a73/ss_91a50267666b613982a2cdecbdb2560dd2264a73.1920x1080.jpg?t=1797946368",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3673110/9abfbedafdb240372fa99afca8a3e21c24f42070/ss_9abfbedafdb240372fa99afca8a3e21c24f42070.1920x1080.jpg?t=1797946368",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3673110/f2ad9bc3a089037aa7bac185717815b6abb60148/ss_f2ad9bc3a089037aa7bac185717815b6abb60148.1920x1080.jpg?t=1797946368",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3673110/94193ae1456ff203203fafd4cf340bf462a7e1d4/ss_94193ae1456ff203203fafd4cf340bf462a7e1d4.1920x1080.jpg?t=1797946368",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3673110/f7ba7d094c07263b27664e96c4be8763e44cc5f8/ss_f7ba7d094c07263b27664e96c4be8763e44cc5f8.1920x1080.jpg?t=1797946368",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3673110/c4801961820d8ce82b9e6c3615b1603ba76f39d9/ss_c4801961820d8ce82b9e6c3615b1603ba76f39d9.1920x1080.jpg?t=1797946368"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/3673110/1375673040/10b8bcbc2ab397383c113fa430b0d06e0bc78dcd/1797869393/hls_264_master.m3u8?t=1797869887"
+          ]
+        },
+        "parsed_at": "2026-12-22T18:50:53+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

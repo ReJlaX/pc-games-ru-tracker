@@ -40,11 +40,15 @@
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257152330/a6841da672040087945ae7ba1dd950285e530786/movie_600x337.jpg?t=1749231600"
           ],
           "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/3114940/825897/238196b9cc2f38e0d2235de2e21712039b64f68a/1750872012/hls_264_master.m3u8?t=1739185802",
+            "https://video.akamai.steamstatic.com/store_trailers/3114940/1346640368/9667199c365609a549cc1ff745ddb3291bf096c5/1750872012/hls_264_master.m3u8?t=1749231600",
             "https://www.youtube.com/embed/ZuAPloA91SY"
           ]
         },
         "parsed_at": "2026-12-20T20:27:18+03:00"
       }
     ]
-  }
+  },
+  "is_free": true,
+  "price_text": "Бесплатно"
 }

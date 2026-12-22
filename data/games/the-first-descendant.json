@@ -7,7 +7,7 @@
   "genre": "Экшены, Приключенческие игры, Ролевые игры",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-20T20:27:18+03:00",
+  "updated_at": "2026-12-22T18:50:53+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -22,7 +22,9 @@
         "region": "Глобальный с РФ",
         "access_type": "открытый",
         "wipe_info": "нет данных",
-        "summary": "Игра находится в стадии полноценного релиза, регулярно получая контентные патчи и горячие исправления.",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в стадии полноценного релиза, регулярно получая контентные обновления, хотфиксы и ивенты.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -35,10 +37,15 @@
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/ss_d9a41e0317205a67119cf5a3bb66c139863e1990.1920x1080.jpg?t=1797403569",
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/ss_4062fa1e55dec8d2ca45cdc7214e8f103679f028.1920x1080.jpg?t=1797403569"
           ],
-          "videos": []
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/2074920/891383181/562f92a06a80939590a44c65afe1cc53abf36d4c/1797402764/hls_264_master.m3u8?t=1797403568",
+            "https://video.akamai.steamstatic.com/store_trailers/2074920/1566792285/800e48fcd4c1591841501ab53db44d8b267a344b/1794892134/hls_264_master.m3u8?t=1794892609"
+          ]
         },
-        "parsed_at": "2026-12-20T20:27:18+03:00"
+        "parsed_at": "2026-12-22T18:50:53+03:00"
       }
     ]
-  }
+  },
+  "is_free": true,
+  "price_text": "Бесплатно"
 }

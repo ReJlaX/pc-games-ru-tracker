@@ -1,0 +1,53 @@
+{
+  "id": "wartales",
+  "title": "Wartales",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/e033bd1b20d1bd28c7d122ab18b595b2c1072600/header_alt_assets_11_russian.jpg?t=1796825500",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Приключенческие игры, Инди, Ролевые игры",
+  "is_free": false,
+  "price_text": "~363 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-22T18:50:53+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "GoHa.ru",
+        "date_start": "2026-12-09",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Для игры Wartales вышло обновление версии 1.0.50034, исправляющее баги после релиза дополнения Knights of Fardensa.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_09714a62ca142a8a1eb27fa5a408cfc168d9e786.1920x1080.jpg?t=1796825500",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_184553d9a5ca514c9fcb11cd8931d5e2f6635223.1920x1080.jpg?t=1796825500",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_e407391b8719bb941b74f6edec9f95f91e9c043b.1920x1080.jpg?t=1796825500",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_6654e16f9b86732b1be46f246bef63359219c02a.1920x1080.jpg?t=1796825500",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_1bfaa045d41a258ee7072078a55738f78a42cbf9.1920x1080.jpg?t=1796825500",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_70c3ff89b9d7552bf92d36e9abbdeca7ba9fd1e5.1920x1080.jpg?t=1796825500",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_901ee7fb10d41c69baf9c85e5c53ffa2cd01d83f.1920x1080.jpg?t=1796825500",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ss_ac248f82d77ff03b33e4412ff7d9ffc74f89d803.1920x1080.jpg?t=1796825500"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/1527950/502094976/f353662ea18b50bf8728220b4091d4f123cfda0b/1794924925/hls_264_master.m3u8?t=1794926826",
+            "https://video.akamai.steamstatic.com/store_trailers/1527950/556057/8fca391a3dce894b1a29a1b11ff9e47b4b81ea2d/1750697971/hls_264_master.m3u8?t=1686821004"
+          ]
+        },
+        "parsed_at": "2026-12-22T18:50:53+03:00"
+      }
+    ]
+  }
+}

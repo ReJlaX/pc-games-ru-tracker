@@ -1,0 +1,53 @@
+{
+  "id": "track-record-music-career-tycoon",
+  "title": "TRACK RECORD: Music Career Tycoon",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657400/57295601edef72b0b4e915000b8ff5512a68f2ac/header.jpg?t=1797042144",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Инди, Симуляторы, Стратегии",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-22T18:50:53+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-22",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в разработке, выход в Steam запланирован на 22 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657400/52b388be0b4fae7db0e5b1834266eaa6062cb91a/ss_52b388be0b4fae7db0e5b1834266eaa6062cb91a.1920x1080.jpg?t=1797042144",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657400/cf3da88a7f4eacbe51e7fbeff20d8b3edbad6a1c/ss_cf3da88a7f4eacbe51e7fbeff20d8b3edbad6a1c.1920x1080.jpg?t=1797042144",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657400/2877e34c2ad597f574a8a80f8fb612c1fa472a1f/ss_2877e34c2ad597f574a8a80f8fb612c1fa472a1f.1920x1080.jpg?t=1797042144",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657400/68d6854b14ec08c2e6758def33dce659e511f3ce/ss_68d6854b14ec08c2e6758def33dce659e511f3ce.1920x1080.jpg?t=1797042144",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657400/669f20189f5ef392a93db33b4f66818badbd7f2c/ss_669f20189f5ef392a93db33b4f66818badbd7f2c.1920x1080.jpg?t=1797042144",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657400/76f9d78a1c07266124a186f803b7479f5ec7bfdf/ss_76f9d78a1c07266124a186f803b7479f5ec7bfdf.1920x1080.jpg?t=1797042144",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657400/8231262c2c89b10334422cd57a5050668672ca8b/ss_8231262c2c89b10334422cd57a5050668672ca8b.1920x1080.jpg?t=1797042144",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657400/72ea5e05c8d2427cb7db88d2989603f295039e78/ss_72ea5e05c8d2427cb7db88d2989603f295039e78.1920x1080.jpg?t=1797042144",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657400/2764dffd1618304b31ff556f5c78ffcda25055d5/ss_2764dffd1618304b31ff556f5c78ffcda25055d5.1920x1080.jpg?t=1797042144"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5657400/1668898906/2db29ed01fbb5a08bc85e89892e9a8dea122aa4b/1795703918/hls_264_master.m3u8?t=1796745185"
+          ]
+        },
+        "parsed_at": "2026-12-22T18:50:53+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

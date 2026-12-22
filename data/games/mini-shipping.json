@@ -1,0 +1,50 @@
+{
+  "id": "mini-shipping",
+  "title": "Mini Shipping",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565910/edbfe5daacbaa064fe156d5a103967b2a1149c06/header.jpg?t=1796876663",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Симуляторы, Стратегии",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-22T18:50:53+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-22",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в разработке, выход в Steam запланирован на 22 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565910/4c4291a940aa7887733d21daa54be617ffb27d61/ss_4c4291a940aa7887733d21daa54be617ffb27d61.1920x1080.jpg?t=1796876663",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565910/8911a3c02ce31d5dee204d1dc192b450f0a70c6d/ss_8911a3c02ce31d5dee204d1dc192b450f0a70c6d.1920x1080.jpg?t=1796876663",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565910/4aeb583abd6b4a65204a27a935689c5f25f57b3a/ss_4aeb583abd6b4a65204a27a935689c5f25f57b3a.1920x1080.jpg?t=1796876663",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565910/d12a04482c29b5c238d4edd5dbe3e83d78a05972/ss_d12a04482c29b5c238d4edd5dbe3e83d78a05972.1920x1080.jpg?t=1796876663",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565910/7655a1f33fbe702df5966e4a45cba1835cfff27b/ss_7655a1f33fbe702df5966e4a45cba1835cfff27b.1920x1080.jpg?t=1796876663",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565910/b60756d37fca40def8be536f1e362a225d298bf8/ss_b60756d37fca40def8be536f1e362a225d298bf8.1920x1080.jpg?t=1796876663"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5565910/835255304/9a0ac59e850fd9a8d5e02cc819116ce5f4dcc3a7/1794321860/hls_264_master.m3u8?t=1796863866"
+          ]
+        },
+        "parsed_at": "2026-12-22T18:50:53+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

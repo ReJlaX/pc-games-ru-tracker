@@ -40,11 +40,17 @@
             "https://img.youtube.com/vi/oox1KZ3rwWE/mqdefault.jpg"
           ],
           "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/230410/129134185/d6a2d9c87b086aaa568daf84e81edb72689a9df2/1796851241/hls_264_master.m3u8?t=1796961149",
+            "https://video.akamai.steamstatic.com/store_trailers/230410/1212546808/f98dc9db849aaa851965dcff0631b2bd7693e69c/1796672276/hls_264_master.m3u8?t=1796832818",
+            "https://video.akamai.steamstatic.com/store_trailers/230410/348086520/d6e17c3aee1de563dbecba09123fcb67e2022218/1790103841/hls_264_master.m3u8?t=1790176464",
+            "https://video.akamai.steamstatic.com/store_trailers/230410/1805733905/334f64957d47e451df8854e0840da5ca03329ecc/1781634802/hls_264_master.m3u8?t=1781709564",
             "https://www.youtube.com/embed/oox1KZ3rwWE"
           ]
         },
         "parsed_at": "2026-12-20T20:27:18+03:00"
       }
     ]
-  }
+  },
+  "is_free": true,
+  "price_text": "Бесплатно"
 }

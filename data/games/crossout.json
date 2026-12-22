@@ -40,11 +40,15 @@
             "https://mmo13.ru/download/content/202612/image_6b1be339ef66f5.16176160.webp"
           ],
           "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/386180/382478304/00b039d9e96c5c5a54f44e9ffc0440c09594ca07/1792665878/hls_264_master.m3u8?t=1792666453",
+            "https://video.akamai.steamstatic.com/store_trailers/386180/1382123514/b319481e64738efa61e23108d4c3703f9d077586/1795161089/hls_264_master.m3u8?t=1795673227",
             "https://www.youtube.com/embed/5_paxIamxO0"
           ]
         },
         "parsed_at": "2026-12-20T20:27:18+03:00"
       }
     ]
-  }
+  },
+  "is_free": true,
+  "price_text": "Бесплатно"
 }
