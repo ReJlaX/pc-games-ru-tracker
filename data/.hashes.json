@@ -5,7 +5,7 @@
   "once-human:Steam": "f15ad08f4c05408ff3d46b94ed92f9ada0d55f0bd9ad9153a06773463757fa0a",
   "music-studio-tycoon:Steam": "9b0a0b80946b0dd47ec7be62bde274a3c0e8d385caa92ea62b348460b08e1884",
   "priklyucheniya-alisy-na-rabochem-stole:Steam": "179119cab266335004226ddae80e13921047d020dd9c25163135f2ff29d21b67",
-  "elden-ring:Steam": "e50fa9ac1c584742ec4d3cb71ddadff8d10a3af7e0b80136a73ed6d68f07fa2e",
+  "elden-ring:Steam": "dfee53400801045bd6cfea7cbb42091d186e9ae3509bba7396a61d7ea2b9b98b",
   "baldur-s-gate-3:Steam": "3acc8fd7b3b6db62ab77f84c3a9a2cfb9a516b8da9c548b36a008937346427cb",
   "astellia:MMO13": "3af6b85a79f883d4a8c54d03b14d4a3f94f10f705248ab68f17ecbd2dcfdab28",
   "mir-korabley:MMO13": "3871893b1ef097b787927110b3c6e867217e757556e61b67b9ae8c5789b910e7",
@@ -60,11 +60,13 @@
   "vstrecha-s-mirom-aira:Steam": "18111b82039b0ac629ab7fef9ae6b579f67852cc3e186f24ec9785719bd14ab1",
   "geroy-korolevstva-otgoloski:Steam": "21465a50bb25ac27a9035d4fac57bd6cae717b0f18c8383ceffe071a87290a5b",
   "mini-shipping:Steam": "d8c30fc2f170710da6caf9b0f77af9998562ace91969f864c8e06c8870c8657c",
-  "funrooms:Steam": "ad4547e1381f3837ec1c655561c69d23826caab71d3f83457d6eec91e0ff8c43",
+  "funrooms:Steam": "3dd3144ee9ab257d0622fe69744a506db29d0dcda0ada1da8a3f58eb77fa34a6",
   "eos-black-zapustit-beta-test-osad-27-dekabrya-v-igre-takzhe-obnovili-dushi-i-kamni:GoHa.ru": "0804566b2ac7a13c7e96c7c78beea7f3c6c875a5206d913464c3d1b7ce2b2928",
   "santa-ate-my-friends-christmas-together:Steam": "0b00df30dbd3902e0627c910109ecfa04f4e55a6984110a6c298b5adc334cb9b",
-  "hippos-hate-lava-moon-rescue:Steam": "a3d25ea6951add1f5d454b3f1e39a50e73916c2fc1f04daecc1f306db85fd4e5",
+  "hippos-hate-lava-moon-rescue:Steam": "46c95f90826eb5dbec2999db7758d7f53124a62fc19ade4224768f34a67aa7f8",
   "hibiki-streamer-studio:Steam": "a844de382e963c88600bb57477530a5243f75088b0ba85406ed0276bb3e16eb9",
   "subtransit-drive:Steam": "95b363be06f42664306f2b23edb988b61d1003340c670122602d9c649694403a",
-  "legacy-of-mind:Steam": "779235b52af533b26b885e28eec94006048316f423ec193c05635f7f694651bd"
+  "legacy-of-mind:Steam": "779235b52af533b26b885e28eec94006048316f423ec193c05635f7f694651bd",
+  "golf-jitsu-3d:Steam": "ef56d10f9c364162dd1b4caf122ea71fd00d89b020334914e19dbfaca3094e58",
+  "squeeze-it-out:Steam": "ce43787a7058d50f61c3669407e766d9c5ce6925bf559d60133a0f4168f3cda3"
 }

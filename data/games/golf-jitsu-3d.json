@@ -1,0 +1,50 @@
+{
+  "id": "golf-jitsu-3d",
+  "title": "Golf-Jitsu 3D",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702340/46e02f0f254ed079504ccaf61089527ab0df89a1/header.jpg?t=1796945663",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Спорт",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-22T21:08:34+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Golf-Jitsu 3D находится в разработке, статус в Steam — 'Скоро выйдет'.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702340/28dece76419bac1176f1b16dae284723b4c08eeb/ss_28dece76419bac1176f1b16dae284723b4c08eeb.1920x1080.jpg?t=1796945663",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702340/e992da68c23305e177cb89b4a70f56e8f6059235/ss_e992da68c23305e177cb89b4a70f56e8f6059235.1920x1080.jpg?t=1796945663",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702340/7c52216628f4a92d4c54e8fec4286f0c7d0208a8/ss_7c52216628f4a92d4c54e8fec4286f0c7d0208a8.1920x1080.jpg?t=1796945663",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702340/962a71ef58f41a9b0b7178426c8eafda2712c0a5/ss_962a71ef58f41a9b0b7178426c8eafda2712c0a5.1920x1080.jpg?t=1796945663",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702340/bddbfcbd4509ab8275030b2912fac80a42b43bc0/ss_bddbfcbd4509ab8275030b2912fac80a42b43bc0.1920x1080.jpg?t=1796945663"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5702340/314188632/06c67a5e84ab86ac7dec71b8d637021fe8374636/1796923302/hls_264_master.m3u8?t=1796945661",
+            "https://video.akamai.steamstatic.com/store_trailers/5702340/995509282/1a308210fd16e89c25a07cab28bb295f7b5d8311/1796923302/hls_264_master.m3u8?t=1796945662"
+          ]
+        },
+        "parsed_at": "2026-12-22T21:08:34+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}
