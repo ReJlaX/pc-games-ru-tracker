@@ -7,17 +7,19 @@
   "genre": "Казуальные игры, Инди, Симуляторы",
   "current_stage": "Анонс",
   "has_conflict": false,
-  "updated_at": "2026-12-21T17:59:33+03:00",
+  "updated_at": "2026-12-22T20:58:24+03:00",
   "stages": {
     "Анонс": [
       {
         "source": "Steam",
         "date_start": null,
         "date_end": null,
-        "region": "Не указан",
+        "region": "Глобальный с РФ",
         "access_type": "не указано",
         "wipe_info": "нет данных",
-        "summary": "Игра находится в разработке, статус в Steam — скоро выйдет.",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра ожидает одобрения от Valve для релиза в Steam. Разработчики завершили создание проекта и занимаются полировкой.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -36,7 +38,7 @@
             "https://video.akamai.steamstatic.com/store_trailers/5342180/1564282915/8bec6e2934e290ee2aadcd2adeb2c12ca297c2c4/1797404174/hls_264_master.m3u8?t=1797404660"
           ]
         },
-        "parsed_at": "2026-12-21T17:59:33+03:00"
+        "parsed_at": "2026-12-22T20:58:24+03:00"
       }
     ],
     "Альфа": [],
@@ -45,5 +47,6 @@
     "Ранний доступ": [],
     "Релиз": []
   },
-  "price_text": "Скоро"
+  "price_text": "Скоро",
+  "is_free": false
 }

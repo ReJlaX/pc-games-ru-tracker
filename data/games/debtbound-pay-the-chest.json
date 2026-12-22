@@ -1,17 +1,17 @@
 {
   "id": "debtbound-pay-the-chest",
   "title": "Debtbound: Pay the Chest",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667730/2b08810cc00e2fc5228a14fb0035245f1ab11c36/header.jpg?t=1796790338",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667730/2b08810cc00e2fc5228a14fb0035245f1ab11c36/header.jpg?t=1797897682",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Инди, Стратегии",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~156 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Анонс",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-21T23:01:07+03:00",
+  "updated_at": "2026-12-22T20:58:24+03:00",
   "stages": {
     "Анонс": [
       {
@@ -49,6 +49,37 @@
     "ЗБТ": [],
     "ОБТ": [],
     "Ранний доступ": [],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-22",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра вышла в Steam 22 декабря 2026 года. Поддерживает русский язык.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667730/5ad4f0ff9d4e84f6501de9aa01dd487827106b4b/ss_5ad4f0ff9d4e84f6501de9aa01dd487827106b4b.1920x1080.jpg?t=1797897682",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667730/530b243d93d91047f9343c9cfe3ba29a7efee061/ss_530b243d93d91047f9343c9cfe3ba29a7efee061.1920x1080.jpg?t=1797897682",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667730/cff9444efcce726caccd3ece682e97f14500fca2/ss_cff9444efcce726caccd3ece682e97f14500fca2.1920x1080.jpg?t=1797897682",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667730/f0a23cb1aeec6711f0c26fcea817b5e48d18d603/ss_f0a23cb1aeec6711f0c26fcea817b5e48d18d603.1920x1080.jpg?t=1797897682",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667730/60a1cb84ee1736041d44b9f206f59f03c7c8b46b/ss_60a1cb84ee1736041d44b9f206f59f03c7c8b46b.1920x1080.jpg?t=1797897682",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667730/0c58d1c49940ef8dd0ac3bf03c2bf755ba076aac/ss_0c58d1c49940ef8dd0ac3bf03c2bf755ba076aac.1920x1080.jpg?t=1797897682",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667730/392498658ce5735f905ff72a22d1c0a6b0426e3a/ss_392498658ce5735f905ff72a22d1c0a6b0426e3a.1920x1080.jpg?t=1797897682",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667730/19c72c7cdf0f17c54e5854c3d9248ec8463705d3/ss_19c72c7cdf0f17c54e5854c3d9248ec8463705d3.1920x1080.jpg?t=1797897682",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667730/f36a6f916c295c836e5c27cbe1a26e84fb1ee931/ss_f36a6f916c295c836e5c27cbe1a26e84fb1ee931.1920x1080.jpg?t=1797897682",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667730/b655b62a04ca3e6c55cb712be15e3c70e32f8488/ss_b655b62a04ca3e6c55cb712be15e3c70e32f8488.1920x1080.jpg?t=1797897682"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5667730/948154375/5cd4b20e03823dae8ab5c87185e31b37b1413e6a/1796647555/hls_264_master.m3u8?t=1796649367"
+          ]
+        },
+        "parsed_at": "2026-12-22T20:58:24+03:00"
+      }
+    ]
   }
 }

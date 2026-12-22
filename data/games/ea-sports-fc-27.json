@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-21T22:59:00+03:00",
+  "updated_at": "2026-12-22T20:58:24+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -23,12 +23,12 @@
         "source": "Steam",
         "date_start": "2026-09-24",
         "date_end": null,
-        "region": "Не указан",
-        "access_type": "не указано",
+        "region": "Глобальный с РФ",
+        "access_type": "предзаказ",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра находится в релизе, в новостях публикуются планы обновлений для сезонов 4 и 5.",
+        "summary": "Игра находится в стадии релиза, в Steam регулярно выходят сезонные обновления и контентные патчи.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -48,7 +48,7 @@
             "https://video.akamai.steamstatic.com/store_trailers/4080220/1363878536/8694e560583523587f1c13c04bd480ad364b30ab/1788365732/hls_264_master.m3u8?t=1790290776"
           ]
         },
-        "parsed_at": "2026-12-21T22:59:00+03:00"
+        "parsed_at": "2026-12-22T20:58:24+03:00"
       }
     ]
   }

@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-21T22:59:00+03:00",
+  "updated_at": "2026-12-22T20:58:24+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -23,12 +23,12 @@
         "source": "Steam",
         "date_start": "2026-12-21",
         "date_end": null,
-        "region": "Не указан",
+        "region": "Глобальный с РФ",
         "access_type": "не указано",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра Cry Wolf заявлена к выходу 21 декабря 2026 года.",
+        "summary": "Игра вышла в Steam 21 декабря 2026 года и уже получает патчи для исправления сетевых ошибок.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -41,10 +41,10 @@
             "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076310/7c2922f398001e461d589ef7cef92eb80906f131/ss_7c2922f398001e461d589ef7cef92eb80906f131.1920x1080.jpg?t=1797858438"
           ],
           "videos": [
-            "https://video.akamai.steamstatic.com/store_trailers/298830/24057/8bfc4fb9b9711958fabc0625c15727fd67c937a3/1751260839/hls_264_master.m3u8?t=1447363166"
+            "https://video.akamai.steamstatic.com/store_trailers/5076310/903498086/932ba9ac2c2abfb6fbaf0924a2733a2443ebfa1b/1793266369/hls_264_master.m3u8?t=1793267236"
           ]
         },
-        "parsed_at": "2026-12-21T22:59:00+03:00"
+        "parsed_at": "2026-12-22T20:58:24+03:00"
       }
     ]
   }

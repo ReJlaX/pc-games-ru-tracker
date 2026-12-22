@@ -1,0 +1,55 @@
+{
+  "id": "legacy-of-mind",
+  "title": "Legacy of Mind",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763910/8f1a5d71b653fc345d0022941f8c96c18df94659/header.jpg?t=1797892358",
+  "store": "Steam",
+  "ru_localization": false,
+  "genre": "Экшены, Приключенческие игры, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-22T20:58:24+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Legacy of Mind полностью переработана после демоверсии и готовится к релизу в течение недели или двух с релизной скидкой.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763910/c7e71d33ac33fd5b4dce4e3f96d9472efccf3e2a/ss_c7e71d33ac33fd5b4dce4e3f96d9472efccf3e2a.1920x1080.jpg?t=1797892358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763910/7242824558c6257cea5a084ee8e77308191694fa/ss_7242824558c6257cea5a084ee8e77308191694fa.1920x1080.jpg?t=1797892358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763910/adc44c0868d83788b6fbc69f9850598b77f07da6/ss_adc44c0868d83788b6fbc69f9850598b77f07da6.1920x1080.jpg?t=1797892358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763910/8f9bc0701abc1731031e896376a7c1df5b9ae8d9/ss_8f9bc0701abc1731031e896376a7c1df5b9ae8d9.1920x1080.jpg?t=1797892358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763910/66ab232915fe775fe88a5150160babea6bd2f4c1/ss_66ab232915fe775fe88a5150160babea6bd2f4c1.1920x1080.jpg?t=1797892358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763910/258a7018c09a30650f782a91651590bdfae3d425/ss_258a7018c09a30650f782a91651590bdfae3d425.1920x1080.jpg?t=1797892358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763910/d8d12600a3c71411c4a0d4cb1474648d7558a585/ss_d8d12600a3c71411c4a0d4cb1474648d7558a585.1920x1080.jpg?t=1797892358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763910/5875ef02b5e43ab8ba56a18fbe6885850a6d9104/ss_5875ef02b5e43ab8ba56a18fbe6885850a6d9104.1920x1080.jpg?t=1797892358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763910/159abbc862272a3b0a2bf21165cd878c82d47720/ss_159abbc862272a3b0a2bf21165cd878c82d47720.1920x1080.jpg?t=1797892358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763910/72d3d7f6c75a5b80d292947f8ffa06f85cd0c7bb/ss_72d3d7f6c75a5b80d292947f8ffa06f85cd0c7bb.1920x1080.jpg?t=1797892358"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/4763910/1556373828/352f2e27cd29b8d2feb4c9970980be3beb10e5f3/1792749219/hls_264_master.m3u8?t=1792753423",
+            "https://video.akamai.steamstatic.com/store_trailers/4763910/1106356724/9f8536a24c8329773b61a6042f2d7274ae35688e/1792751589/hls_264_master.m3u8?t=1796118355"
+          ]
+        },
+        "parsed_at": "2026-12-22T20:58:24+03:00"
+      }
+    ]
+  }
+}

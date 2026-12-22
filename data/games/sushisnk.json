@@ -1,17 +1,17 @@
 {
   "id": "sushisnk",
   "title": "SUSHISNK",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/969cca4a7f47ab312fe2f836ca6c431f64115daa/header.jpg?t=1797646545",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/969cca4a7f47ab312fe2f836ca6c431f64115daa/header.jpg?t=1797890016",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Экшены, Казуальные игры, Инди",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~196 руб.",
   "beta_how_to": "",
   "beta_url": "",
   "current_stage": "Анонс",
   "has_conflict": false,
-  "updated_at": "2026-12-21T22:59:00+03:00",
+  "updated_at": "2026-12-22T20:58:24+03:00",
   "stages": {
     "Анонс": [
       {
@@ -23,25 +23,25 @@
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра SUSHISNK находится в разработке с релизом в Steam 21 декабря 2026 года, доступна бесплатная демоверсия.",
+        "summary": "Игра SUSHISNK имеет бесплатную демоверсию с поддержкой русского языка, релиз полной версии запланирован на 21 декабря 2026 года.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/b44a6ccb872a1f311728387d369a5e7b1c89d290/ss_b44a6ccb872a1f311728387d369a5e7b1c89d290.1920x1080.jpg?t=1797646545",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/aac917539e5be29bdf78bc903a909dff73cd4aa9/ss_aac917539e5be29bdf78bc903a909dff73cd4aa9.1920x1080.jpg?t=1797646545",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/3b835f9f8325702cd41ca15efbfe74d19622dfd6/ss_3b835f9f8325702cd41ca15efbfe74d19622dfd6.1920x1080.jpg?t=1797646545",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/650f50789d17ef5520c4897154d7affe58b40053/ss_650f50789d17ef5520c4897154d7affe58b40053.1920x1080.jpg?t=1797646545",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/9f69db525059b2a6071468722664944f695eb1ee/ss_9f69db525059b2a6071468722664944f695eb1ee.1920x1080.jpg?t=1797646545",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/ff6ac94e27420ac2be70959653598362fdc3d194/ss_ff6ac94e27420ac2be70959653598362fdc3d194.1920x1080.jpg?t=1797646545",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/111e4567bcff6a1dbdc3748c70ac67801692cb34/ss_111e4567bcff6a1dbdc3748c70ac67801692cb34.1920x1080.jpg?t=1797646545",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/421d1fd8165d4c20e3b93d0a393737a1e6d70eca/ss_421d1fd8165d4c20e3b93d0a393737a1e6d70eca.1920x1080.jpg?t=1797646545"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/b44a6ccb872a1f311728387d369a5e7b1c89d290/ss_b44a6ccb872a1f311728387d369a5e7b1c89d290.1920x1080.jpg?t=1797890016",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/aac917539e5be29bdf78bc903a909dff73cd4aa9/ss_aac917539e5be29bdf78bc903a909dff73cd4aa9.1920x1080.jpg?t=1797890016",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/3b835f9f8325702cd41ca15efbfe74d19622dfd6/ss_3b835f9f8325702cd41ca15efbfe74d19622dfd6.1920x1080.jpg?t=1797890016",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/650f50789d17ef5520c4897154d7affe58b40053/ss_650f50789d17ef5520c4897154d7affe58b40053.1920x1080.jpg?t=1797890016",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/9f69db525059b2a6071468722664944f695eb1ee/ss_9f69db525059b2a6071468722664944f695eb1ee.1920x1080.jpg?t=1797890016",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/ff6ac94e27420ac2be70959653598362fdc3d194/ss_ff6ac94e27420ac2be70959653598362fdc3d194.1920x1080.jpg?t=1797890016",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/111e4567bcff6a1dbdc3748c70ac67801692cb34/ss_111e4567bcff6a1dbdc3748c70ac67801692cb34.1920x1080.jpg?t=1797890016",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5332210/421d1fd8165d4c20e3b93d0a393737a1e6d70eca/ss_421d1fd8165d4c20e3b93d0a393737a1e6d70eca.1920x1080.jpg?t=1797890016"
           ],
           "videos": [
             "https://video.akamai.steamstatic.com/store_trailers/5332210/1650198346/0b56097c7fd48ccbd63c917600fa3e830ca66538/1797645769/hls_264_master.m3u8?t=1797646544",
             "https://video.akamai.steamstatic.com/store_trailers/5332210/2055259870/7399b6a3828944d0a7a520903b2eb71adb7b00f9/1794010725/hls_264_master.m3u8?t=1794011113"
           ]
         },
-        "parsed_at": "2026-12-21T22:59:00+03:00"
+        "parsed_at": "2026-12-22T20:58:24+03:00"
       }
     ],
     "Альфа": [],

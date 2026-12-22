@@ -1,17 +1,17 @@
 {
   "id": "n-bet",
   "title": "NÖBET",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173990/a3211149df53ef1755dbd43ab68a5b7973bb5fcf/header.jpg?t=1797848226",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173990/a3211149df53ef1755dbd43ab68a5b7973bb5fcf/header.jpg?t=1797954775",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Приключенческие игры, Инди",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~288 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Анонс",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-22T18:50:53+03:00",
+  "updated_at": "2026-12-22T20:58:24+03:00",
   "stages": {
     "Анонс": [
       {
@@ -47,6 +47,35 @@
     "ЗБТ": [],
     "ОБТ": [],
     "Ранний доступ": [],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-22",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра NÖBET вышла в релиз 22 декабря 2026 года. Полная версия включает три концовки продолжения сюжетной демоверсии.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173990/b97cb4617ff9fc2684d770adb11384fc340d3775/ss_b97cb4617ff9fc2684d770adb11384fc340d3775.1920x1080.jpg?t=1797954775",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173990/b2854ded6f3ff152d471b6e46e4902261474ab51/ss_b2854ded6f3ff152d471b6e46e4902261474ab51.1920x1080.jpg?t=1797954775",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173990/3574c0b1ea22a7e7a272350b01348dde3f9ceb8b/ss_3574c0b1ea22a7e7a272350b01348dde3f9ceb8b.1920x1080.jpg?t=1797954775",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173990/798f19fdb58eb82fd884d533a4fb1e772b90639f/ss_798f19fdb58eb82fd884d533a4fb1e772b90639f.1920x1080.jpg?t=1797954775",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173990/377a1ed470413875f081787b35189f4eb8f07295/ss_377a1ed470413875f081787b35189f4eb8f07295.1920x1080.jpg?t=1797954775",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173990/38ff01ff1b7ade3447b3127ad6e595ebaca6da60/ss_38ff01ff1b7ade3447b3127ad6e595ebaca6da60.1920x1080.jpg?t=1797954775",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173990/6b06433c62141a79b65adc2190b03c35269f3f2f/ss_6b06433c62141a79b65adc2190b03c35269f3f2f.1920x1080.jpg?t=1797954775",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173990/d7900bb89e336b6dd1d49e197d5e131fa2566228/ss_d7900bb89e336b6dd1d49e197d5e131fa2566228.1920x1080.jpg?t=1797954775"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5173990/21694786/ef67e5ddaff339ea67b693894c4b3de3aa3f8a81/1795247401/hls_264_master.m3u8?t=1797174018"
+          ]
+        },
+        "parsed_at": "2026-12-22T20:58:24+03:00"
+      }
+    ]
   }
 }

@@ -9,9 +9,9 @@
   "price_text": "~196 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Анонс",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-22T18:50:53+03:00",
+  "updated_at": "2026-12-22T20:58:24+03:00",
   "stages": {
     "Анонс": [
       {
@@ -50,6 +50,38 @@
     "ЗБТ": [],
     "ОБТ": [],
     "Ранний доступ": [],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-22",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Zodiaks вышла в релиз в Steam 22 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645850/85e927a79b7fd0b8cb1025535103810fdc5b89cc/ss_85e927a79b7fd0b8cb1025535103810fdc5b89cc.1920x1080.jpg?t=1797954648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645850/5f5bada5916451fd2f8373551983f42023ec4913/ss_5f5bada5916451fd2f8373551983f42023ec4913.1920x1080.jpg?t=1797954648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645850/e731cbd9c5c6c2bd35a4b81602d436bfff428cf8/ss_e731cbd9c5c6c2bd35a4b81602d436bfff428cf8.1920x1080.jpg?t=1797954648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645850/0201de7b64514f313e319a613fdb018fda6d2e75/ss_0201de7b64514f313e319a613fdb018fda6d2e75.1920x1080.jpg?t=1797954648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645850/7ea4a6d473e0a5abf79afb79ecaf7582c21dcf69/ss_7ea4a6d473e0a5abf79afb79ecaf7582c21dcf69.1920x1080.jpg?t=1797954648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645850/116fb7e208a9ea81bc4b06ca2d27debdb256fcd8/ss_116fb7e208a9ea81bc4b06ca2d27debdb256fcd8.1920x1080.jpg?t=1797954648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645850/f22c4d8f0a9cd8ec8b0572f511fd95cd5debcc2a/ss_f22c4d8f0a9cd8ec8b0572f511fd95cd5debcc2a.1920x1080.jpg?t=1797954648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645850/4aef2352048694750d8ff9ba839a813c32f62c5b/ss_4aef2352048694750d8ff9ba839a813c32f62c5b.1920x1080.jpg?t=1797954648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645850/dbbef2b81da1cfeb6c1d2ce3c309e817137d2da4/ss_dbbef2b81da1cfeb6c1d2ce3c309e817137d2da4.1920x1080.jpg?t=1797954648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645850/9fca64b01405e7e43c166a3158acbccb144e59b4/ss_9fca64b01405e7e43c166a3158acbccb144e59b4.1920x1080.jpg?t=1797954648"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5645850/357412462/6d631edc44cbc64b020eac945e2e913654650dfa/1797843322/hls_264_master.m3u8?t=1797954613",
+            "https://video.akamai.steamstatic.com/store_trailers/5645850/1319292383/60d85f1aaeb8ed6f7c597e70ff0178c30e6594d5/1795281752/hls_264_master.m3u8?t=1796371271"
+          ]
+        },
+        "parsed_at": "2026-12-22T20:58:24+03:00"
+      }
+    ]
   }
 }
