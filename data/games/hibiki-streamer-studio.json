@@ -1,0 +1,50 @@
+{
+  "id": "hibiki-streamer-studio",
+  "title": "Hibiki Streamer Studio",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264840/13534faf27263edd4d53a2d1910e65ead3c14366/header.jpg?t=1797310437",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Бесплатные, Работа со звуком, Утилиты",
+  "is_free": true,
+  "price_text": "Бесплатно",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-23T21:05:21+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в статусе «Скоро выйдет» в Steam. Это бесплатная студия для стримеров, объединяющая чаты различных платформ, виджеты для OBS и другие инструменты.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264840/fc9a3710315023e2db5c74443c63aaed526104a1/ss_fc9a3710315023e2db5c74443c63aaed526104a1.1920x1080.jpg?t=1797310437",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264840/b0596a8182ac98ce7426aae9daadcf5423e4d7e6/ss_b0596a8182ac98ce7426aae9daadcf5423e4d7e6.1920x1080.jpg?t=1797310437",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264840/66533b55ebf98cd044091c4d81edc647ee57974f/ss_66533b55ebf98cd044091c4d81edc647ee57974f.1920x1080.jpg?t=1797310437",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264840/ce6b70ae2ddf80f0f251208914368fe2c914bddd/ss_ce6b70ae2ddf80f0f251208914368fe2c914bddd.1920x1080.jpg?t=1797310437",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264840/994e7fe4a0fa212a22e0a9ef19c6c6868b42bbca/ss_994e7fe4a0fa212a22e0a9ef19c6c6868b42bbca.1920x1080.jpg?t=1797310437",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264840/243a168662c3e69fb2070ee900373d3ac7912aed/ss_243a168662c3e69fb2070ee900373d3ac7912aed.1920x1080.jpg?t=1797310437"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5264840/1598922880/8467db75816a448f3ade241d9c2754407356fdad/1796057234/hls_264_master.m3u8?t=1797021876"
+          ]
+        },
+        "parsed_at": "2026-12-23T21:05:21+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}
