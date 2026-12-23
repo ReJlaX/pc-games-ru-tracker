@@ -1,7 +1,7 @@
 {
   "id": "just-shovel-it",
   "title": "JUST SHOVEL IT!",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/d091fa12665640a4d5cef4f8db197a24ff41c5a9/header.jpg?t=1797884089",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/d091fa12665640a4d5cef4f8db197a24ff41c5a9/header.jpg?t=1797968358",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Казуальные игры, Инди, Симуляторы",
@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-22T00:15:21+03:00",
+  "updated_at": "2026-12-23T20:54:21+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -28,25 +28,25 @@
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Состоялся релиз уютной игры про уборку снега JUST SHOVEL IT! в Steam.",
+        "summary": "Игра вышла в полноценный релиз 21 декабря 2026 года. Доступна полная версия игры с новым двором, инструментами и электричеством.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/e621679c7a73d6c11daee5b97d4797ebbdc0ecf4/ss_e621679c7a73d6c11daee5b97d4797ebbdc0ecf4.1920x1080.jpg?t=1797884089",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/62041781a0b5b2012f54096a5eaee8d0a75242b7/ss_62041781a0b5b2012f54096a5eaee8d0a75242b7.1920x1080.jpg?t=1797884089",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/e20c81a7c42b3afc3bfc087459273741a138ecb3/ss_e20c81a7c42b3afc3bfc087459273741a138ecb3.1920x1080.jpg?t=1797884089",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/4e35321f413e48747e210fe903d631172f7dd353/ss_4e35321f413e48747e210fe903d631172f7dd353.1920x1080.jpg?t=1797884089",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/5311d27d4eed3fae73326a3592db073376945eb8/ss_5311d27d4eed3fae73326a3592db073376945eb8.1920x1080.jpg?t=1797884089",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/e6d1b6dcefd1c82b4bcce76f46fe50acec7f28d5/ss_e6d1b6dcefd1c82b4bcce76f46fe50acec7f28d5.1920x1080.jpg?t=1797884089",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/200163f52a3742e297a58ac403efa1008a5bc870/ss_200163f52a3742e297a58ac403efa1008a5bc870.1920x1080.jpg?t=1797884089",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/d18f42f149b0d4c32f21990216b6d605aa18be6c/ss_d18f42f149b0d4c32f21990216b6d605aa18be6c.1920x1080.jpg?t=1797884089",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/bc55035a209c5cccd532f83a0159c93ffd8bcefb/ss_bc55035a209c5cccd532f83a0159c93ffd8bcefb.1920x1080.jpg?t=1797884089"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/e621679c7a73d6c11daee5b97d4797ebbdc0ecf4/ss_e621679c7a73d6c11daee5b97d4797ebbdc0ecf4.1920x1080.jpg?t=1797968358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/62041781a0b5b2012f54096a5eaee8d0a75242b7/ss_62041781a0b5b2012f54096a5eaee8d0a75242b7.1920x1080.jpg?t=1797968358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/e20c81a7c42b3afc3bfc087459273741a138ecb3/ss_e20c81a7c42b3afc3bfc087459273741a138ecb3.1920x1080.jpg?t=1797968358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/4e35321f413e48747e210fe903d631172f7dd353/ss_4e35321f413e48747e210fe903d631172f7dd353.1920x1080.jpg?t=1797968358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/5311d27d4eed3fae73326a3592db073376945eb8/ss_5311d27d4eed3fae73326a3592db073376945eb8.1920x1080.jpg?t=1797968358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/e6d1b6dcefd1c82b4bcce76f46fe50acec7f28d5/ss_e6d1b6dcefd1c82b4bcce76f46fe50acec7f28d5.1920x1080.jpg?t=1797968358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/200163f52a3742e297a58ac403efa1008a5bc870/ss_200163f52a3742e297a58ac403efa1008a5bc870.1920x1080.jpg?t=1797968358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/d18f42f149b0d4c32f21990216b6d605aa18be6c/ss_d18f42f149b0d4c32f21990216b6d605aa18be6c.1920x1080.jpg?t=1797968358",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/bc55035a209c5cccd532f83a0159c93ffd8bcefb/ss_bc55035a209c5cccd532f83a0159c93ffd8bcefb.1920x1080.jpg?t=1797968358"
           ],
           "videos": [
             "https://video.akamai.steamstatic.com/store_trailers/5128700/18889757/94658c088102f9142d2f99298b60e5005eab5ca4/1797388425/hls_264_master.m3u8?t=1797389983"
           ]
         },
-        "parsed_at": "2026-12-22T00:15:21+03:00"
+        "parsed_at": "2026-12-23T20:54:21+03:00"
       }
     ]
   }
