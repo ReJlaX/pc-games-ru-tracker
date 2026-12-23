@@ -1,7 +1,7 @@
 {
   "id": "hroniki-mirtany-arholos",
   "title": "Хроники Миртаны: Архолос",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2079620/741b603e9605ed3685c471068fd606c61404571f/header_russian.jpg?t=1797862652",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467450/491648a6fdb242845ff4cc33bc8c9f77027e01fb/header_russian.jpg?t=1797862375",
   "store": "ПК-клиент",
   "ru_localization": true,
   "genre": "Ролевые игры",
@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-22T18:50:53+03:00",
+  "updated_at": "2026-12-23T20:42:55+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -28,20 +28,27 @@
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Состоялся релиз расширенной версии модификации «Архолос», приуроченный к юбилеям Gothic II и самого проекта.",
+        "summary": "Состоялся релиз расширенной версии модификации «Архолос» для Gothic II от команды The Chronicles of Myrtana Team.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2079620/63cab6b683d9abee41ed259bf6affc2ccd1958af/ss_63cab6b683d9abee41ed259bf6affc2ccd1958af.1920x1080.jpg?t=1797862652",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2079620/f6fabf374a537e0ecaed203ce684ee4937e4bacf/ss_f6fabf374a537e0ecaed203ce684ee4937e4bacf.1920x1080.jpg?t=1797862652",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2079620/7796eabd35f4db369fa3be1f29fbd391d7affe9f/ss_7796eabd35f4db369fa3be1f29fbd391d7affe9f.1920x1080.jpg?t=1797862652",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2079620/30ea9b6adfbe4e9ae8b327c0810e227a4cb60db2/ss_30ea9b6adfbe4e9ae8b327c0810e227a4cb60db2.1920x1080.jpg?t=1797862652",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2079620/7e703e58b8db65510d67da2d9e4cc3c9401199c6/ss_7e703e58b8db65510d67da2d9e4cc3c9401199c6.1920x1080.jpg?t=1797862652",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467450/d4c3deaa674d5cc5b2fcef173654606be7ce1b6e/ss_d4c3deaa674d5cc5b2fcef173654606be7ce1b6e.1920x1080.jpg?t=1797862375",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467450/5cbaceddfb5251b608c9f8ecdacb0c71bae1a3a6/ss_5cbaceddfb5251b608c9f8ecdacb0c71bae1a3a6.1920x1080.jpg?t=1797862375",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467450/7d3ab7b5cb40816385945df6196ba30a55ade2d7/ss_7d3ab7b5cb40816385945df6196ba30a55ade2d7.1920x1080.jpg?t=1797862375",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467450/e20fbcabbf29a4267a46e35d7d5328616bf3ad77/ss_e20fbcabbf29a4267a46e35d7d5328616bf3ad77.1920x1080.jpg?t=1797862375",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467450/fa7c2dab88634eed81f759560747b86ce0cf14e0/ss_fa7c2dab88634eed81f759560747b86ce0cf14e0.1920x1080.jpg?t=1797862375",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467450/f1e3435e59f9df8145f101aab1f187747db51fa8/ss_f1e3435e59f9df8145f101aab1f187747db51fa8.1920x1080.jpg?t=1797862375",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467450/80581558eb8392a3261cceb0da515035b271788e/ss_80581558eb8392a3261cceb0da515035b271788e.1920x1080.jpg?t=1797862375",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467450/3c0872de678636c5e7a5b9cbc5615c12ef285ba4/ss_3c0872de678636c5e7a5b9cbc5615c12ef285ba4.1920x1080.jpg?t=1797862375",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467450/6adce593c5943de6a7fe7d27d4e9d025c128dd8b/ss_6adce593c5943de6a7fe7d27d4e9d025c128dd8b.1920x1080.jpg?t=1797862375",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1467450/a80e00afd4be3ff288737ba4eae1e68d3318f055/ss_a80e00afd4be3ff288737ba4eae1e68d3318f055.1920x1080.jpg?t=1797862375",
             "https://images.stopgame.ru/news/2026/12/22/OLwRWOzs.jpg"
           ],
-          "videos": []
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/1467450/369704/2e4a95dcbf94c10c4744026795cb66a18897d0b1/1750991712/hls_264_master.m3u8?t=1780331491"
+          ]
         },
-        "parsed_at": "2026-12-22T18:50:53+03:00"
+        "parsed_at": "2026-12-23T20:42:55+03:00"
       }
     ]
   }

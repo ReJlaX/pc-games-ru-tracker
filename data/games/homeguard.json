@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-22T20:58:24+03:00",
+  "updated_at": "2026-12-23T20:42:55+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -23,12 +23,12 @@
         "source": "Steam",
         "date_start": "2026-12-21",
         "date_end": null,
-        "region": "Не указан",
+        "region": "Глобальный с РФ",
         "access_type": "не указано",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра вышла в релиз 21 декабря 2026 года. Доступны одиночный режим, локальный и сетевой кооператив.",
+        "summary": "Игра вышла в релиз 21 декабря 2026 года. Доступны одиночный режим, локальный кооператив и онлайн-кооператив.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -47,7 +47,7 @@
             "https://video.akamai.steamstatic.com/store_trailers/4502660/1384550839/b079c8c27379ab3e79ffcc63bd3c9dbfef245c47/1797719841/hls_264_master.m3u8?t=1797720203"
           ]
         },
-        "parsed_at": "2026-12-22T20:58:24+03:00"
+        "parsed_at": "2026-12-23T20:42:55+03:00"
       }
     ]
   }

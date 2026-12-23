@@ -1,0 +1,52 @@
+{
+  "id": "fable",
+  "title": "Fable",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406870/header_russian.jpg?t=1581942581",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Приключенческие игры, Казуальные игры",
+  "is_free": false,
+  "price_text": "~82 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-23T20:42:55+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "GoHa.ru",
+        "date_start": "2027-02-23",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Выход перезапуска Fable на PC, Xbox Series X|S и PlayStation 5 запланирован на 23 февраля 2027 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406870/ss_be12d1512be0aadf3e59ccc06b9c48140911ddc2.1920x1080.jpg?t=1581942581",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406870/ss_32e421dc2f6aab4547c1ebb84b25c864f7d4a592.1920x1080.jpg?t=1581942581",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406870/ss_d5cf7c49fbd688e19f0b5caeb1340974718ee5f3.1920x1080.jpg?t=1581942581",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406870/ss_2e3221f8687fd6c6b852d426224d68f2db6c65e7.1920x1080.jpg?t=1581942581",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406870/ss_ad43b1e9c10ccf6a1357ef8f24561b3a0b9194d1.1920x1080.jpg?t=1581942581",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406870/ss_ce08adbeccf635d0ffd9a570bb083038c828cade.1920x1080.jpg?t=1581942581",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406870/ss_50ab8c91acfd39732d5b45b3f3b4393c25336aed.1920x1080.jpg?t=1581942581",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406870/ss_f908444e0f1080206af68884e182ca9359cdd3a0.1920x1080.jpg?t=1581942581"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/406870/48332/d8e6907c0e82f9991ab45f63c1727f4d76963839/1751279332/hls_264_master.m3u8?t=1453369165"
+          ]
+        },
+        "parsed_at": "2026-12-23T20:42:55+03:00"
+      }
+    ]
+  }
+}
