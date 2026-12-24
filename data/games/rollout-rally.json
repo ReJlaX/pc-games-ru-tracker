@@ -1,0 +1,53 @@
+{
+  "id": "rollout-rally",
+  "title": "Rollout Rally",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3830030/3aed124cf7d732c42f94fa2d9d4b195e736e8c58/header.jpg?t=1798031232",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди, Гонки",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Ранний доступ",
+  "has_conflict": false,
+  "updated_at": "2026-12-24T20:52:47+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-24",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра выходит в Ранний доступ в Steam 24 декабря 2026 года. На старте доступны 40 трасс в 10 мирах, 3 режима и поддержка до 6 игроков онлайн.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3830030/a484c030db6f115d4b2837b63d9e25730497429e/ss_a484c030db6f115d4b2837b63d9e25730497429e.1920x1080.jpg?t=1798031232",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3830030/20fe5dbbaa3c71277484076236c428d231277388/ss_20fe5dbbaa3c71277484076236c428d231277388.1920x1080.jpg?t=1798031232",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3830030/9590072da7e7af4343b196276e3a3b384d05862b/ss_9590072da7e7af4343b196276e3a3b384d05862b.1920x1080.jpg?t=1798031232",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3830030/d1ec5708596439f639e817d5184455f6a9b967a9/ss_d1ec5708596439f639e817d5184455f6a9b967a9.1920x1080.jpg?t=1798031232",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3830030/15d698dbca261fd626b0f705c30b32dc3db7a3c0/ss_15d698dbca261fd626b0f705c30b32dc3db7a3c0.1920x1080.jpg?t=1798031232",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3830030/6eed8a9eb7d4bf46df18a964512f8626626acb94/ss_6eed8a9eb7d4bf46df18a964512f8626626acb94.1920x1080.jpg?t=1798031232",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3830030/23b2951af2c09261eb6d7d603a9e7f438a8cc1cb/ss_23b2951af2c09261eb6d7d603a9e7f438a8cc1cb.1920x1080.jpg?t=1798031232",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3830030/4babc23ad9f2e49dfc5eaa9ee63352362a2c18bb/ss_4babc23ad9f2e49dfc5eaa9ee63352362a2c18bb.1920x1080.jpg?t=1798031232",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3830030/1225da1e732706a3c19b35de97d5356f54cb4719/ss_1225da1e732706a3c19b35de97d5356f54cb4719.1920x1080.jpg?t=1798031232"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/3830030/1862354527/a05fc64da2786703f05782cc6de8e1a5556e8b59/1798028786/hls_264_master.m3u8?t=1798029195"
+          ]
+        },
+        "parsed_at": "2026-12-24T20:52:47+03:00"
+      }
+    ],
+    "Релиз": []
+  }
+}

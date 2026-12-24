@@ -1,17 +1,17 @@
 {
   "id": "ho-ho-oh-no",
   "title": "Ho Ho Oh No!",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/f25414cbdd9d23b723a36d5b74e8d70a79ec91f7/header.jpg?t=1797445514",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/f25414cbdd9d23b723a36d5b74e8d70a79ec91f7/header.jpg?t=1798056664",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Казуальные игры, Инди, Симуляторы",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~320 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Анонс",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-23T21:05:21+03:00",
+  "updated_at": "2026-12-24T20:52:47+03:00",
   "stages": {
     "Анонс": [
       {
@@ -50,6 +50,38 @@
     "ЗБТ": [],
     "ОБТ": [],
     "Ранний доступ": [],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-23",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Релиз игры запланирован на 23 декабря 2026 года. Проект поддерживает одиночный режим и кооператив до четырех игроков.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/e7b10f6e5722bb9fd2750549bda9c7bf6f805489/ss_e7b10f6e5722bb9fd2750549bda9c7bf6f805489.1920x1080.jpg?t=1798056664",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/22f534a789d1efb8adf69b3753dbc93b33826b66/ss_22f534a789d1efb8adf69b3753dbc93b33826b66.1920x1080.jpg?t=1798056664",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/c49f02d9e6f4194250589e1a47abf7c3cbfc0272/ss_c49f02d9e6f4194250589e1a47abf7c3cbfc0272.1920x1080.jpg?t=1798056664",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/48e41125d73141a5a3bcb7af32daefe4d5c3915d/ss_48e41125d73141a5a3bcb7af32daefe4d5c3915d.1920x1080.jpg?t=1798056664",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/bfb6f213c76d29ba81a9783fce728ea6f7115838/ss_bfb6f213c76d29ba81a9783fce728ea6f7115838.1920x1080.jpg?t=1798056664",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/c1c334dd21639d21174822b8f414eff0ca88ad17/ss_c1c334dd21639d21174822b8f414eff0ca88ad17.1920x1080.jpg?t=1798056664",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/bd7ea68d6188dcb9951f4c2d8fda2946c9cab456/ss_bd7ea68d6188dcb9951f4c2d8fda2946c9cab456.1920x1080.jpg?t=1798056664",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/64a78894bdea1e654a412b1335a447810beec651/ss_64a78894bdea1e654a412b1335a447810beec651.1920x1080.jpg?t=1798056664",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/07e35d154d722b05a7ae63ead17697a82427f5a7/ss_07e35d154d722b05a7ae63ead17697a82427f5a7.1920x1080.jpg?t=1798056664",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/49f0c9c2c4b61b70a7511dd94de5eb03d67016bb/ss_49f0c9c2c4b61b70a7511dd94de5eb03d67016bb.1920x1080.jpg?t=1798056664"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5673950/108462204/280fcdc635d199778878b520d0a12d41ec978910/1795727948/hls_264_master.m3u8?t=1796424492",
+            "https://video.akamai.steamstatic.com/store_trailers/5673950/1988729464/5c186c70b7e98840d636b1d18b1e3d04721ffd86/1796493592/hls_264_master.m3u8?t=1796499907"
+          ]
+        },
+        "parsed_at": "2026-12-24T20:52:47+03:00"
+      }
+    ]
   }
 }

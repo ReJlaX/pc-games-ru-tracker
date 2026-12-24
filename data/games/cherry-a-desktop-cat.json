@@ -1,17 +1,17 @@
 {
   "id": "cherry-a-desktop-cat",
   "title": "Cherry — A Desktop Cat",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630570/04e5e01a0cf6d07e8a16abf69d804e5892035b8b/header.jpg?t=1797894221",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630570/04e5e01a0cf6d07e8a16abf69d804e5892035b8b/header.jpg?t=1798067295",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Казуальные игры, Инди, Симуляторы",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~195 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Анонс",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-23T21:05:21+03:00",
+  "updated_at": "2026-12-24T20:52:47+03:00",
   "stages": {
     "Анонс": [
       {
@@ -45,6 +45,33 @@
     "ЗБТ": [],
     "ОБТ": [],
     "Ранний доступ": [],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-24",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Cherry — A Desktop Cat вышла в Steam 24 декабря 2026 года. Поддерживает русский язык интерфейса.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630570/876fb78dbb74cbade9f8194725c0cb60962d46c0/ss_876fb78dbb74cbade9f8194725c0cb60962d46c0.1920x1080.jpg?t=1798067295",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630570/7549797ef28597aeb1a494dbc606006c6ecf7686/ss_7549797ef28597aeb1a494dbc606006c6ecf7686.1920x1080.jpg?t=1798067295",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630570/cd81afe0c50010a029f1a9967c3c1b1ff77f2dae/ss_cd81afe0c50010a029f1a9967c3c1b1ff77f2dae.1920x1080.jpg?t=1798067295",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630570/3d21069f477b708b330283cf5ed48009b5f4dc0b/ss_3d21069f477b708b330283cf5ed48009b5f4dc0b.1920x1080.jpg?t=1798067295",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630570/1ce2e5a46b82c1a57281f56ac18741995c382ed3/ss_1ce2e5a46b82c1a57281f56ac18741995c382ed3.1920x1080.jpg?t=1798067295",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630570/ecb032c8e98fbe68ed3112cedd39d9f97fcd901e/ss_ecb032c8e98fbe68ed3112cedd39d9f97fcd901e.1920x1080.jpg?t=1798067295"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5630570/1552397114/00acd47ae2d050a0076c001d88efa5d57dcc8da8/1795223130/hls_264_master.m3u8?t=1796850756"
+          ]
+        },
+        "parsed_at": "2026-12-24T20:52:47+03:00"
+      }
+    ]
   }
 }

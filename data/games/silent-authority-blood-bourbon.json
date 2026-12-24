@@ -1,17 +1,17 @@
 {
   "id": "silent-authority-blood-bourbon",
   "title": "Silent Authority: Blood & Bourbon",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/73de8147c1ef583a7c8f5d094a4374d9adb7c53a/header.jpg?t=1798042945",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/73de8147c1ef583a7c8f5d094a4374d9adb7c53a/header.jpg?t=1798052427",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Экшены, Ролевые игры, Симуляторы",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~439 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Анонс",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-23T21:05:21+03:00",
+  "updated_at": "2026-12-24T20:52:47+03:00",
   "stages": {
     "Анонс": [
       {
@@ -49,6 +49,37 @@
     "ЗБТ": [],
     "ОБТ": [],
     "Ранний доступ": [],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-23",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Silent Authority: Blood & Bourbon вышла в Steam 23 декабря 2026 года и уже получила первые патчи с исправлениями ошибок и улучшениями стабильности.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/3ccc8826e8c36024cde9f2890417a01d6197359e/ss_3ccc8826e8c36024cde9f2890417a01d6197359e.1920x1080.jpg?t=1798052427",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/3e01306dbdedfcb0663e3852b14e21572af0bd20/ss_3e01306dbdedfcb0663e3852b14e21572af0bd20.1920x1080.jpg?t=1798052427",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/4e5fe4a5211f9d2326dce4bffc2c72785823f366/ss_4e5fe4a5211f9d2326dce4bffc2c72785823f366.1920x1080.jpg?t=1798052427",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/8d869efb305781afb8335c7aba74dc8e72844967/ss_8d869efb305781afb8335c7aba74dc8e72844967.1920x1080.jpg?t=1798052427",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/70820361de41758676c5a6813d06bf6dfb9bcad6/ss_70820361de41758676c5a6813d06bf6dfb9bcad6.1920x1080.jpg?t=1798052427",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/1d4a4a70c05553fca1b3f037986788f40099f890/ss_1d4a4a70c05553fca1b3f037986788f40099f890.1920x1080.jpg?t=1798052427",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/3628547abe8188aa384534aeb921e427ed454031/ss_3628547abe8188aa384534aeb921e427ed454031.1920x1080.jpg?t=1798052427",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/d4ca242a3f1272b320739ce19ded488656871131/ss_d4ca242a3f1272b320739ce19ded488656871131.1920x1080.jpg?t=1798052427",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/220fc6747fe851d64dd292de85ebf2182ed07069/ss_220fc6747fe851d64dd292de85ebf2182ed07069.1920x1080.jpg?t=1798052427",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907570/b8930acacd3096871b151ac49c9f370786b707da/ss_b8930acacd3096871b151ac49c9f370786b707da.1920x1080.jpg?t=1798052427"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/3907570/1230695431/ebb89848ec7dea44808eb9c9b66d22aa46023cfb/1789928878/hls_264_master.m3u8?t=1792424252"
+          ]
+        },
+        "parsed_at": "2026-12-24T20:52:47+03:00"
+      }
+    ]
   }
 }

@@ -1,0 +1,57 @@
+{
+  "id": "la-bidouillerie",
+  "title": "La Bidouillerie",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/cb8efb85ca831607eeef9c51057eb9cf4cd94732/header.jpg?t=1797525230",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Инди, Симуляторы, Ранний доступ",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Ранний доступ",
+  "has_conflict": false,
+  "updated_at": "2026-12-24T20:52:47+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-24",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра выходит в Ранний доступ 24 декабря 2026 года и поддерживает русский язык в интерфейсе.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/b4e580d9ce01ebc878f446eb2bda36ba174f196a/ss_b4e580d9ce01ebc878f446eb2bda36ba174f196a.1920x1080.jpg?t=1797525230",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/770633e1fe8a790a2e132da1518947e231281ad7/ss_770633e1fe8a790a2e132da1518947e231281ad7.1920x1080.jpg?t=1797525230",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/8794c1322ff9f8c5c301e5fa0e544e521d7ba23f/ss_8794c1322ff9f8c5c301e5fa0e544e521d7ba23f.1920x1080.jpg?t=1797525230",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/7e37b1003a88cf7f676caa55aa1c80acaaf2713f/ss_7e37b1003a88cf7f676caa55aa1c80acaaf2713f.1920x1080.jpg?t=1797525230",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/f538ff76997428f642c1a2b1df4141c869fe2faf/ss_f538ff76997428f642c1a2b1df4141c869fe2faf.1920x1080.jpg?t=1797525230",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/81ad29ce4ddbeca8638797d40caa4cdda6f126c1/ss_81ad29ce4ddbeca8638797d40caa4cdda6f126c1.1920x1080.jpg?t=1797525230",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/013c4d4c4016caaebff7b8c1daad2e8e7af43f6a/ss_013c4d4c4016caaebff7b8c1daad2e8e7af43f6a.1920x1080.jpg?t=1797525230",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/5160c31b0b377efddf9a1b27b9f49ea203e0b6cd/ss_5160c31b0b377efddf9a1b27b9f49ea203e0b6cd.1920x1080.jpg?t=1797525230",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/253a9fba08d933fc3402588c0ad0e58eda8abf28/ss_253a9fba08d933fc3402588c0ad0e58eda8abf28.1920x1080.jpg?t=1797525230",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/90aef7149dd50d83edd6d5d75f61c5dd4deb3d07/ss_90aef7149dd50d83edd6d5d75f61c5dd4deb3d07.1920x1080.jpg?t=1797525230"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5110200/1128899417/e0d71b1373acc0293d665513d18622b58969f700/1796146756/hls_264_master.m3u8?t=1796147257",
+            "https://video.akamai.steamstatic.com/store_trailers/5110200/2056203406/a1786cccce2da3fad5cbfba8559ae86fda7a6ea1/1796146666/hls_264_master.m3u8?t=1796147257",
+            "https://video.akamai.steamstatic.com/store_trailers/5110200/504376925/df3365a0930a39b30f07726a1ba4c91b27335957/1789962989/hls_264_master.m3u8?t=1789967491",
+            "https://video.akamai.steamstatic.com/store_trailers/5110200/1922061794/ebbb57d733b57913d24e342f90cf98ccd5895e1f/1787968615/hls_264_master.m3u8?t=1787969408"
+          ]
+        },
+        "parsed_at": "2026-12-24T20:52:47+03:00"
+      }
+    ],
+    "Релиз": []
+  }
+}

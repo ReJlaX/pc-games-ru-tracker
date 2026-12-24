@@ -1,0 +1,54 @@
+{
+  "id": "techmak-classic-games",
+  "title": "Techmak Classic Games",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/88558bce23a0b4d24574365cd7b9386bc8a57c83/header.jpg?t=1798103327",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди, Стратегии",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-24T20:52:47+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-24",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в разработке, выход в Steam запланирован на 24 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/8ebd882f405073a062ee7b2a4e948a8624d7fe38/ss_8ebd882f405073a062ee7b2a4e948a8624d7fe38.1920x1080.jpg?t=1798103327",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/9d8cc80f59f8449e17cf53da5485452955b09d8c/ss_9d8cc80f59f8449e17cf53da5485452955b09d8c.1920x1080.jpg?t=1798103327",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/927461c8f2a2bef326e8f3526992182e045be814/ss_927461c8f2a2bef326e8f3526992182e045be814.1920x1080.jpg?t=1798103327",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/42f14e1b8ae20d3cc2cf0115ebb3186a5b1f3e9c/ss_42f14e1b8ae20d3cc2cf0115ebb3186a5b1f3e9c.1920x1080.jpg?t=1798103327",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/9c65d3a83fa16f1ce938b4ec08f461803efdc0cc/ss_9c65d3a83fa16f1ce938b4ec08f461803efdc0cc.1920x1080.jpg?t=1798103327",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/de54d7c258cb002d2f75cc91c6109e82a5d24e50/ss_de54d7c258cb002d2f75cc91c6109e82a5d24e50.1920x1080.jpg?t=1798103327",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/ba8170350107476d140dbc5b9382c0a9ef4628c1/ss_ba8170350107476d140dbc5b9382c0a9ef4628c1.1920x1080.jpg?t=1798103327",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/73e6c695f2d0f21a49ee1bb353deea53e4da3301/ss_73e6c695f2d0f21a49ee1bb353deea53e4da3301.1920x1080.jpg?t=1798103327",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/8ef30b9402f78e9f2bd4b8ba1e288d89bfd535e0/ss_8ef30b9402f78e9f2bd4b8ba1e288d89bfd535e0.1920x1080.jpg?t=1798103327",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/6120ed36ac7a5a5989748d082d2e031598fac904/ss_6120ed36ac7a5a5989748d082d2e031598fac904.1920x1080.jpg?t=1798103327"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5707090/1195043790/14c0fa0bb7a4311559287403dd4005f98de1fe26/1795613616/hls_264_master.m3u8?t=1796861124"
+          ]
+        },
+        "parsed_at": "2026-12-24T20:52:47+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

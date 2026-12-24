@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-23T21:05:21+03:00",
+  "updated_at": "2026-12-24T20:52:47+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -23,12 +23,12 @@
         "source": "Steam",
         "date_start": "2026-12-23",
         "date_end": null,
-        "region": "Глобальный с РФ",
+        "region": "Не указан",
         "access_type": "не указано",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Аркадные гонки на время с 150 трассами в карьере и изометрическим видом или камерой позади машины.",
+        "summary": "Игра вышла в Steam 23 декабря 2026 года и получает обновления с исправлениями геймплея, экономики и интерфейса.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -47,7 +47,7 @@
             "https://video.akamai.steamstatic.com/store_trailers/5300330/397578836/4fe90c0770bb25ab9349d3ee59396dc33504a134/1797725991/hls_264_master.m3u8?t=1797757869"
           ]
         },
-        "parsed_at": "2026-12-23T21:05:21+03:00"
+        "parsed_at": "2026-12-24T20:52:47+03:00"
       }
     ]
   }
