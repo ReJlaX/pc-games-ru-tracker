@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-23T20:42:55+03:00",
+  "updated_at": "2026-12-24T20:44:34+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -35,6 +35,25 @@
           "videos": []
         },
         "parsed_at": "2026-12-23T20:42:55+03:00"
+      },
+      {
+        "source": "StopGame.ru",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в стадии релиза, за первые 3 недели после выхода игроки провели 22 миллиона битв и 2,7 миллиона раз воспользовались инструментом покраски юнитов.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://images.stopgame.ru/news/2026/12/23/pdrq8o4d.jpg"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-24T20:44:34+03:00"
       }
     ]
   }

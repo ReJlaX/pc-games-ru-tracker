@@ -1,7 +1,7 @@
 {
   "id": "sacred-details",
   "title": "Sacred Details",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/0fe375aa0146dbdb346e091deb0c8f389b894abb/header.jpg?t=1797107912",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/0fe375aa0146dbdb346e091deb0c8f389b894abb/header.jpg?t=1797964928",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Приключенческие игры, Казуальные игры, Инди",
@@ -11,34 +11,34 @@
   "beta_url": "",
   "current_stage": "Анонс",
   "has_conflict": false,
-  "updated_at": "2026-12-22T20:58:24+03:00",
+  "updated_at": "2026-12-24T20:44:34+03:00",
   "stages": {
     "Анонс": [
       {
         "source": "Steam",
-        "date_start": null,
+        "date_start": "2026-12-01",
         "date_end": null,
-        "region": "Не указан",
+        "region": "Глобальный с РФ",
         "access_type": "не указано",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра находится в разработке, статус в Steam — «Скоро выйдет». Это атмосферная 2D-головоломка в жанре поиска скрытых предметов с 66 уникальными уровнями по мотивам Библии.",
+        "summary": "Анонсирована атмосферная 2D-головоломка Sacred Details с релизом в декабре 2026 года.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/630462535d2fd776e57d356be3cf85fa1f41f473/ss_630462535d2fd776e57d356be3cf85fa1f41f473.1920x1080.jpg?t=1797107912",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/c69b7f5db869425cf96b4981214a27962b185da1/ss_c69b7f5db869425cf96b4981214a27962b185da1.1920x1080.jpg?t=1797107912",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/ddf70cc69ebff748a950238da4ee094ea24ef3d6/ss_ddf70cc69ebff748a950238da4ee094ea24ef3d6.1920x1080.jpg?t=1797107912",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/639f8ec199729c3f8578227866d0958812cc7494/ss_639f8ec199729c3f8578227866d0958812cc7494.1920x1080.jpg?t=1797107912",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/199177595a2ba915a27974a6b1e9f804f90b5e31/ss_199177595a2ba915a27974a6b1e9f804f90b5e31.1920x1080.jpg?t=1797107912",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/c442c3be6bed3fe388d84aa83e08e56189bc8c50/ss_c442c3be6bed3fe388d84aa83e08e56189bc8c50.1920x1080.jpg?t=1797107912"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/630462535d2fd776e57d356be3cf85fa1f41f473/ss_630462535d2fd776e57d356be3cf85fa1f41f473.1920x1080.jpg?t=1797964928",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/c69b7f5db869425cf96b4981214a27962b185da1/ss_c69b7f5db869425cf96b4981214a27962b185da1.1920x1080.jpg?t=1797964928",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/ddf70cc69ebff748a950238da4ee094ea24ef3d6/ss_ddf70cc69ebff748a950238da4ee094ea24ef3d6.1920x1080.jpg?t=1797964928",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/639f8ec199729c3f8578227866d0958812cc7494/ss_639f8ec199729c3f8578227866d0958812cc7494.1920x1080.jpg?t=1797964928",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/199177595a2ba915a27974a6b1e9f804f90b5e31/ss_199177595a2ba915a27974a6b1e9f804f90b5e31.1920x1080.jpg?t=1797964928",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/c442c3be6bed3fe388d84aa83e08e56189bc8c50/ss_c442c3be6bed3fe388d84aa83e08e56189bc8c50.1920x1080.jpg?t=1797964928"
           ],
           "videos": [
             "https://video.akamai.steamstatic.com/store_trailers/5551370/634388721/dc4cb8558ba744b141c0c66857bdec58144916f2/1795635037/hls_264_master.m3u8?t=1797107911"
           ]
         },
-        "parsed_at": "2026-12-22T20:58:24+03:00"
+        "parsed_at": "2026-12-24T20:44:34+03:00"
       }
     ],
     "Альфа": [],
