@@ -1,0 +1,55 @@
+{
+  "id": "cvls-cosmic-vessel-launch-simulator",
+  "title": "CVLS: Cosmic Vessel Launch Simulator",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/726eeb432d32c2fd0e69e06f89bcccb74910c575/header.jpg?t=1798131479",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Инди, Симуляторы, Стратегии",
+  "is_free": false,
+  "price_text": "~756 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-24T20:30:32+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-24",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра CVLS: Cosmic Vessel Launch Simulator вышла в релиз 24 декабря 2026 года в Steam. Доступны свободный режим, историческая карьера с 1957 года, одиночный режим и кооператив.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/2cc574bfea5ca20db53aab1a26bfe7341c775b6f/ss_2cc574bfea5ca20db53aab1a26bfe7341c775b6f.1920x1080.jpg?t=1798131479",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/0f135877da2ebd7bcb0bad9f130103a060e55865/ss_0f135877da2ebd7bcb0bad9f130103a060e55865.1920x1080.jpg?t=1798131479",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/7e62f7966a9a92777b4ea47cde318346d4efba81/ss_7e62f7966a9a92777b4ea47cde318346d4efba81.1920x1080.jpg?t=1798131479",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/f2036b928ead491b1fd1524049f24ab66322b595/ss_f2036b928ead491b1fd1524049f24ab66322b595.1920x1080.jpg?t=1798131479",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/02e8f4ecdefd97390966d47b61a445dadcf587c7/ss_02e8f4ecdefd97390966d47b61a445dadcf587c7.1920x1080.jpg?t=1798131479",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/e87e7f60949fe2a7119a9d2b370e46cdc1667ac9/ss_e87e7f60949fe2a7119a9d2b370e46cdc1667ac9.1920x1080.jpg?t=1798131479",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/9b75e945aa8550198b1fdc5fe040cb67dc086d93/ss_9b75e945aa8550198b1fdc5fe040cb67dc086d93.1920x1080.jpg?t=1798131479",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/cf65694b218c38feaf9e918cd3bf2325b0b58699/ss_cf65694b218c38feaf9e918cd3bf2325b0b58699.1920x1080.jpg?t=1798131479",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/8ffdbeaa43afa3abdacc4a57dbcc97d42393da81/ss_8ffdbeaa43afa3abdacc4a57dbcc97d42393da81.1920x1080.jpg?t=1798131479",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/580b5a89962643e39b3aa3b7aec252ff69874a66/ss_580b5a89962643e39b3aa3b7aec252ff69874a66.1920x1080.jpg?t=1798131479"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5685340/147460943/5b1615bff8cfec7e71982fd443deec7ec46b83f5/1796892432/hls_264_master.m3u8?t=1796895274",
+            "https://video.akamai.steamstatic.com/store_trailers/5685340/857271426/fa1f2ee6a80e648b6fa8ad9a4a72179587ce981d/1796892942/hls_264_master.m3u8?t=1796895275"
+          ]
+        },
+        "parsed_at": "2026-12-24T20:30:32+03:00"
+      }
+    ]
+  }
+}

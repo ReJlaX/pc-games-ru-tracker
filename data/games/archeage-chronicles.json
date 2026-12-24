@@ -1,0 +1,54 @@
+{
+  "id": "archeage-chronicles",
+  "title": "ArcheAge Chronicles",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/header.jpg?t=1797498226",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Многопользовательские игры",
+  "is_free": false,
+  "price_text": "~1200 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Ранний доступ",
+  "has_conflict": false,
+  "updated_at": "2026-12-24T20:30:32+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [
+      {
+        "source": "GoHa.ru",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Генеральный директор XLGAMES подтвердил продолжение разработки ArcheAge Chronicles после того, как продажи в раннем доступе отстали от ожиданий.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/ss_68ffe4125cf76539f9193a4fadfa9c7361ea52f9.1920x1080.jpg?t=1797498226",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/2249a2a1c5ce45354e5c822d97c0235fade46955/ss_2249a2a1c5ce45354e5c822d97c0235fade46955.1920x1080.jpg?t=1797498226",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/725ea5068cc83d8c17ff5630ab3fa86464ae5e0c/ss_725ea5068cc83d8c17ff5630ab3fa86464ae5e0c.1920x1080.jpg?t=1797498226",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/8e400d5f8659e1d445248c36c3d3ee9810f62f74/ss_8e400d5f8659e1d445248c36c3d3ee9810f62f74.1920x1080.jpg?t=1797498226",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/92e884b876577a333b3fb6d34775f2e793d58917/ss_92e884b876577a333b3fb6d34775f2e793d58917.1920x1080.jpg?t=1797498226",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/a469ba6a1dd1ba8269717e59ac2d240ea3e09562/ss_a469ba6a1dd1ba8269717e59ac2d240ea3e09562.1920x1080.jpg?t=1797498226",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/441ddbb80cde0749fe980306398d01ca7108884c/ss_441ddbb80cde0749fe980306398d01ca7108884c.1920x1080.jpg?t=1797498226",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/a8ba899ef11f3ca45dec88fad78eba058a857660/ss_a8ba899ef11f3ca45dec88fad78eba058a857660.1920x1080.jpg?t=1797498226",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/6aad30675ea78e0022eaabfee372e42343d1e1cd/ss_6aad30675ea78e0022eaabfee372e42343d1e1cd.1920x1080.jpg?t=1797498226",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218230/24459389f3b9f20ff0f7a88ff9ffec9bcfa5b981/ss_24459389f3b9f20ff0f7a88ff9ffec9bcfa5b981.1920x1080.jpg?t=1797498226"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/3218230/1565143104/ba0caf0eaa262e1bbf74f2181d9f82fa4e9fad10/1795076368/hls_264_master.m3u8?t=1795077523"
+          ]
+        },
+        "parsed_at": "2026-12-24T20:30:32+03:00"
+      }
+    ],
+    "Релиз": []
+  }
+}

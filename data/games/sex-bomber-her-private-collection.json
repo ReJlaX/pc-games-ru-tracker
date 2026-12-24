@@ -1,0 +1,55 @@
+{
+  "id": "sex-bomber-her-private-collection",
+  "title": "Sex Bomber: Her Private Collection",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689520/cd86fec3885fb411d9656a4c176239c48220bb05/header.jpg?t=1796919984",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Казуальные игры, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-24T20:30:32+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра готовится к выходу в Steam, точная дата релиза не названа.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689520/e082b9b1ccaa01d5833929a357f00388d1fe38db/ss_e082b9b1ccaa01d5833929a357f00388d1fe38db.1920x1080.jpg?t=1796919984",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689520/15c4ebcf703f823bd4a138e4deb95909e51b15fb/ss_15c4ebcf703f823bd4a138e4deb95909e51b15fb.1920x1080.jpg?t=1796919984",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689520/b41e53c9f1ee7d30aa8f9dbe8d8723661892aa94/ss_b41e53c9f1ee7d30aa8f9dbe8d8723661892aa94.1920x1080.jpg?t=1796919984",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689520/0129938e91668e2a3c0765fc484f9fca6c595842/ss_0129938e91668e2a3c0765fc484f9fca6c595842.1920x1080.jpg?t=1796919984",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689520/3c0881772dcf7793c62b46d3c96c89e78587a9f3/ss_3c0881772dcf7793c62b46d3c96c89e78587a9f3.1920x1080.jpg?t=1796919984",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689520/6f5d3e2b919a4135b0566f68cb456516177f95a1/ss_6f5d3e2b919a4135b0566f68cb456516177f95a1.1920x1080.jpg?t=1796919984",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689520/e9f3b8f921edff543babddf935e59185d4f2b710/ss_e9f3b8f921edff543babddf935e59185d4f2b710.1920x1080.jpg?t=1796919984",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689520/c5ee6a2b19b4ae132f76f3b6f1622c9419885a49/ss_c5ee6a2b19b4ae132f76f3b6f1622c9419885a49.1920x1080.jpg?t=1796919984",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689520/ab7aec0f6e4acc4fb1e450c944a151523905c4a2/ss_ab7aec0f6e4acc4fb1e450c944a151523905c4a2.1920x1080.jpg?t=1796919984",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689520/4c0b869500b0ca1856a1b243d805be5e1d0b553e/ss_4c0b869500b0ca1856a1b243d805be5e1d0b553e.1920x1080.jpg?t=1796919984"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5689520/1562810697/e9ed3496151074887464c4dcb7407cb148fbb516/1795518906/hls_264_master.m3u8?t=1796903005",
+            "https://video.akamai.steamstatic.com/store_trailers/5689520/1275496365/db0aaca0c9e8d96bee47b54dfb414734271d35ae/1795518906/hls_264_master.m3u8?t=1796903006"
+          ]
+        },
+        "parsed_at": "2026-12-24T20:30:32+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

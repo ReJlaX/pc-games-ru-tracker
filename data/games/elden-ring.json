@@ -7,7 +7,7 @@
   "genre": "Экшены, Ролевые игры",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-20T20:27:18+03:00",
+  "updated_at": "2026-12-24T20:30:32+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -22,7 +22,9 @@
         "region": "Глобальный с РФ",
         "access_type": "не указано",
         "wipe_info": "нет данных",
-        "summary": "Игра уже находится в релизе, для неё выпускаются фанатские модификации и текстурные ремастеры.",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра уже находится в релизе, в новостях обсуждаются скидки в Steam и участие в распродажах.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -43,9 +45,10 @@
             "https://video.akamai.steamstatic.com/store_trailers/1245620/423858/a7058ebbe137c9e08a8b28503d211b85c5116c67/1750650278/hls_264_master.m3u8?t=1646817689"
           ]
         },
-        "parsed_at": "2026-12-20T20:27:18+03:00"
+        "parsed_at": "2026-12-24T20:30:32+03:00"
       }
     ]
   },
-  "price_text": "~2339 руб."
+  "price_text": "~2339 руб.",
+  "is_free": false
 }

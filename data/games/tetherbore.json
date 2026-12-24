@@ -1,0 +1,54 @@
+{
+  "id": "tetherbore",
+  "title": "Tetherbore",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681650/5dd8cfba03eca1a7ff9e41ab985fd0bc2480b72b/header.jpg?t=1796904087",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди, Ранний доступ",
+  "is_free": true,
+  "price_text": "Бесплатно",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-24T20:30:32+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-24",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в разработке, выход в Steam запланирован на 24 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681650/202037b5e1c9736513251062ea4b5634b64a6d05/ss_202037b5e1c9736513251062ea4b5634b64a6d05.1920x1080.jpg?t=1796904087",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681650/f09a5f76eb1c0c2aa37cfce2fcb137096ee90097/ss_f09a5f76eb1c0c2aa37cfce2fcb137096ee90097.1920x1080.jpg?t=1796904087",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681650/4227bd532a9a5ee88f6edb726ea45487084ba087/ss_4227bd532a9a5ee88f6edb726ea45487084ba087.1920x1080.jpg?t=1796904087",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681650/52ba71b13cafd38481ebab77e484802904c800b8/ss_52ba71b13cafd38481ebab77e484802904c800b8.1920x1080.jpg?t=1796904087",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681650/7dd7ad9cfad7fa349c998eda2e1dc4b26bd588c4/ss_7dd7ad9cfad7fa349c998eda2e1dc4b26bd588c4.1920x1080.jpg?t=1796904087",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681650/664169fdbefe2db737156eac5ff01ebbffe4e8d4/ss_664169fdbefe2db737156eac5ff01ebbffe4e8d4.1920x1080.jpg?t=1796904087",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681650/ad26c6a3fd9c80c8774032b210020ab662e4139d/ss_ad26c6a3fd9c80c8774032b210020ab662e4139d.1920x1080.jpg?t=1796904087",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681650/e4d69f9a4a1a2d510459e676b68b42a112d9d355/ss_e4d69f9a4a1a2d510459e676b68b42a112d9d355.1920x1080.jpg?t=1796904087",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681650/799b7ddb542e34f5ca2438965bd4acf7f643be59/ss_799b7ddb542e34f5ca2438965bd4acf7f643be59.1920x1080.jpg?t=1796904087",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681650/2b471f577ed19b4387978e51394ce657092a325d/ss_2b471f577ed19b4387978e51394ce657092a325d.1920x1080.jpg?t=1796904087"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5681650/645022971/cc25c92f95d6ee7a48d7596a4c2bd3e825e30a89/1795395334/hls_264_master.m3u8?t=1796904086"
+          ]
+        },
+        "parsed_at": "2026-12-24T20:30:32+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

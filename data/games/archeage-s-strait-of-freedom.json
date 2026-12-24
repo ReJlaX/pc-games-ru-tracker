@@ -1,0 +1,41 @@
+{
+  "id": "archeage-s-strait-of-freedom",
+  "title": "ArcheAge S: Strait of Freedom",
+  "cover_url": "",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "ПК-игра",
+  "is_free": false,
+  "price_text": "",
+  "beta_how_to": "Необходимо подать заявку на участие в период с 4 по 13 января 2027 года.",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-24T20:30:32+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "GoHa.ru",
+        "date_start": "2027-01-04",
+        "date_end": "2027-01-13",
+        "region": "Глобальный с РФ",
+        "access_type": "ключи",
+        "wipe_info": "нет данных",
+        "beta_how_to": "Необходимо подать заявку на участие в период с 4 по 13 января 2027 года.",
+        "beta_url": "",
+        "summary": "Анонсирован прием заявок на глобальное тестирование Core Test игры ArcheAge S: Strait of Freedom с 4 по 13 января 2027 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [],
+          "videos": []
+        },
+        "parsed_at": "2026-12-24T20:30:32+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

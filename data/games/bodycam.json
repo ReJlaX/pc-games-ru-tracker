@@ -7,7 +7,7 @@
   "genre": "Экшены, Инди, Многопользовательские игры",
   "current_stage": "Ранний доступ",
   "has_conflict": false,
-  "updated_at": "2026-12-21T17:59:33+03:00",
+  "updated_at": "2026-12-24T20:30:32+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -19,9 +19,11 @@
         "date_start": "2024-06-07",
         "date_end": null,
         "region": "Глобальный с РФ",
-        "access_type": "наборы",
+        "access_type": "не указано",
         "wipe_info": "нет данных",
-        "summary": "Игра находится в стадии раннего доступа с июня 2024 года, в декабре 2026 года вышел патч V0.9.3 с переходом на движок Unreal Engine 5.7.",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Bodycam находится в стадии раннего доступа и регулярно получает обновления патчей и хотфиксов, включая переход на Unreal Engine 5.7.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -41,10 +43,11 @@
             "https://video.akamai.steamstatic.com/store_trailers/2406770/1897050401/8205b6a22bf98bef9b40ffa4878abc1a05a748de/1788360902/hls_264_master.m3u8?t=1788548794"
           ]
         },
-        "parsed_at": "2026-12-21T17:59:33+03:00"
+        "parsed_at": "2026-12-24T20:30:32+03:00"
       }
     ],
     "Релиз": []
   },
-  "price_text": "~900 руб."
+  "price_text": "~900 руб.",
+  "is_free": false
 }

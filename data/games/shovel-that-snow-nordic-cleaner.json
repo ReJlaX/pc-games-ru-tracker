@@ -1,13 +1,13 @@
 {
   "id": "shovel-that-snow-nordic-cleaner",
   "title": "Shovel That Snow: Nordic Cleaner",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/846d8a3b4438a43ff528957ff83559ccfe8f9b1f/header.jpg?t=1797833017",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/846d8a3b4438a43ff528957ff83559ccfe8f9b1f/header.jpg?t=1798126615",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Казуальные игры, Инди, Симуляторы",
   "current_stage": "Анонс",
   "has_conflict": false,
-  "updated_at": "2026-12-22T20:58:24+03:00",
+  "updated_at": "2026-12-24T20:30:32+03:00",
   "stages": {
     "Анонс": [
       {
@@ -19,26 +19,26 @@
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра ожидает одобрения от Valve для релиза в Steam. Разработчики завершили создание проекта и занимаются полировкой.",
+        "summary": "Игра находится в стадии подготовки к релизу, разработчики ожидают одобрения игры в Steam. Игра представляет собой уютный симулятор уборки снега в скандинавской деревушке.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/e12c77dde619e3453cbc61edacba74d68416e3ee/ss_e12c77dde619e3453cbc61edacba74d68416e3ee.1920x1080.jpg?t=1797833017",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/0d736a07412983f1b1245516970bf2797efbec63/ss_0d736a07412983f1b1245516970bf2797efbec63.1920x1080.jpg?t=1797833017",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/d4823ee448aa6811b946ff61ad5c20b5cbe2f785/ss_d4823ee448aa6811b946ff61ad5c20b5cbe2f785.1920x1080.jpg?t=1797833017",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/aec0771a1c76f6ce9c68feb5da780d2c7c8f29b7/ss_aec0771a1c76f6ce9c68feb5da780d2c7c8f29b7.1920x1080.jpg?t=1797833017",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/585577e931391d0d33578fddbb38e6b0ace38799/ss_585577e931391d0d33578fddbb38e6b0ace38799.1920x1080.jpg?t=1797833017",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/4f37c5d169a2887534f1f2fba06d36b6b84a6e04/ss_4f37c5d169a2887534f1f2fba06d36b6b84a6e04.1920x1080.jpg?t=1797833017",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/74b4e519bb7f046e28eecd49e50cc17e346b9134/ss_74b4e519bb7f046e28eecd49e50cc17e346b9134.1920x1080.jpg?t=1797833017",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/6749939e4846267363e1699307745dcbb286f36a/ss_6749939e4846267363e1699307745dcbb286f36a.1920x1080.jpg?t=1797833017",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/70aa5d946b9b92157dc75f13d804fb67ac5e9e71/ss_70aa5d946b9b92157dc75f13d804fb67ac5e9e71.1920x1080.jpg?t=1797833017",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/97fbc002330e9c7b018ea68a6e2bc15acc713457/ss_97fbc002330e9c7b018ea68a6e2bc15acc713457.1920x1080.jpg?t=1797833017"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/e12c77dde619e3453cbc61edacba74d68416e3ee/ss_e12c77dde619e3453cbc61edacba74d68416e3ee.1920x1080.jpg?t=1798126615",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/0d736a07412983f1b1245516970bf2797efbec63/ss_0d736a07412983f1b1245516970bf2797efbec63.1920x1080.jpg?t=1798126615",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/d4823ee448aa6811b946ff61ad5c20b5cbe2f785/ss_d4823ee448aa6811b946ff61ad5c20b5cbe2f785.1920x1080.jpg?t=1798126615",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/aec0771a1c76f6ce9c68feb5da780d2c7c8f29b7/ss_aec0771a1c76f6ce9c68feb5da780d2c7c8f29b7.1920x1080.jpg?t=1798126615",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/585577e931391d0d33578fddbb38e6b0ace38799/ss_585577e931391d0d33578fddbb38e6b0ace38799.1920x1080.jpg?t=1798126615",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/4f37c5d169a2887534f1f2fba06d36b6b84a6e04/ss_4f37c5d169a2887534f1f2fba06d36b6b84a6e04.1920x1080.jpg?t=1798126615",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/74b4e519bb7f046e28eecd49e50cc17e346b9134/ss_74b4e519bb7f046e28eecd49e50cc17e346b9134.1920x1080.jpg?t=1798126615",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/6749939e4846267363e1699307745dcbb286f36a/ss_6749939e4846267363e1699307745dcbb286f36a.1920x1080.jpg?t=1798126615",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/70aa5d946b9b92157dc75f13d804fb67ac5e9e71/ss_70aa5d946b9b92157dc75f13d804fb67ac5e9e71.1920x1080.jpg?t=1798126615",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/1412e9f3f9f3d0891498cb470c66bc3a8dfd8220/ss_1412e9f3f9f3d0891498cb470c66bc3a8dfd8220.1920x1080.jpg?t=1798126615"
           ],
           "videos": [
             "https://video.akamai.steamstatic.com/store_trailers/5342180/1564282915/8bec6e2934e290ee2aadcd2adeb2c12ca297c2c4/1797404174/hls_264_master.m3u8?t=1797404660"
           ]
         },
-        "parsed_at": "2026-12-22T20:58:24+03:00"
+        "parsed_at": "2026-12-24T20:30:32+03:00"
       }
     ],
     "Альфа": [],
