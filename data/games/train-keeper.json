@@ -1,0 +1,54 @@
+{
+  "id": "train-keeper",
+  "title": "Train Keeper",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625470/6c7e2da5839203f9460392291b64ea13bd98ba76/header.jpg?t=1798177414",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди, Симуляторы",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-25T20:53:56+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-25",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "предзаказ",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Train Keeper находится в стадии анонса с датой выхода в Steam 25 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625470/e56be0c9ae42e5aad1b0bbc2725246773f1c4dc1/ss_e56be0c9ae42e5aad1b0bbc2725246773f1c4dc1.1920x1080.jpg?t=1798177414",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625470/35919dcc0e3ceb14f0a2f74a56e1f6d7337fc06d/ss_35919dcc0e3ceb14f0a2f74a56e1f6d7337fc06d.1920x1080.jpg?t=1798177414",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625470/41717cd00382b5c4f2a566bd81a7aa7c9386708d/ss_41717cd00382b5c4f2a566bd81a7aa7c9386708d.1920x1080.jpg?t=1798177414",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625470/e4b9d87c6710d0fb973b73f4293205bbd63c923c/ss_e4b9d87c6710d0fb973b73f4293205bbd63c923c.1920x1080.jpg?t=1798177414",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625470/cedd4b3d342af6693992c0cd65c1edbacf782731/ss_cedd4b3d342af6693992c0cd65c1edbacf782731.1920x1080.jpg?t=1798177414",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625470/6a55be468c89ebab7a509329a67fc94d86e193d9/ss_6a55be468c89ebab7a509329a67fc94d86e193d9.1920x1080.jpg?t=1798177414",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625470/7cf4c83cad6dc905299df43143243e50bf5c2b33/ss_7cf4c83cad6dc905299df43143243e50bf5c2b33.1920x1080.jpg?t=1798177414",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625470/f350f4c9cb095abb6549746d3199f0f3ac409185/ss_f350f4c9cb095abb6549746d3199f0f3ac409185.1920x1080.jpg?t=1798177414",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625470/239feef6718b9a48c321e7a8e9bcaee981b40807/ss_239feef6718b9a48c321e7a8e9bcaee981b40807.1920x1080.jpg?t=1798177414",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625470/07c2056eddc7a70e162188e8cda02a250e471c8d/ss_07c2056eddc7a70e162188e8cda02a250e471c8d.1920x1080.jpg?t=1798177414"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5625470/1426873365/b0a644003a8dfc6863ae647fc881ef9ac669aedc/1794694100/hls_264_master.m3u8?t=1795277313"
+          ]
+        },
+        "parsed_at": "2026-12-25T20:53:56+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

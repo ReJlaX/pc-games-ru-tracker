@@ -1,0 +1,52 @@
+{
+  "id": "unloop-flat-as-your-ass",
+  "title": "UnLoop: Flat As Your Ass",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412050/8d89d9504bb6ce942f6c40186fcbc485cf8f8624/header.jpg?t=1798128785",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Ранний доступ",
+  "has_conflict": false,
+  "updated_at": "2026-12-25T20:53:56+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-25",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра выходит в Ранний доступ Steam в декабре 2026 года после проведения нескольких этапов плейтестов.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412050/73bae334c5973ed09ad45092078007ff39a975e2/ss_73bae334c5973ed09ad45092078007ff39a975e2.1920x1080.jpg?t=1798128785",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412050/7d197a807591f841fb04401f585d0cdcc1f5d589/ss_7d197a807591f841fb04401f585d0cdcc1f5d589.1920x1080.jpg?t=1798128785",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412050/427b7c3a02317b62266a6480d9fb1212d6d13441/ss_427b7c3a02317b62266a6480d9fb1212d6d13441.1920x1080.jpg?t=1798128785",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412050/e7d70dbf3a1c5c26e5677cf1ec28be3b67c24dba/ss_e7d70dbf3a1c5c26e5677cf1ec28be3b67c24dba.1920x1080.jpg?t=1798128785",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412050/dc83679ed506b4870ee7bb622ec79f03af3e1be2/ss_dc83679ed506b4870ee7bb622ec79f03af3e1be2.1920x1080.jpg?t=1798128785",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412050/07cdfe6d607e7d18f4e6e607527cfa29ecb78bf9/ss_07cdfe6d607e7d18f4e6e607527cfa29ecb78bf9.1920x1080.jpg?t=1798128785",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412050/58bbc71b20671596f28f6bf3dea0ce4c521d7cb8/ss_58bbc71b20671596f28f6bf3dea0ce4c521d7cb8.1920x1080.jpg?t=1798128785"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5412050/1241118514/44c5d22b86af8b6fcdf9e1ebc4efad1621f1e3d2/1794329782/hls_264_master.m3u8?t=1794564243",
+            "https://video.akamai.steamstatic.com/store_trailers/5412050/810242853/47bf9a0ab301214fbebac2548c4b8620bbc12e87/1794320390/hls_264_master.m3u8?t=1794564244"
+          ]
+        },
+        "parsed_at": "2026-12-25T20:53:56+03:00"
+      }
+    ],
+    "Релиз": []
+  }
+}
