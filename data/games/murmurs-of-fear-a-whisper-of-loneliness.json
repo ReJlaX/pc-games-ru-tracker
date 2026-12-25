@@ -1,0 +1,56 @@
+{
+  "id": "murmurs-of-fear-a-whisper-of-loneliness",
+  "title": "Murmurs of Fear - A whisper of loneliness",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129900/7a7ce4d21c22e980ad2bb804ebb61e471c1f3af0/header.jpg?t=1798218104",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Казуальные игры",
+  "is_free": false,
+  "price_text": "~296 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-25T20:45:35+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-25",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "предзаказ",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в разработке с планируемой датой выхода 25 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129900/2f023fecbe5427946fd108bcfea495f540beb1ed/ss_2f023fecbe5427946fd108bcfea495f540beb1ed.1920x1080.jpg?t=1798218104",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129900/155d90e8c12c8451dbcbaad3c514c632e7ebd798/ss_155d90e8c12c8451dbcbaad3c514c632e7ebd798.1920x1080.jpg?t=1798218104",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129900/532d1029d599e29114483b82d6290225aa33f70d/ss_532d1029d599e29114483b82d6290225aa33f70d.1920x1080.jpg?t=1798218104",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129900/ac94bae778d654ea35f65e9045b4fdb17d9d1940/ss_ac94bae778d654ea35f65e9045b4fdb17d9d1940.1920x1080.jpg?t=1798218104",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129900/708512b5006611503718a741d24debfcfc5202ba/ss_708512b5006611503718a741d24debfcfc5202ba.1920x1080.jpg?t=1798218104",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129900/6c6c91149cd4004ba45ae77fc8cbb36d87f42ead/ss_6c6c91149cd4004ba45ae77fc8cbb36d87f42ead.1920x1080.jpg?t=1798218104",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129900/292d0dab0cc874e3eb97773d8191446c749f88ba/ss_292d0dab0cc874e3eb97773d8191446c749f88ba.1920x1080.jpg?t=1798218104",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129900/b266aac7f6b435f1b5e2e4499cb0f7ade32a0261/ss_b266aac7f6b435f1b5e2e4499cb0f7ade32a0261.1920x1080.jpg?t=1798218104",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129900/04c617c8aa936920fbdd66eee2618282e9aaf47d/ss_04c617c8aa936920fbdd66eee2618282e9aaf47d.1920x1080.jpg?t=1798218104",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3129900/84828dfde0a8258b4aab0a4dc30b36ea64dc10ce/ss_84828dfde0a8258b4aab0a4dc30b36ea64dc10ce.1920x1080.jpg?t=1798218104"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/3129900/179879849/2f8a71691ffe875272d7439a16f2bd31c7beed05/1792562226/hls_264_master.m3u8?t=1792563776",
+            "https://video.akamai.steamstatic.com/store_trailers/3129900/153752738/3e978dc952673f2d055ed3fd4ba99c8f53ecdbd6/1762920703/hls_264_master.m3u8?t=1762921339",
+            "https://video.akamai.steamstatic.com/store_trailers/3129900/253935068/3e978dc952673f2d055ed3fd4ba99c8f53ecdbd6/1792561896/hls_264_master.m3u8?t=1792563776"
+          ]
+        },
+        "parsed_at": "2026-12-25T20:45:35+03:00"
+      }
+    ]
+  }
+}
