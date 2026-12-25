@@ -1,0 +1,53 @@
+{
+  "id": "destroy-the-datacenter",
+  "title": "Destroy The Datacenter",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/48928fad17569aa4b9632c0f5a1321fa26efd942/header.jpg?t=1798215331",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди, Стратегии",
+  "is_free": false,
+  "price_text": "~147 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-25T20:28:27+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-25",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Состоялся полный релиз игры Destroy The Datacenter на ПК. Добавлена поддержка 11 языков, включая русский, и проведены финальные технические полировки.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/f66777e7257ab34edfc2e63d6aeac4f02396a232/ss_f66777e7257ab34edfc2e63d6aeac4f02396a232.1920x1080.jpg?t=1798215331",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/36446dba95ca6fec9cfe539d78d807fd61c36512/ss_36446dba95ca6fec9cfe539d78d807fd61c36512.1920x1080.jpg?t=1798215331",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/1f18feb27c7d0e79674663790ba76c6c8bdf59e6/ss_1f18feb27c7d0e79674663790ba76c6c8bdf59e6.1920x1080.jpg?t=1798215331",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/b5cee4c00173c612da37e5e6def46eeac87ce22f/ss_b5cee4c00173c612da37e5e6def46eeac87ce22f.1920x1080.jpg?t=1798215331",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/142ef9e14bc5b3e44c747ec7bd778d793c63ba52/ss_142ef9e14bc5b3e44c747ec7bd778d793c63ba52.1920x1080.jpg?t=1798215331",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/25a0141523e1e7c3d087bf9390b03bf891dbb44b/ss_25a0141523e1e7c3d087bf9390b03bf891dbb44b.1920x1080.jpg?t=1798215331",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/7a3ecca70c45bfc198e560138db293469bd2920e/ss_7a3ecca70c45bfc198e560138db293469bd2920e.1920x1080.jpg?t=1798215331",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/aaf721600c735d6806a5a97409e5265565ba6ea8/ss_aaf721600c735d6806a5a97409e5265565ba6ea8.1920x1080.jpg?t=1798215331",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/b69c84074660bff3c53997f09f5aab7ad39314dc/ss_b69c84074660bff3c53997f09f5aab7ad39314dc.1920x1080.jpg?t=1798215331"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5665460/508796489/9e451da5a3f8b9ecd19e0b13259723cf4d5dfac1/1797179418/hls_264_master.m3u8?t=1797994368"
+          ]
+        },
+        "parsed_at": "2026-12-25T20:28:27+03:00"
+      }
+    ]
+  }
+}

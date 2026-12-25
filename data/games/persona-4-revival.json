@@ -1,0 +1,43 @@
+{
+  "id": "persona-4-revival",
+  "title": "Persona 4 Revival",
+  "cover_url": "https://images.stopgame.ru/news/2026/12/25/7ZF-k5F.jpg",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "ПК-игра",
+  "is_free": false,
+  "price_text": "",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-25T20:28:27+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "StopGame.ru",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Количество добавлений ремейка Persona 4 Revival в списки желаемого превысило два миллиона игроков за пару месяцев до релиза.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://images.stopgame.ru/news/2026/12/25/7ZF-k5F.jpg"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-25T20:28:27+03:00"
+      }
+    ]
+  }
+}

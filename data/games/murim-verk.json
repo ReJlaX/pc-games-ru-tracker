@@ -1,0 +1,54 @@
+{
+  "id": "murim-verk",
+  "title": "Мурим Верк",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871060/448cdc1cbabf99d51bb095a2e162f74241fa2f1d/header.jpg?t=1797723201",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-25T20:28:27+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-25",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Пиксельная RPG о боевых искусствах с выходом в Steam, запланированным на 25 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871060/d759c5822e5a7b3174164f0dc8c9ce5481f4512c/ss_d759c5822e5a7b3174164f0dc8c9ce5481f4512c.1920x1080.jpg?t=1797723201",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871060/184da5bfc1dec5ac62baed569de507dce617b9d4/ss_184da5bfc1dec5ac62baed569de507dce617b9d4.1920x1080.jpg?t=1797723201",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871060/d8d1332b8e13cc7f507e2a0aa2e38d439554127b/ss_d8d1332b8e13cc7f507e2a0aa2e38d439554127b.1920x1080.jpg?t=1797723201",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871060/976fa8cb9890a177a30ad1b526edb39b0d24725c/ss_976fa8cb9890a177a30ad1b526edb39b0d24725c.1920x1080.jpg?t=1797723201",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871060/a30ff8c02dc8351331df9ceb8c4c824612fd6ce8/ss_a30ff8c02dc8351331df9ceb8c4c824612fd6ce8.1920x1080.jpg?t=1797723201",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871060/b18f1d973c84b3f603049aa706d760305cf82d5f/ss_b18f1d973c84b3f603049aa706d760305cf82d5f.1920x1080.jpg?t=1797723201",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871060/e722e51885a905dfca6fdd4268ad04db4280c5d6/ss_e722e51885a905dfca6fdd4268ad04db4280c5d6.1920x1080.jpg?t=1797723201",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871060/e5ddb4540813d805bab9651fd5b6435e3bd5a449/ss_e5ddb4540813d805bab9651fd5b6435e3bd5a449.1920x1080.jpg?t=1797723201",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871060/6a16392ed891a55962f57bb562fb3ac9da1213fa/ss_6a16392ed891a55962f57bb562fb3ac9da1213fa.1920x1080.jpg?t=1797723201",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4871060/d1839d3cc31ee81a2ee50e6862f558c67a5aa595/ss_d1839d3cc31ee81a2ee50e6862f558c67a5aa595.1920x1080.jpg?t=1797723201"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/4871060/1525024244/70897c3b6abae2c4229db1bc917fa3951e10d045/1796740797/hls_264_master.m3u8?t=1796922145"
+          ]
+        },
+        "parsed_at": "2026-12-25T20:28:27+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "billiard-souls",
+  "title": "Billiard Souls",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258530/c4fa6a16f822f9af36210d20c4ecdf34eb82e20f/header.jpg?t=1798218660",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди, Симуляторы",
+  "is_free": true,
+  "price_text": "Бесплатно",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-25T20:28:27+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-25",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "открытый",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра вышла в бесплатный доступ в Steam 25 декабря 2026 года. Представляет собой аниме-бильярд с многопользовательскими режимами.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258530/95fd694533e69becc11b632f69573c21f2058db4/ss_95fd694533e69becc11b632f69573c21f2058db4.1920x1080.jpg?t=1798218660",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258530/a3752b8455fb11b71169aaf48a8ff55cfb8c0ab6/ss_a3752b8455fb11b71169aaf48a8ff55cfb8c0ab6.1920x1080.jpg?t=1798218660",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258530/f356a8748d2114546e8252468a14bb3a3cb24d17/ss_f356a8748d2114546e8252468a14bb3a3cb24d17.1920x1080.jpg?t=1798218660",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258530/a8bc4fad63ac2d65c16810048f596aabe8bcab36/ss_a8bc4fad63ac2d65c16810048f596aabe8bcab36.1920x1080.jpg?t=1798218660",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258530/4eec03f47a7d7a5f3d68217ea963f3cf6a8368d3/ss_4eec03f47a7d7a5f3d68217ea963f3cf6a8368d3.1920x1080.jpg?t=1798218660",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258530/15a87afa6a3d40f29382259934bbf8d38f1e9bf4/ss_15a87afa6a3d40f29382259934bbf8d38f1e9bf4.1920x1080.jpg?t=1798218660",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258530/b2cfd0770c80d1a086a5ea048bcce6b706c387b5/ss_b2cfd0770c80d1a086a5ea048bcce6b706c387b5.1920x1080.jpg?t=1798218660",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258530/98894d2ce9222bf967bc4573200004273c8419ca/ss_98894d2ce9222bf967bc4573200004273c8419ca.1920x1080.jpg?t=1798218660"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5258530/641793263/a535820f8c09a86a9863f65fc47f18eb31b1051a/1797491776/hls_264_master.m3u8?t=1797493755",
+            "https://video.akamai.steamstatic.com/store_trailers/5258530/45572176/17e9a7fdc4098516eddb27df0c0e4094b8402adf/1797491596/hls_264_master.m3u8?t=1797493756"
+          ]
+        },
+        "parsed_at": "2026-12-25T20:28:27+03:00"
+      }
+    ]
+  }
+}

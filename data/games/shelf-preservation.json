@@ -1,0 +1,49 @@
+{
+  "id": "shelf-preservation",
+  "title": "Shelf Preservation",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770630/4bfbf5533bbaa3b4099dcda29444a991d4a5304e/header.jpg?t=1798218514",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди, Симуляторы",
+  "is_free": false,
+  "price_text": "~146 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-25T20:28:27+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-25",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Релиз игры Shelf Preservation запланирован на 25 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770630/42729d769ed8792f58ca0cbab4bce542b2df6701/ss_42729d769ed8792f58ca0cbab4bce542b2df6701.1920x1080.jpg?t=1798218514",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770630/dbe7c035792477548e66115e4538b751a9f240b2/ss_dbe7c035792477548e66115e4538b751a9f240b2.1920x1080.jpg?t=1798218514",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770630/a14c9b4275ec99642c9da606608c0749176f2ac7/ss_a14c9b4275ec99642c9da606608c0749176f2ac7.1920x1080.jpg?t=1798218514",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770630/b2a10b8d80dcd957dd6bc04fe3a05f285227e7c2/ss_b2a10b8d80dcd957dd6bc04fe3a05f285227e7c2.1920x1080.jpg?t=1798218514",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770630/651e4319aec31774e0ba62eb5a1570a32f5cdd94/ss_651e4319aec31774e0ba62eb5a1570a32f5cdd94.1920x1080.jpg?t=1798218514"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/4770630/581442659/279f22cdb51b4f64b3577c39e56113e19104c9f3/1795815219/hls_264_master.m3u8?t=1797018551"
+          ]
+        },
+        "parsed_at": "2026-12-25T20:28:27+03:00"
+      }
+    ]
+  }
+}
