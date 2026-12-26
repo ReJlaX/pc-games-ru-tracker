@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-25T20:45:35+03:00",
+  "updated_at": "2026-12-26T19:57:01+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -24,11 +24,11 @@
         "date_start": "2026-12-25",
         "date_end": null,
         "region": "Глобальный с РФ",
-        "access_type": "предзаказ",
+        "access_type": "открытый",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра находится в разработке с планируемой датой выхода 25 декабря 2026 года.",
+        "summary": "Игра Murmurs of Fear - A whisper of loneliness вышла в Steam 25 декабря 2026 года. Проект представляет собой психологический хоррор, вдохновленный реальными событиями и творчеством Говарда Лавкрафта.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -49,7 +49,7 @@
             "https://video.akamai.steamstatic.com/store_trailers/3129900/253935068/3e978dc952673f2d055ed3fd4ba99c8f53ecdbd6/1792561896/hls_264_master.m3u8?t=1792563776"
           ]
         },
-        "parsed_at": "2026-12-25T20:45:35+03:00"
+        "parsed_at": "2026-12-26T19:57:01+03:00"
       }
     ]
   }

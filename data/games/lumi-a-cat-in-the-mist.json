@@ -1,17 +1,17 @@
 {
   "id": "lumi-a-cat-in-the-mist",
   "title": "Lumi: A Cat in the Mist",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/d3a7bf672debb52966702a773d1bafe830567f5b/header.jpg?t=1795798833",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/d3a7bf672debb52966702a773d1bafe830567f5b/header.jpg?t=1798221888",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Экшены, Приключенческие игры, Казуальные игры",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~552 руб.",
   "beta_how_to": "",
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-25T20:28:27+03:00",
+  "updated_at": "2026-12-26T19:57:01+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -23,30 +23,30 @@
         "source": "Steam",
         "date_start": "2026-12-25",
         "date_end": null,
-        "region": "Не указан",
+        "region": "Глобальный с РФ",
         "access_type": "не указано",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра Lumi: A Cat in the Mist выходит 25 декабря 2026 года на ПК и консолях. На старте продаж действует скидка 20%.",
+        "summary": "Состоялся релиз приключенческой игры Lumi: A Cat in the Mist про кошку в туманной деревне на Steam и других платформах.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/a9af9e5826f49cb16678cd2cde57129b02523126/ss_a9af9e5826f49cb16678cd2cde57129b02523126.1920x1080.jpg?t=1795798833",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/4eb660a3f0cd698b07dd33f3ed9d120465c8141e/ss_4eb660a3f0cd698b07dd33f3ed9d120465c8141e.1920x1080.jpg?t=1795798833",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/982fa8b7a2f412644b020161bdbb63af8c64749c/ss_982fa8b7a2f412644b020161bdbb63af8c64749c.1920x1080.jpg?t=1795798833",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/2bfe9cb544376ccbd11036e3c68721ec4ccad04b/ss_2bfe9cb544376ccbd11036e3c68721ec4ccad04b.1920x1080.jpg?t=1795798833",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/c57ff527d1b11ba03fd4e0fa46b5934ba88195e4/ss_c57ff527d1b11ba03fd4e0fa46b5934ba88195e4.1920x1080.jpg?t=1795798833",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/cbb72e21ba4e0dfcc57f23a5008f93d99cc9236f/ss_cbb72e21ba4e0dfcc57f23a5008f93d99cc9236f.1920x1080.jpg?t=1795798833",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/4dc9feb57505ef67bdd9b073bfa0ed43a78173f2/ss_4dc9feb57505ef67bdd9b073bfa0ed43a78173f2.1920x1080.jpg?t=1795798833",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/dbc7b5ccea7f5baec4bda2b7d34b297d55a80128/ss_dbc7b5ccea7f5baec4bda2b7d34b297d55a80128.1920x1080.jpg?t=1795798833",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/5535e0ded44158b94631dfae37c9559e87d8c50c/ss_5535e0ded44158b94631dfae37c9559e87d8c50c.1920x1080.jpg?t=1795798833"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/a9af9e5826f49cb16678cd2cde57129b02523126/ss_a9af9e5826f49cb16678cd2cde57129b02523126.1920x1080.jpg?t=1798221888",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/4eb660a3f0cd698b07dd33f3ed9d120465c8141e/ss_4eb660a3f0cd698b07dd33f3ed9d120465c8141e.1920x1080.jpg?t=1798221888",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/982fa8b7a2f412644b020161bdbb63af8c64749c/ss_982fa8b7a2f412644b020161bdbb63af8c64749c.1920x1080.jpg?t=1798221888",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/2bfe9cb544376ccbd11036e3c68721ec4ccad04b/ss_2bfe9cb544376ccbd11036e3c68721ec4ccad04b.1920x1080.jpg?t=1798221888",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/c57ff527d1b11ba03fd4e0fa46b5934ba88195e4/ss_c57ff527d1b11ba03fd4e0fa46b5934ba88195e4.1920x1080.jpg?t=1798221888",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/cbb72e21ba4e0dfcc57f23a5008f93d99cc9236f/ss_cbb72e21ba4e0dfcc57f23a5008f93d99cc9236f.1920x1080.jpg?t=1798221888",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/4dc9feb57505ef67bdd9b073bfa0ed43a78173f2/ss_4dc9feb57505ef67bdd9b073bfa0ed43a78173f2.1920x1080.jpg?t=1798221888",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/dbc7b5ccea7f5baec4bda2b7d34b297d55a80128/ss_dbc7b5ccea7f5baec4bda2b7d34b297d55a80128.1920x1080.jpg?t=1798221888",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288740/5535e0ded44158b94631dfae37c9559e87d8c50c/ss_5535e0ded44158b94631dfae37c9559e87d8c50c.1920x1080.jpg?t=1798221888"
           ],
           "videos": [
             "https://video.akamai.steamstatic.com/store_trailers/5288740/947132600/8199c6e455f5f77583205b89657664bc245d0c4c/1795796199/hls_264_master.m3u8?t=1795798811"
           ]
         },
-        "parsed_at": "2026-12-25T20:28:27+03:00"
+        "parsed_at": "2026-12-26T19:57:01+03:00"
       }
     ]
   }
