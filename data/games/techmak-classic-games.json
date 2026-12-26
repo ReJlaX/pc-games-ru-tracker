@@ -1,17 +1,17 @@
 {
   "id": "techmak-classic-games",
   "title": "Techmak Classic Games",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/88558bce23a0b4d24574365cd7b9386bc8a57c83/header.jpg?t=1798103327",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/e73584b0d81c5d366917d196caaabd52968c0601/header.jpg?t=1798283487",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Казуальные игры, Инди, Стратегии",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~136 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Анонс",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-24T20:52:47+03:00",
+  "updated_at": "2026-12-26T19:51:47+03:00",
   "stages": {
     "Анонс": [
       {
@@ -49,6 +49,36 @@
     "ЗБТ": [],
     "ОБТ": [],
     "Ранний доступ": [],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-24",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Коллекция классических игр (шахматы, бильярд, нарды и др.) с поддержкой игры против ботов и онлайн в Steam.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/c429ad1481b8b40abbac71a55c1eb8ee91c00e5b/ss_c429ad1481b8b40abbac71a55c1eb8ee91c00e5b.1920x1080.jpg?t=1798283487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/1635f3580a6c80577b48bcbe16042eccd767d499/ss_1635f3580a6c80577b48bcbe16042eccd767d499.1920x1080.jpg?t=1798283487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/bfb55775b668cd6f5482b2b05fb12b39429efd87/ss_bfb55775b668cd6f5482b2b05fb12b39429efd87.1920x1080.jpg?t=1798283487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/96836d56751bfe13835be6f2d2cc9217208c44e2/ss_96836d56751bfe13835be6f2d2cc9217208c44e2.1920x1080.jpg?t=1798283487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/cbaf581ca65ebacb8e08ddb2d49aee05b8f3e666/ss_cbaf581ca65ebacb8e08ddb2d49aee05b8f3e666.1920x1080.jpg?t=1798283487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/788cc079e646611916a6104111e498a2e953f2b1/ss_788cc079e646611916a6104111e498a2e953f2b1.1920x1080.jpg?t=1798283487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/245a75da8435de9e0304a3a746656646024ef9cc/ss_245a75da8435de9e0304a3a746656646024ef9cc.1920x1080.jpg?t=1798283487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/40cda08df40a3cf1648c3d0f4c62806466fa1b89/ss_40cda08df40a3cf1648c3d0f4c62806466fa1b89.1920x1080.jpg?t=1798283487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/ae4471c20ddf2aeb70a6bffef0e8ffdacb081e4a/ss_ae4471c20ddf2aeb70a6bffef0e8ffdacb081e4a.1920x1080.jpg?t=1798283487"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5707090/1226274659/9d54b3d286cfc9b2a5261eafca3d40f354bdafd7/1798283101/hls_264_master.m3u8?t=1798283485"
+          ]
+        },
+        "parsed_at": "2026-12-26T19:51:47+03:00"
+      }
+    ]
   }
 }

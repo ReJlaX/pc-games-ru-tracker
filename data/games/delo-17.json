@@ -1,7 +1,7 @@
 {
   "id": "delo-17",
   "title": "ДЕЛО №17",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/2a0431a92704a335d49da3f3158d3ba85bf62c53/header_russian.jpg?t=1798120815",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/2a0431a92704a335d49da3f3158d3ba85bf62c53/header_russian.jpg?t=1798299996",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Казуальные игры, Инди, Симуляторы",
@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-24T20:52:47+03:00",
+  "updated_at": "2026-12-26T19:51:47+03:00",
   "stages": {
     "Анонс": [
       {
@@ -54,31 +54,31 @@
         "source": "Steam",
         "date_start": "2026-12-24",
         "date_end": null,
-        "region": "Глобальный с РФ",
+        "region": "Не указан",
         "access_type": "не указано",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра ДЕЛО №17 вышла в Steam 24 декабря 2026 года. Проект представляет собой симулятор архивариуса в секретном советском бункере 1961 года с русской озвучкой.",
+        "summary": "Игра вышла в Steam 24 декабря 2026 года. Разработчики выпустили первое обновление с исправлениями багов в декабре 2026 года.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/e52d197000d234b37c589098b519102e365068cc/ss_e52d197000d234b37c589098b519102e365068cc.1920x1080.jpg?t=1798120815",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/e7326d902f4442c6ddde3319924ad42385cd55cc/ss_e7326d902f4442c6ddde3319924ad42385cd55cc.1920x1080.jpg?t=1798120815",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/3cb0d777ca9df60a881be20520ad6c95783b2063/ss_3cb0d777ca9df60a881be20520ad6c95783b2063.1920x1080.jpg?t=1798120815",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/bb639c5d4943d536d6a46b4f0062790f5fd1b640/ss_bb639c5d4943d536d6a46b4f0062790f5fd1b640.1920x1080.jpg?t=1798120815",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/2b82859253f62fe87af1f5a373663d2277edba8a/ss_2b82859253f62fe87af1f5a373663d2277edba8a.1920x1080.jpg?t=1798120815",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/cf1b7e33d4e67743b561983f00e46e4d2778fb86/ss_cf1b7e33d4e67743b561983f00e46e4d2778fb86.1920x1080.jpg?t=1798120815",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/74d3f75b232cafdabc6a2ec051ab7e077532b102/ss_74d3f75b232cafdabc6a2ec051ab7e077532b102.1920x1080.jpg?t=1798120815",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/cf02e4a1733c30f69ab47a55ce9dd39ff34d3466/ss_cf02e4a1733c30f69ab47a55ce9dd39ff34d3466.1920x1080.jpg?t=1798120815",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/56636718b9421d6b35f49eb20799189e51cc58a9/ss_56636718b9421d6b35f49eb20799189e51cc58a9.1920x1080.jpg?t=1798120815",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/97e3fd7ee19a266fac42b858d3cfa15aef445be1/ss_97e3fd7ee19a266fac42b858d3cfa15aef445be1.1920x1080.jpg?t=1798120815"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/e52d197000d234b37c589098b519102e365068cc/ss_e52d197000d234b37c589098b519102e365068cc.1920x1080.jpg?t=1798299996",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/e7326d902f4442c6ddde3319924ad42385cd55cc/ss_e7326d902f4442c6ddde3319924ad42385cd55cc.1920x1080.jpg?t=1798299996",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/3cb0d777ca9df60a881be20520ad6c95783b2063/ss_3cb0d777ca9df60a881be20520ad6c95783b2063.1920x1080.jpg?t=1798299996",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/bb639c5d4943d536d6a46b4f0062790f5fd1b640/ss_bb639c5d4943d536d6a46b4f0062790f5fd1b640.1920x1080.jpg?t=1798299996",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/2b82859253f62fe87af1f5a373663d2277edba8a/ss_2b82859253f62fe87af1f5a373663d2277edba8a.1920x1080.jpg?t=1798299996",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/cf1b7e33d4e67743b561983f00e46e4d2778fb86/ss_cf1b7e33d4e67743b561983f00e46e4d2778fb86.1920x1080.jpg?t=1798299996",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/74d3f75b232cafdabc6a2ec051ab7e077532b102/ss_74d3f75b232cafdabc6a2ec051ab7e077532b102.1920x1080.jpg?t=1798299996",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/cf02e4a1733c30f69ab47a55ce9dd39ff34d3466/ss_cf02e4a1733c30f69ab47a55ce9dd39ff34d3466.1920x1080.jpg?t=1798299996",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/56636718b9421d6b35f49eb20799189e51cc58a9/ss_56636718b9421d6b35f49eb20799189e51cc58a9.1920x1080.jpg?t=1798299996",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/97e3fd7ee19a266fac42b858d3cfa15aef445be1/ss_97e3fd7ee19a266fac42b858d3cfa15aef445be1.1920x1080.jpg?t=1798299996"
           ],
           "videos": [
             "https://video.akamai.steamstatic.com/store_trailers/5717110/543300683/dbc8ee0a96cbbceee6e19ada47e3e7064f2aa5ba/1796967793/hls_264_master.m3u8?t=1796968440"
           ]
         },
-        "parsed_at": "2026-12-24T20:52:47+03:00"
+        "parsed_at": "2026-12-26T19:51:47+03:00"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "id": "a-game-about-digging-for-worms",
   "title": "A Game About Digging For Worms",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/b6331dfc2ea008dc2a28f85b0e66530c9f38efe0/header.jpg?t=1798125277",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/b6331dfc2ea008dc2a28f85b0e66530c9f38efe0/header.jpg?t=1798294013",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Приключенческие игры, Казуальные игры, Инди",
@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-24T20:52:47+03:00",
+  "updated_at": "2026-12-26T19:51:47+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -21,33 +21,33 @@
     "Релиз": [
       {
         "source": "Steam",
-        "date_start": "2026-12-23",
+        "date_start": "2026-12-24",
         "date_end": null,
         "region": "Глобальный с РФ",
         "access_type": "не указано",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Состоялся полноценный релиз игры A Game About Digging For Worms, посвященной копке земли, ловчеству червей и управлению техникой. Выпущены первые патчи с исправлением ошибок и оптимизацией производительности.",
+        "summary": "Игра вышла в полноценный релиз на ПК с поддержкой кооператива и получила несколько патчей с исправлениями производительности.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/80c06e5759d5813459bd58f4908a17cee86eeef8/ss_80c06e5759d5813459bd58f4908a17cee86eeef8.1920x1080.jpg?t=1798125277",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/a8fbfa05e4f29c5b8d8da3ee6133e671f2884e0e/ss_a8fbfa05e4f29c5b8d8da3ee6133e671f2884e0e.1920x1080.jpg?t=1798125277",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/f3aed0af4643fc5b872b8e81cc4f9c0e7befd5b4/ss_f3aed0af4643fc5b872b8e81cc4f9c0e7befd5b4.1920x1080.jpg?t=1798125277",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/d9f8db0151159a406e634f1d8510d7f7f1ec812e/ss_d9f8db0151159a406e634f1d8510d7f7f1ec812e.1920x1080.jpg?t=1798125277",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/04b3b3d3587edeea9a3079ca4c54089e061b0dae/ss_04b3b3d3587edeea9a3079ca4c54089e061b0dae.1920x1080.jpg?t=1798125277",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/637d9008c4d8acbc64155ea4b6eeed9901a11e1d/ss_637d9008c4d8acbc64155ea4b6eeed9901a11e1d.1920x1080.jpg?t=1798125277",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/069a5bb5bdee903e557d6756565ba29e0d8771fe/ss_069a5bb5bdee903e557d6756565ba29e0d8771fe.1920x1080.jpg?t=1798125277",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/cf0ffcf4436208ee15fc3d3fb57a7014ea718d5c/ss_cf0ffcf4436208ee15fc3d3fb57a7014ea718d5c.1920x1080.jpg?t=1798125277",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/42b610fc5e73148af11cb894ee13920dc9428ef4/ss_42b610fc5e73148af11cb894ee13920dc9428ef4.1920x1080.jpg?t=1798125277",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/f3f5090a56d2eadc23ccf1dc2033c3037e0da23a/ss_f3f5090a56d2eadc23ccf1dc2033c3037e0da23a.1920x1080.jpg?t=1798125277"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/80c06e5759d5813459bd58f4908a17cee86eeef8/ss_80c06e5759d5813459bd58f4908a17cee86eeef8.1920x1080.jpg?t=1798294013",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/a8fbfa05e4f29c5b8d8da3ee6133e671f2884e0e/ss_a8fbfa05e4f29c5b8d8da3ee6133e671f2884e0e.1920x1080.jpg?t=1798294013",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/f3aed0af4643fc5b872b8e81cc4f9c0e7befd5b4/ss_f3aed0af4643fc5b872b8e81cc4f9c0e7befd5b4.1920x1080.jpg?t=1798294013",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/d9f8db0151159a406e634f1d8510d7f7f1ec812e/ss_d9f8db0151159a406e634f1d8510d7f7f1ec812e.1920x1080.jpg?t=1798294013",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/04b3b3d3587edeea9a3079ca4c54089e061b0dae/ss_04b3b3d3587edeea9a3079ca4c54089e061b0dae.1920x1080.jpg?t=1798294013",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/637d9008c4d8acbc64155ea4b6eeed9901a11e1d/ss_637d9008c4d8acbc64155ea4b6eeed9901a11e1d.1920x1080.jpg?t=1798294013",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/069a5bb5bdee903e557d6756565ba29e0d8771fe/ss_069a5bb5bdee903e557d6756565ba29e0d8771fe.1920x1080.jpg?t=1798294013",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/cf0ffcf4436208ee15fc3d3fb57a7014ea718d5c/ss_cf0ffcf4436208ee15fc3d3fb57a7014ea718d5c.1920x1080.jpg?t=1798294013",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/42b610fc5e73148af11cb894ee13920dc9428ef4/ss_42b610fc5e73148af11cb894ee13920dc9428ef4.1920x1080.jpg?t=1798294013",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/f3f5090a56d2eadc23ccf1dc2033c3037e0da23a/ss_f3f5090a56d2eadc23ccf1dc2033c3037e0da23a.1920x1080.jpg?t=1798294013"
           ],
           "videos": [
             "https://video.akamai.steamstatic.com/store_trailers/5518400/940163759/20a377797336201a1966384cce2bfededa1453b2/1797325393/hls_264_master.m3u8?t=1797328105"
           ]
         },
-        "parsed_at": "2026-12-24T20:52:47+03:00"
+        "parsed_at": "2026-12-26T19:51:47+03:00"
       }
     ]
   }

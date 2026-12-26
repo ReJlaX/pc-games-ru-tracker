@@ -1,0 +1,51 @@
+{
+  "id": "singtogether",
+  "title": "SingTogether",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625250/d5d9bbd1335b0f4d54e3e75d0307b4b731920b3b/header_alt_assets_1.jpg?t=1798079533",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры",
+  "is_free": false,
+  "price_text": "~249 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-26T19:51:47+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-23",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра SingTogether вышла в Steam 23 декабря 2026 года. В декабре 2026 года вышло обновление The Twitch Update с интеграцией чата Twitch.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625250/4e890aaad1d2f83aefb35e90495519279f8fb7cf/ss_4e890aaad1d2f83aefb35e90495519279f8fb7cf.1920x1080.jpg?t=1798079533",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625250/4980005f409ed3143db2793d90e935a8c1395c2b/ss_4980005f409ed3143db2793d90e935a8c1395c2b.1920x1080.jpg?t=1798079533",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625250/9b678fcf68ab9ca721a01986f98eea4c9aa80690/ss_9b678fcf68ab9ca721a01986f98eea4c9aa80690.1920x1080.jpg?t=1798079533",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625250/9b01aa437d52cc682dc538fc073b23a7d5c231d2/ss_9b01aa437d52cc682dc538fc073b23a7d5c231d2.1920x1080.jpg?t=1798079533",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625250/6fdfd9051605a37dc0daa9e18e9f752083744e9f/ss_6fdfd9051605a37dc0daa9e18e9f752083744e9f.1920x1080.jpg?t=1798079533",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625250/78d5885400d9e5ebb7ec341b6c06385e54e46da7/ss_78d5885400d9e5ebb7ec341b6c06385e54e46da7.1920x1080.jpg?t=1798079533",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625250/ba70d1607c3eccb07fa56cd89fb57ecf9c69f1dc/ss_ba70d1607c3eccb07fa56cd89fb57ecf9c69f1dc.1920x1080.jpg?t=1798079533"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5625250/651789349/cfae9ed780b5dac1e16e7a9eab05f90bb41941ab/1797994766/hls_264_master.m3u8?t=1797999484"
+          ]
+        },
+        "parsed_at": "2026-12-26T19:51:47+03:00"
+      }
+    ]
+  }
+}

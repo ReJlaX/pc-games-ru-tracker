@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-24T20:52:47+03:00",
+  "updated_at": "2026-12-26T19:51:47+03:00",
   "stages": {
     "Анонс": [
       {
@@ -52,14 +52,14 @@
     "Релиз": [
       {
         "source": "Steam",
-        "date_start": "2026-12-23",
+        "date_start": "2024-12-24",
         "date_end": null,
-        "region": "Глобальный с РФ",
+        "region": "Не указан",
         "access_type": "не указано",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра Silent Authority: Blood & Bourbon вышла в Steam 23 декабря 2026 года и уже получила первые патчи с исправлениями ошибок и улучшениями стабильности.",
+        "summary": "Игра вышла в релиз, разработчики выпускают первые патчи с исправлениями багов и улучшениями игрового процесса.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -78,7 +78,7 @@
             "https://video.akamai.steamstatic.com/store_trailers/3907570/1230695431/ebb89848ec7dea44808eb9c9b66d22aa46023cfb/1789928878/hls_264_master.m3u8?t=1792424252"
           ]
         },
-        "parsed_at": "2026-12-24T20:52:47+03:00"
+        "parsed_at": "2026-12-26T19:51:47+03:00"
       }
     ]
   }
