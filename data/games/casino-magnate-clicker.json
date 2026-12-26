@@ -1,0 +1,54 @@
+{
+  "id": "casino-magnate-clicker",
+  "title": "Casino Magnate Clicker",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642770/adfcad672b36fb77421a53ac370d213fd54bfaa4/header.jpg?t=1798238665",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди, Симуляторы",
+  "is_free": false,
+  "price_text": "~220 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-26T19:45:41+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-22",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Casino Magnate Clicker вышла в релиз на Steam 22 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642770/f042b5819ad6c23f0c8d799cbf904dfe4956e001/ss_f042b5819ad6c23f0c8d799cbf904dfe4956e001.1920x1080.jpg?t=1798238665",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642770/955d341a0ecdf608d867ee0d9f04985d08e197fc/ss_955d341a0ecdf608d867ee0d9f04985d08e197fc.1920x1080.jpg?t=1798238665",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642770/566f28a6da64305f455f193a528caf08b81ba66e/ss_566f28a6da64305f455f193a528caf08b81ba66e.1920x1080.jpg?t=1798238665",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642770/d98990bc8457ca8bdea82cc373a0715f671bf5c5/ss_d98990bc8457ca8bdea82cc373a0715f671bf5c5.1920x1080.jpg?t=1798238665",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642770/ba43fb87f8f2513e9ad72bcc29708e8fcad8c31c/ss_ba43fb87f8f2513e9ad72bcc29708e8fcad8c31c.1920x1080.jpg?t=1798238665",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642770/015412e71e2abd3590514a37693c0d4dffb46e3a/ss_015412e71e2abd3590514a37693c0d4dffb46e3a.1920x1080.jpg?t=1798238665",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642770/a700eb2bd80c613b260902fd68213f74cf46d30e/ss_a700eb2bd80c613b260902fd68213f74cf46d30e.1920x1080.jpg?t=1798238665",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642770/3c670fff21bc0e33b3b0f3e406b2c8446d3282c8/ss_3c670fff21bc0e33b3b0f3e406b2c8446d3282c8.1920x1080.jpg?t=1798238665",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642770/3238a231496a70d97d56e59c14151a0170218818/ss_3238a231496a70d97d56e59c14151a0170218818.1920x1080.jpg?t=1798238665",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642770/014d6cc59d6ec2add23730fc315d3b8df345de76/ss_014d6cc59d6ec2add23730fc315d3b8df345de76.1920x1080.jpg?t=1798238665"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5642770/1665363187/92aeb42c6490c0ebcd7812efda4400e4ecc9a0d4/1797896183/hls_264_master.m3u8?t=1797896663"
+          ]
+        },
+        "parsed_at": "2026-12-26T19:45:41+03:00"
+      }
+    ]
+  }
+}

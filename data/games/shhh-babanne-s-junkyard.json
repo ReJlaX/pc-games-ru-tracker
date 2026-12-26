@@ -1,0 +1,54 @@
+{
+  "id": "shhh-babanne-s-junkyard",
+  "title": "Shhh! Babanne's Junkyard",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/7f1cc8bdc808d6a6a79427e64f3ed4f9d48f25fc/header.jpg?t=1798234270",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-26T19:45:41+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-28",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Кооперативная игра для 1-4 игроков о чистке бабушкиной свалки без пробуждения хозяйки. Выход запланирован на 28 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/075daebe180e10ff2e2fa0f0107c9555e6524785/ss_075daebe180e10ff2e2fa0f0107c9555e6524785.1920x1080.jpg?t=1798234270",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/eecc4ef40617aa12b42786ccfe6e4f2e4b01cb78/ss_eecc4ef40617aa12b42786ccfe6e4f2e4b01cb78.1920x1080.jpg?t=1798234270",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/426ce9348a74325488e8b5e328d70f5ad45acad2/ss_426ce9348a74325488e8b5e328d70f5ad45acad2.1920x1080.jpg?t=1798234270",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/f6b3f5df0e496aa1bd64ad1642f9decce3ea3d64/ss_f6b3f5df0e496aa1bd64ad1642f9decce3ea3d64.1920x1080.jpg?t=1798234270",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/dd939ef3bb70aab70663a2a36ed659835020dc68/ss_dd939ef3bb70aab70663a2a36ed659835020dc68.1920x1080.jpg?t=1798234270",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/89028758cb0854cf7ca1d77851e1f6d7f9e7f8b8/ss_89028758cb0854cf7ca1d77851e1f6d7f9e7f8b8.1920x1080.jpg?t=1798234270",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/25dd8ea933f5a286ff763cbbe8c0692b2127b4b6/ss_25dd8ea933f5a286ff763cbbe8c0692b2127b4b6.1920x1080.jpg?t=1798234270",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/1cbf5d1bb529973bc8f7034aa5f9c157eca31037/ss_1cbf5d1bb529973bc8f7034aa5f9c157eca31037.1920x1080.jpg?t=1798234270",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/517fccbda1c523ca5b66697f6af097022bf7da9f/ss_517fccbda1c523ca5b66697f6af097022bf7da9f.1920x1080.jpg?t=1798234270",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/6c358c24011ab4ad0632ea87ca5a184ca5eb2232/ss_6c358c24011ab4ad0632ea87ca5a184ca5eb2232.1920x1080.jpg?t=1798234270"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5781860/1573273386/fb4f36d4c79ac23e83737c77a26bda8007fb35cf/1798064667/hls_264_master.m3u8?t=1798065541"
+          ]
+        },
+        "parsed_at": "2026-12-26T19:45:41+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

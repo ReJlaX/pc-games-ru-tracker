@@ -1,7 +1,7 @@
 {
   "id": "subtransit-drive",
   "title": "Subtransit Drive",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/206aae57a5e11fe2bfc4bfbbc7d8f3d3a74d1b8e/header.jpg?t=1797959346",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/206aae57a5e11fe2bfc4bfbbc7d8f3d3a74d1b8e/header.jpg?t=1797990942",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Инди, Симуляторы",
@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-22T20:49:40+03:00",
+  "updated_at": "2026-12-26T19:45:41+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -28,27 +28,27 @@
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Релиз игры Subtransit Drive в Steam запланирован на 22 декабря 2026 года с поддержкой кроссплатформенного мультиплеера и кросс-прогрессии с мобильными устройствами.",
+        "summary": "Игра Subtransit Drive вышла 22 декабря 2026 года в Steam с поддержкой кроссплатформенного мультиплеера и кросс-прогрессии между ПК и мобильными устройствами.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/d0333b5b7f9896e782ed756a325a7e0eddb146ab/ss_d0333b5b7f9896e782ed756a325a7e0eddb146ab.1920x1080.jpg?t=1797959346",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/a2bead237ce84bed3e524369d6b8364cb413e941/ss_a2bead237ce84bed3e524369d6b8364cb413e941.1920x1080.jpg?t=1797959346",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/01fcedba8a112fc30779592d0675b8e2e5202a0a/ss_01fcedba8a112fc30779592d0675b8e2e5202a0a.1920x1080.jpg?t=1797959346",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/e813b82267ff7ae2ca38db0e0049f63a4c26658d/ss_e813b82267ff7ae2ca38db0e0049f63a4c26658d.1920x1080.jpg?t=1797959346",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/cc8f407c127e76db9556fcea53b0fa62ed77a97c/ss_cc8f407c127e76db9556fcea53b0fa62ed77a97c.1920x1080.jpg?t=1797959346",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/e32b38a8514a72f73510fd5ae5ed282a105a927e/ss_e32b38a8514a72f73510fd5ae5ed282a105a927e.1920x1080.jpg?t=1797959346",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/97a7ac7be2fa4052cdaa0171f007bbe99dddb49a/ss_97a7ac7be2fa4052cdaa0171f007bbe99dddb49a.1920x1080.jpg?t=1797959346",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/595a14012f35a459ff608585c90fb97a35827f98/ss_595a14012f35a459ff608585c90fb97a35827f98.1920x1080.jpg?t=1797959346",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/28c8e0f917fb92e9d522cdde149ab6621a842217/ss_28c8e0f917fb92e9d522cdde149ab6621a842217.1920x1080.jpg?t=1797959346",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/0ac34c5499f1847e005d8d5f5ba170b6acc7dfcb/ss_0ac34c5499f1847e005d8d5f5ba170b6acc7dfcb.1920x1080.jpg?t=1797959346"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/d0333b5b7f9896e782ed756a325a7e0eddb146ab/ss_d0333b5b7f9896e782ed756a325a7e0eddb146ab.1920x1080.jpg?t=1797990942",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/a2bead237ce84bed3e524369d6b8364cb413e941/ss_a2bead237ce84bed3e524369d6b8364cb413e941.1920x1080.jpg?t=1797990942",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/01fcedba8a112fc30779592d0675b8e2e5202a0a/ss_01fcedba8a112fc30779592d0675b8e2e5202a0a.1920x1080.jpg?t=1797990942",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/e813b82267ff7ae2ca38db0e0049f63a4c26658d/ss_e813b82267ff7ae2ca38db0e0049f63a4c26658d.1920x1080.jpg?t=1797990942",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/cc8f407c127e76db9556fcea53b0fa62ed77a97c/ss_cc8f407c127e76db9556fcea53b0fa62ed77a97c.1920x1080.jpg?t=1797990942",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/e32b38a8514a72f73510fd5ae5ed282a105a927e/ss_e32b38a8514a72f73510fd5ae5ed282a105a927e.1920x1080.jpg?t=1797990942",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/97a7ac7be2fa4052cdaa0171f007bbe99dddb49a/ss_97a7ac7be2fa4052cdaa0171f007bbe99dddb49a.1920x1080.jpg?t=1797990942",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/595a14012f35a459ff608585c90fb97a35827f98/ss_595a14012f35a459ff608585c90fb97a35827f98.1920x1080.jpg?t=1797990942",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/28c8e0f917fb92e9d522cdde149ab6621a842217/ss_28c8e0f917fb92e9d522cdde149ab6621a842217.1920x1080.jpg?t=1797990942",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/0ac34c5499f1847e005d8d5f5ba170b6acc7dfcb/ss_0ac34c5499f1847e005d8d5f5ba170b6acc7dfcb.1920x1080.jpg?t=1797990942"
           ],
           "videos": [
             "https://video.akamai.steamstatic.com/store_trailers/720830/368560969/b42d7f6adf4568f8a7107d3f93f27e9fea461674/1797448455/hls_264_master.m3u8?t=1797523987",
             "https://video.akamai.steamstatic.com/store_trailers/720830/1817032297/953083a6ed5873641751252bb8197c63ebd84621/1794248360/hls_264_master.m3u8?t=1794249701"
           ]
         },
-        "parsed_at": "2026-12-22T20:49:40+03:00"
+        "parsed_at": "2026-12-26T19:45:41+03:00"
       }
     ]
   }

@@ -1,0 +1,56 @@
+{
+  "id": "boom-and-bust-a-minister-s-dilemma",
+  "title": "Boom and Bust: A Minister's Dilemma",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/33737022337ec9e07fcb9f1d3a3968c23162cee1/header.jpg?t=1798062460",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Инди, Симуляторы, Стратегии",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-26T19:45:41+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-26",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в стадии разработки с запланированной датой выхода в Steam 26 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/382a28711cb7feeeaeaff6022daa65c56ebe277c/ss_382a28711cb7feeeaeaff6022daa65c56ebe277c.1920x1080.jpg?t=1798062460",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/e496039d375503016349c1cf6743687b91fb60a4/ss_e496039d375503016349c1cf6743687b91fb60a4.1920x1080.jpg?t=1798062460",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/6c1e7e0fad33e0b58dd9809d43d9b2f2d3250f9b/ss_6c1e7e0fad33e0b58dd9809d43d9b2f2d3250f9b.1920x1080.jpg?t=1798062460",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/edd7b82f0f4faee0ddcadaf4a9f2a05f93eca771/ss_edd7b82f0f4faee0ddcadaf4a9f2a05f93eca771.1920x1080.jpg?t=1798062460",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/2aaf6e83d78f36b78251a799f40aeb4b00beeb79/ss_2aaf6e83d78f36b78251a799f40aeb4b00beeb79.1920x1080.jpg?t=1798062460",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/aab8632b7e39dc692ca59dba97a6df1f5bdc3b39/ss_aab8632b7e39dc692ca59dba97a6df1f5bdc3b39.1920x1080.jpg?t=1798062460",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/620e9685bae2e7cb7ecb7e87fab0b655842804ed/ss_620e9685bae2e7cb7ecb7e87fab0b655842804ed.1920x1080.jpg?t=1798062460",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/29da38e61d5cb34bb9c7feb49e4ce525b3ee4372/ss_29da38e61d5cb34bb9c7feb49e4ce525b3ee4372.1920x1080.jpg?t=1798062460",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/db26921384c2e6d4cdee305701d5e5bd3d2cd2d9/ss_db26921384c2e6d4cdee305701d5e5bd3d2cd2d9.1920x1080.jpg?t=1798062460",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/e14f30c01bd0e3b29c1d81b6fc36886962633455/ss_e14f30c01bd0e3b29c1d81b6fc36886962633455.1920x1080.jpg?t=1798062460"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5783200/2120636130/6836cee43ea83969435b289c18f552a88e48a9e3/1796181016/hls_264_master.m3u8?t=1797106980",
+            "https://video.akamai.steamstatic.com/store_trailers/5783200/1799557241/67ecc504d9f5857ed22a23938d32daeda3ab18ad/1796180836/hls_264_master.m3u8?t=1797106981",
+            "https://video.akamai.steamstatic.com/store_trailers/5783200/1756837693/aab8eae5f6231a94fcc4593a7f753b0f9a3291e2/1796181136/hls_264_master.m3u8?t=1797106982"
+          ]
+        },
+        "parsed_at": "2026-12-26T19:45:41+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

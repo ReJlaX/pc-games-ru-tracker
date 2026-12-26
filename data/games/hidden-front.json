@@ -1,0 +1,54 @@
+{
+  "id": "hidden-front",
+  "title": "Hidden Front",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/4a8cac5b10987dfd9459a5861455978547ea6670/header.jpg?t=1798302487",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Инди, Многопользовательские игры, Стратегии",
+  "is_free": false,
+  "price_text": "~224 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-26T19:45:41+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-26",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Анонсирована динамичная RTS Hidden Front без баз и заводов с PvP, ботами и редактором карт.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/2fb260698c0955c72ca20417cdfff8d4c757e836/ss_2fb260698c0955c72ca20417cdfff8d4c757e836.1920x1080.jpg?t=1798302487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/c0c97c3df3e44621e2d413f53e23dbc59e7da02d/ss_c0c97c3df3e44621e2d413f53e23dbc59e7da02d.1920x1080.jpg?t=1798302487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/87595fae0886e1ffe6a6467a320d535e507a849b/ss_87595fae0886e1ffe6a6467a320d535e507a849b.1920x1080.jpg?t=1798302487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/375590a4edc3dd6f986628063c3838190b7b7efb/ss_375590a4edc3dd6f986628063c3838190b7b7efb.1920x1080.jpg?t=1798302487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/bfdbf38273e24aeeec57bb01606cfa94e2b9ba0f/ss_bfdbf38273e24aeeec57bb01606cfa94e2b9ba0f.1920x1080.jpg?t=1798302487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/9a1c081c8be8a3ea3b16e9c25accc8e7f3ba7a8c/ss_9a1c081c8be8a3ea3b16e9c25accc8e7f3ba7a8c.1920x1080.jpg?t=1798302487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/53a99ac5104c6059f0f2b4670781a8dd3fb5dde0/ss_53a99ac5104c6059f0f2b4670781a8dd3fb5dde0.1920x1080.jpg?t=1798302487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/e74f38ebc20261984eb4c8c7e755f61879344754/ss_e74f38ebc20261984eb4c8c7e755f61879344754.1920x1080.jpg?t=1798302487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/807d19f2a2d95d7d6e320d945ea8b6b323f607d1/ss_807d19f2a2d95d7d6e320d945ea8b6b323f607d1.1920x1080.jpg?t=1798302487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/a397d53a8e8e28a7492ce4d1c801116569e7f934/ss_a397d53a8e8e28a7492ce4d1c801116569e7f934.1920x1080.jpg?t=1798302487"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5309380/329645581/d25702f1a5eb14645b95eeda07a0c942164b167a/1798294892/hls_264_master.m3u8?t=1798296319"
+          ]
+        },
+        "parsed_at": "2026-12-26T19:45:41+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

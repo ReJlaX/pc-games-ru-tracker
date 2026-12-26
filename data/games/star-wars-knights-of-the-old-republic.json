@@ -1,0 +1,51 @@
+{
+  "id": "star-wars-knights-of-the-old-republic",
+  "title": "Star Wars: Knights of the Old Republic",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/fa411a23deec184b78aaed02276b5c480f1ec013/header.jpg?t=1796961790",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Ролевые игры",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-26T19:45:41+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "GoHa.ru",
+        "date_start": null,
+        "date_end": null,
+        "region": "РФ",
+        "access_type": "открытый",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Для игры Star Wars: Knights of the Old Republic вышла полная русская озвучка, созданная командами KotOR Russian Project и Mechanics VoiceOver.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.1920x1080.jpg?t=1796961790",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/3001a026734fa0fe67dbfaf5522e2557fe882583/ss_3001a026734fa0fe67dbfaf5522e2557fe882583.1920x1080.jpg?t=1796961790",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/921fe7b8194a34d2960cdc50fc096e789d7b329e/ss_921fe7b8194a34d2960cdc50fc096e789d7b329e.1920x1080.jpg?t=1796961790",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/91e601dc08b303256d8d042d6929eeea4d0b6ac8/ss_91e601dc08b303256d8d042d6929eeea4d0b6ac8.1920x1080.jpg?t=1796961790",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/0149670bba93bb0530274bcf61ced5ef11ea3cbe/ss_0149670bba93bb0530274bcf61ced5ef11ea3cbe.1920x1080.jpg?t=1796961790",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/8d554ade035ab5c5bdc35c85b366dd75f0b7ac29/ss_8d554ade035ab5c5bdc35c85b366dd75f0b7ac29.1920x1080.jpg?t=1796961790",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/75ab42b83d6b8d47cfc703d89c5124ae79affb7f/ss_75ab42b83d6b8d47cfc703d89c5124ae79affb7f.1920x1080.jpg?t=1796961790"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/2715540/1018985288/72e63706ac65f8f037bc195b090c70aba8bfbf1e/1796860631/hls_264_master.m3u8?t=1796961779"
+          ]
+        },
+        "parsed_at": "2026-12-26T19:45:41+03:00"
+      }
+    ]
+  }
+}
