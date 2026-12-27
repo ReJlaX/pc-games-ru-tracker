@@ -1,0 +1,55 @@
+{
+  "id": "zeverland",
+  "title": "Zeverland",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/7ffaeb76a70a95024d9fd1172c878b49cde712fd/header.jpg?t=1798169648",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Ранний доступ",
+  "has_conflict": false,
+  "updated_at": "2026-12-27T20:15:03+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [
+      {
+        "source": "StopGame.ru",
+        "date_start": "2027-02-17",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Zeverland выйдет в раннем доступе 17 февраля 2027 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/1ba18fc3ff84fc8399f2bc42b28d55340cdbad9b/ss_1ba18fc3ff84fc8399f2bc42b28d55340cdbad9b.1920x1080.jpg?t=1798169648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/d41c5ec050b8cd386603ee95d632325f14762ada/ss_d41c5ec050b8cd386603ee95d632325f14762ada.1920x1080.jpg?t=1798169648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/251093d1f11816a41483aac22d6f82fd830c6f93/ss_251093d1f11816a41483aac22d6f82fd830c6f93.1920x1080.jpg?t=1798169648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/1512f3759cf178acecedb459f1e49de8792d4e4a/ss_1512f3759cf178acecedb459f1e49de8792d4e4a.1920x1080.jpg?t=1798169648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/f71e0d1f0feda8b7144cf4b3c2f7ca7fa605dbd2/ss_f71e0d1f0feda8b7144cf4b3c2f7ca7fa605dbd2.1920x1080.jpg?t=1798169648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/33e7be965cc8346ee4a28241f7396d0bc6e264a5/ss_33e7be965cc8346ee4a28241f7396d0bc6e264a5.1920x1080.jpg?t=1798169648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/63c27be27940b2ed34bbe70a1517d3697316004d/ss_63c27be27940b2ed34bbe70a1517d3697316004d.1920x1080.jpg?t=1798169648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/7620a16b8f07346af7ac9fecd6b8a1039f50d7f5/ss_7620a16b8f07346af7ac9fecd6b8a1039f50d7f5.1920x1080.jpg?t=1798169648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/c49782f2420e54966c31489c34329690b481c0c3/ss_c49782f2420e54966c31489c34329690b481c0c3.1920x1080.jpg?t=1798169648",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/358332319c47870c7e18cf354105f4e1b710f31a/ss_358332319c47870c7e18cf354105f4e1b710f31a.1920x1080.jpg?t=1798169648",
+            "https://images.stopgame.ru/news/2026/12/27/QBA3j-lNG.jpg"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/3371050/2008091473/a51495a8da6d89e5ab53dbbe3d0520a1bacd6c24/1762140506/hls_264_master.m3u8?t=1797492365"
+          ]
+        },
+        "parsed_at": "2026-12-27T20:15:03+03:00"
+      }
+    ],
+    "Релиз": []
+  }
+}

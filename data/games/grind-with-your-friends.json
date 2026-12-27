@@ -1,0 +1,53 @@
+{
+  "id": "grind-with-your-friends",
+  "title": "Grind With Your Friends",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/e463e04dc1956b7c1d82f242f4ae8e6ec0e5834b/header.jpg?t=1798386837",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Казуальные игры",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-27T20:15:03+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-27",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в разработке, выход в Steam запланирован на 27 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/f4914eb52ebd5d1534ced547a8029474a4edb682/ss_f4914eb52ebd5d1534ced547a8029474a4edb682.1920x1080.jpg?t=1798386837",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/5d3f59f257fa03c82183c4d54c2d0ae3c17ee160/ss_5d3f59f257fa03c82183c4d54c2d0ae3c17ee160.1920x1080.jpg?t=1798386837",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/c4ce7bfe8e554629bee258ec96f18e3d2cde6ea6/ss_c4ce7bfe8e554629bee258ec96f18e3d2cde6ea6.1920x1080.jpg?t=1798386837",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/9d147fdbf96860898b08000419b074a0c6fdb410/ss_9d147fdbf96860898b08000419b074a0c6fdb410.1920x1080.jpg?t=1798386837",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/0b2aff87e095ac36c42b116a86f9e5fcbb6578e1/ss_0b2aff87e095ac36c42b116a86f9e5fcbb6578e1.1920x1080.jpg?t=1798386837",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/26bde8874e1762f53367ab5b920676c33837d5be/ss_26bde8874e1762f53367ab5b920676c33837d5be.1920x1080.jpg?t=1798386837",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/a5b9529654f6964b108bdb6401ac8896b966e393/ss_a5b9529654f6964b108bdb6401ac8896b966e393.1920x1080.jpg?t=1798386837",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/6216833d3e98d6351b8bcb8631c77d4b31c62f37/ss_6216833d3e98d6351b8bcb8631c77d4b31c62f37.1920x1080.jpg?t=1798386837"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5460950/1816928670/abf85904cfe9e141db5ff5e0a78c5305c11ca331/1797189288/hls_264_master.m3u8?t=1797189589",
+            "https://video.akamai.steamstatic.com/store_trailers/5460950/55586416/5a3106429d8c86e258e8dbdb8b9a4b74048f9ded/1797189318/hls_264_master.m3u8?t=1797189590"
+          ]
+        },
+        "parsed_at": "2026-12-27T20:15:03+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

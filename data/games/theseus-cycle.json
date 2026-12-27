@@ -1,0 +1,54 @@
+{
+  "id": "theseus-cycle",
+  "title": "Theseus' Cycle",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/e324e238dd81fe65061ac5736afd3a0afc664ee8/header.jpg?t=1798388840",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Инди",
+  "is_free": false,
+  "price_text": "~195 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-27T20:15:03+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-27",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Релиз игры Theseus' Cycle запланирован на 27 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/f1139d765eab0b49c234ba0aea630c4aace3d541/ss_f1139d765eab0b49c234ba0aea630c4aace3d541.1920x1080.jpg?t=1798388840",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/16f39962f6278273fc52041297f42283d2931c83/ss_16f39962f6278273fc52041297f42283d2931c83.1920x1080.jpg?t=1798388840",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/88fea66264b99d965c0380ec580ccb6bcae9b00a/ss_88fea66264b99d965c0380ec580ccb6bcae9b00a.1920x1080.jpg?t=1798388840",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/242bd7c35574397d7d17e0112c5aa341ae6b0014/ss_242bd7c35574397d7d17e0112c5aa341ae6b0014.1920x1080.jpg?t=1798388840",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/6e7f1b60e0e4dd5ffc776beee946b71a20befae3/ss_6e7f1b60e0e4dd5ffc776beee946b71a20befae3.1920x1080.jpg?t=1798388840",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/b7b0685fa91d9d9a3c961c0642d9d949f5890878/ss_b7b0685fa91d9d9a3c961c0642d9d949f5890878.1920x1080.jpg?t=1798388840",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/5e004a7b598f27e4904eda42b4873f5b189dcfb5/ss_5e004a7b598f27e4904eda42b4873f5b189dcfb5.1920x1080.jpg?t=1798388840",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/1db6e661f4322ab27670e1fa411cd49590a2cee3/ss_1db6e661f4322ab27670e1fa411cd49590a2cee3.1920x1080.jpg?t=1798388840",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/d329c9fa4dfb90099f1cc058103300fee512b68d/ss_d329c9fa4dfb90099f1cc058103300fee512b68d.1920x1080.jpg?t=1798388840",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4825220/6c7fa55237a328359cd6e92f4e9dc7e608a38da6/ss_6c7fa55237a328359cd6e92f4e9dc7e608a38da6.1920x1080.jpg?t=1798388840"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/4825220/1041566215/482dcb9ab555dc84c61832feec0b5a82bc35b666/1798384502/hls_264_master.m3u8?t=1798385319"
+          ]
+        },
+        "parsed_at": "2026-12-27T20:15:03+03:00"
+      }
+    ]
+  }
+}

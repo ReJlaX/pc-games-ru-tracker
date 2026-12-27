@@ -1,0 +1,57 @@
+{
+  "id": "vindictus-defying-fate",
+  "title": "Vindictus: Defying Fate",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814860/bef4b3aac33c5c856053133e73e8f93612d4a265/header.jpg?t=1797564189",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Ролевые игры",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "ОБТ",
+  "has_conflict": false,
+  "updated_at": "2026-12-27T20:15:03+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [
+      {
+        "source": "GoHa.ru",
+        "date_start": "2027-01-07",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "открытый",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Глобальное открытое бета-тестирование игры Vindictus: Defying Fate начнется 7 января 2027 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814860/c187ee5dbc4cee882951f75f3b5c9ad6aeb56c1a/ss_c187ee5dbc4cee882951f75f3b5c9ad6aeb56c1a.1920x1080.jpg?t=1797564189",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814860/f38591d180a49a90518a54737e1082bd1ad3aec7/ss_f38591d180a49a90518a54737e1082bd1ad3aec7.1920x1080.jpg?t=1797564189",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814860/d85c22609a4df44c9ed69339970992583d6f0b2d/ss_d85c22609a4df44c9ed69339970992583d6f0b2d.1920x1080.jpg?t=1797564189",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814860/0776b3c62b44b7ba0bc560e7ec0c0e02b7b5515c/ss_0776b3c62b44b7ba0bc560e7ec0c0e02b7b5515c.1920x1080.jpg?t=1797564189",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814860/549b298941b6bfcd9ba315d80a3659074b2f9093/ss_549b298941b6bfcd9ba315d80a3659074b2f9093.1920x1080.jpg?t=1797564189",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814860/3dbb0a04476e63adee3d2de2bae170df18fb343b/ss_3dbb0a04476e63adee3d2de2bae170df18fb343b.1920x1080.jpg?t=1797564189",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814860/56835b257321ed64e736e6f10a456a7f1bcbbe75/ss_56835b257321ed64e736e6f10a456a7f1bcbbe75.1920x1080.jpg?t=1797564189",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814860/eaeb9ae5cc0577a97c494310134bbf4b7e0574fb/ss_eaeb9ae5cc0577a97c494310134bbf4b7e0574fb.1920x1080.jpg?t=1797564189",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814860/10b3e9add1e42e9a0dad1d06b2ff516963f2d31c/ss_10b3e9add1e42e9a0dad1d06b2ff516963f2d31c.1920x1080.jpg?t=1797564189",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2814860/295d4ce66beb7e063e7e276cb3c9f09eeae9a273/ss_295d4ce66beb7e063e7e276cb3c9f09eeae9a273.1920x1080.jpg?t=1797564189"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/2814860/1873164392/b482a99a7dffdb04803480541ea7eaf068434a3b/1797559008/hls_264_master.m3u8?t=1797564188",
+            "https://video.akamai.steamstatic.com/store_trailers/2814860/1359157915/bec586fbf12fe47a7a0680c32c605f8b92c34292/1796967553/hls_264_master.m3u8?t=1796968451",
+            "https://video.akamai.steamstatic.com/store_trailers/2814860/111499461/9eb03582341f06f1044d16c6edd5e244d3bebfa7/1794532037/hls_264_master.m3u8?t=1794610816",
+            "https://video.akamai.steamstatic.com/store_trailers/2814860/1034826850/b91373d58cb169cec8a65c566f2baef0b1e389ad/1794474774/hls_264_master.m3u8?t=1794495928"
+          ]
+        },
+        "parsed_at": "2026-12-27T20:15:03+03:00"
+      }
+    ],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

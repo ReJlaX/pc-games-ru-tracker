@@ -1,0 +1,55 @@
+{
+  "id": "pestbound",
+  "title": "PESTBOUND",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639770/a8192b5dc806b7a7b825c589bd4972c6e915e485/header.jpg?t=1797669609",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "Записаться на тестирование можно на официальной странице игры в Steam.",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-27T20:15:03+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "GoHa.ru",
+        "date_start": null,
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "ключи",
+        "wipe_info": "нет данных",
+        "beta_how_to": "Записаться на тестирование можно на официальной странице игры в Steam.",
+        "beta_url": "",
+        "summary": "Разработчики анонсировали воксельный шутер на выживание PESTBOUND и открыли страницу в Steam с возможностью записи на тестирование. Игра собрала 80 000 вишлистов.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639770/30f8a4b325561b380b60ab42259bc26a562a2182/ss_30f8a4b325561b380b60ab42259bc26a562a2182.1920x1080.jpg?t=1797669609",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639770/d1639098a91655f85ecfa33fd639f42c4a9b21c9/ss_d1639098a91655f85ecfa33fd639f42c4a9b21c9.1920x1080.jpg?t=1797669609",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639770/58844305394b758bac01d0a03943ff875fa7c560/ss_58844305394b758bac01d0a03943ff875fa7c560.1920x1080.jpg?t=1797669609",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639770/cb3800ea52dfd1b9959f70d8a93aec14d264fec1/ss_cb3800ea52dfd1b9959f70d8a93aec14d264fec1.1920x1080.jpg?t=1797669609",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639770/9a135bd6b2728b7f743f7c4ffb2dc2a941556f0b/ss_9a135bd6b2728b7f743f7c4ffb2dc2a941556f0b.1920x1080.jpg?t=1797669609",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639770/98838065b790d75a50c494e49153853824e66fab/ss_98838065b790d75a50c494e49153853824e66fab.1920x1080.jpg?t=1797669609",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639770/76053de4fbd293052999f4fb02f309bb0ae0c50c/ss_76053de4fbd293052999f4fb02f309bb0ae0c50c.1920x1080.jpg?t=1797669609",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639770/ee6aea84f2f5fae7bde4c8d758bd86ea95268522/ss_ee6aea84f2f5fae7bde4c8d758bd86ea95268522.1920x1080.jpg?t=1797669609",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639770/e9e0fb0c208149f02c2105cc86d237bf23e41193/ss_e9e0fb0c208149f02c2105cc86d237bf23e41193.1920x1080.jpg?t=1797669609",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639770/0490046a13df108a5afa2cc8922d6a7a87d38273/ss_0490046a13df108a5afa2cc8922d6a7a87d38273.1920x1080.jpg?t=1797669609"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5639770/2076582585/502a054d23c133e76621db970cf7b22611de8b99/1796779739/hls_264_master.m3u8?t=1796781581",
+            "https://video.akamai.steamstatic.com/store_trailers/5639770/1251947584/ac66a9fbf90c249e8d7cb04a2ea31cccd8c4559f/1795014537/hls_264_master.m3u8?t=1796781585"
+          ]
+        },
+        "parsed_at": "2026-12-27T20:15:03+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

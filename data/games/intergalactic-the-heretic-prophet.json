@@ -1,0 +1,55 @@
+{
+  "id": "intergalactic-the-heretic-prophet",
+  "title": "Intergalactic: The Heretic Prophet",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706390/header.jpg?t=1706267092",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Приключенческие игры, Казуальные игры, Ролевые игры",
+  "is_free": false,
+  "price_text": "~385 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-27T20:15:03+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "GoHa.ru",
+        "date_start": "2027-09-01",
+        "date_end": "2027-12-31",
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Разработчики Naughty Dog и Sony Interactive Entertainment планируют релиз игры Intergalactic: The Heretic Prophet осенью 2027 года.",
+        "confidence": "unconfirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706390/ss_3f31b74aacaf9099d301407975dc82ca9fc348e4.1920x1080.jpg?t=1706267092",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706390/ss_f3e35a687d4f8e31abf516f5e15316c2a320eeee.1920x1080.jpg?t=1706267092",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706390/ss_3fa8847f96d4d12dd3f319d2fdb1a861e080e4fb.1920x1080.jpg?t=1706267092",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706390/ss_4c237db65af7e14933a4a27d38e895512f12b6f3.1920x1080.jpg?t=1706267092",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706390/ss_6b6b849e017cf66ae225312391b2d6142e68b8cc.1920x1080.jpg?t=1706267092",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706390/ss_fb35eacd3beda00d2735e6384bda0d8d1e65f0b8.1920x1080.jpg?t=1706267092",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706390/ss_bb963c1485792ebd938db7f0005d2d554e546004.1920x1080.jpg?t=1706267092",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706390/ss_04da8514d138dadd9ec0a02bb49f60bd04b3c32a.1920x1080.jpg?t=1706267092",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706390/ss_a783c2fdb92d74d051286b21cff6e72b11f06240.1920x1080.jpg?t=1706267092",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706390/ss_94c019fd4102b6503513f691a25638e4c480ae21.1920x1080.jpg?t=1706267092"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/2706390/634807/792525e18a7d4dea68eea26b26e437051b3bdc5b/1750892753/hls_264_master.m3u8?t=1701894807",
+            "https://video.akamai.steamstatic.com/store_trailers/2706390/654120/9e817dfe1de520c6eb90d55e6de8d4a5da4fdb33/1750892754/hls_264_master.m3u8?t=1706198242"
+          ]
+        },
+        "parsed_at": "2026-12-27T20:15:03+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}
