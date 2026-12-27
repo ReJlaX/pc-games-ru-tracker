@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-26T19:51:47+03:00",
+  "updated_at": "2026-12-27T20:29:15+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -23,12 +23,12 @@
         "source": "Steam",
         "date_start": "2026-12-23",
         "date_end": null,
-        "region": "Не указан",
+        "region": "Глобальный с РФ",
         "access_type": "не указано",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра вышла в релиз, состоялось первое крупное пострелизное обновление с новым игровым режимом Last Escape и изменениями механики вождения.",
+        "summary": "Игра вышла в релиз, разработчики выпускают обновления с исправлением багов и новым игровым контентом.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -47,7 +47,7 @@
             "https://video.akamai.steamstatic.com/store_trailers/5300330/397578836/4fe90c0770bb25ab9349d3ee59396dc33504a134/1797725991/hls_264_master.m3u8?t=1797757869"
           ]
         },
-        "parsed_at": "2026-12-26T19:51:47+03:00"
+        "parsed_at": "2026-12-27T20:29:15+03:00"
       }
     ]
   }
