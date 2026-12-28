@@ -1,0 +1,52 @@
+{
+  "id": "mutant-farm",
+  "title": "Mutant Farm",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478930/2c1f135f59a974028a80da22653c978fabf7a268/header.jpg?t=1798486098",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Инди, Симуляторы",
+  "is_free": false,
+  "price_text": "~195 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-29T00:19:18+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-28",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в разработке, выход в Steam запланирован на 28 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478930/11bd0f1d60355f69e98a357f0c6469b5874581cb/ss_11bd0f1d60355f69e98a357f0c6469b5874581cb.1920x1080.jpg?t=1798486098",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478930/482eff13bd095c6df00c7c052fc54e055c68dabc/ss_482eff13bd095c6df00c7c052fc54e055c68dabc.1920x1080.jpg?t=1798486098",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478930/5a7741698a9d24fdb525458660f9fff7b84ee679/ss_5a7741698a9d24fdb525458660f9fff7b84ee679.1920x1080.jpg?t=1798486098",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478930/858774d60ad126fac09beb816b013ccc17e6fe04/ss_858774d60ad126fac09beb816b013ccc17e6fe04.1920x1080.jpg?t=1798486098",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478930/ba6fae7543586d136d0fd0705ac50a7bc9fd01ae/ss_ba6fae7543586d136d0fd0705ac50a7bc9fd01ae.1920x1080.jpg?t=1798486098",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478930/83b7b71a18131267d2890315a7674e1b5ba38de0/ss_83b7b71a18131267d2890315a7674e1b5ba38de0.1920x1080.jpg?t=1798486098",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478930/a8a41bd2a1656d38554aff508f185d3463935d40/ss_a8a41bd2a1656d38554aff508f185d3463935d40.1920x1080.jpg?t=1798486098",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478930/863b0cd08b48af0cca8488e79d249cf19c54f919/ss_863b0cd08b48af0cca8488e79d249cf19c54f919.1920x1080.jpg?t=1798486098"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5478930/967681519/d3b8405813fb846304e33e4ede4ff2142323e61f/1796846351/hls_264_master.m3u8?t=1797172503"
+          ]
+        },
+        "parsed_at": "2026-12-29T00:19:18+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

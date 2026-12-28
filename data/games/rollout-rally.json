@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Ранний доступ",
   "has_conflict": false,
-  "updated_at": "2026-12-25T20:28:27+03:00",
+  "updated_at": "2026-12-29T00:19:18+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -22,12 +22,12 @@
         "source": "Steam",
         "date_start": "2026-12-24",
         "date_end": null,
-        "region": "Не указан",
+        "region": "Глобальный с РФ",
         "access_type": "не указано",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра выходит в ранний доступ Steam 24 декабря 2026 года. На релизе будет доступно 40 трасс в 10 мирах и несколько режимов.",
+        "summary": "Игра Rollout Rally вышла в Ранний доступ в Steam 24 декабря 2026 года. Проект представляет собой физические гонки шариков для компании до 6 игроков.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -45,7 +45,7 @@
             "https://video.akamai.steamstatic.com/store_trailers/3830030/1862354527/a05fc64da2786703f05782cc6de8e1a5556e8b59/1798028786/hls_264_master.m3u8?t=1798029195"
           ]
         },
-        "parsed_at": "2026-12-25T20:28:27+03:00"
+        "parsed_at": "2026-12-29T00:19:18+03:00"
       }
     ],
     "Релиз": []

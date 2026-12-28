@@ -1,0 +1,58 @@
+{
+  "id": "the-end-of-history",
+  "title": "The End of History",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953520/726bba7d0c9f69354c3167fa4464fb6a4b2f45cf/header.jpg?t=1793843670",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Инди, Ролевые игры, Симуляторы",
+  "is_free": false,
+  "price_text": "~700 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-29T00:19:18+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "StopGame.ru",
+        "date_start": "2027-01-11",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Стратегическая RPG-песочница The End of History покинет ранний доступ и выйдет на консолях 11 января 2027 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953520/2236dbc4bcb48bc601214153fdba2ee6ef7c9f04/ss_2236dbc4bcb48bc601214153fdba2ee6ef7c9f04.1920x1080.jpg?t=1793843670",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953520/1a245b7bbf0e7857d96fd3e3c58d15dbf7a06608/ss_1a245b7bbf0e7857d96fd3e3c58d15dbf7a06608.1920x1080.jpg?t=1793843670",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953520/c137c896bdff41be0cc643bb5cdf4b60448854fe/ss_c137c896bdff41be0cc643bb5cdf4b60448854fe.1920x1080.jpg?t=1793843670",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953520/b9e69aea1213f1cff25b0cf3f2b0e2c2660c3805/ss_b9e69aea1213f1cff25b0cf3f2b0e2c2660c3805.1920x1080.jpg?t=1793843670",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953520/5df72cc7fcaa22e105f01f92add54b89a0350e2f/ss_5df72cc7fcaa22e105f01f92add54b89a0350e2f.1920x1080.jpg?t=1793843670",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953520/319cd64e629523781b6b37a379d2335467f15a97/ss_319cd64e629523781b6b37a379d2335467f15a97.1920x1080.jpg?t=1793843670",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953520/84bfbc04b1a1817951af2f35687d9f173527320f/ss_84bfbc04b1a1817951af2f35687d9f173527320f.1920x1080.jpg?t=1793843670",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953520/2c4669241ee71509a365d6cfc517e5262501619e/ss_2c4669241ee71509a365d6cfc517e5262501619e.1920x1080.jpg?t=1793843670",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953520/3515b7ab2de5f619396f73cd56af3978fedd1772/ss_3515b7ab2de5f619396f73cd56af3978fedd1772.1920x1080.jpg?t=1793843670",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953520/b6df35606f7bae8f5f4190e5acb841fae3a1a833/ss_b6df35606f7bae8f5f4190e5acb841fae3a1a833.1920x1080.jpg?t=1793843670",
+            "https://images.stopgame.ru/news/2026/12/28/dz_koG7.jpg"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/2953520/2084824710/71d8ec3b20703e66c3ad88a78c2b9fe39c582f4c/1790228374/hls_264_master.m3u8?t=1790234136",
+            "https://video.akamai.steamstatic.com/store_trailers/2953520/290891964/6c0bfe2782a8c5e4e1341408fbb3ad58b9c5989f/1751880611/hls_264_master.m3u8?t=1752189850",
+            "https://video.akamai.steamstatic.com/store_trailers/2953520/1528847952/e42a6ae662ebc0e78bab4a3ff37c980aacf08edf/1781831895/hls_264_master.m3u8?t=1782269003",
+            "https://video.akamai.steamstatic.com/store_trailers/2953520/824235/f221c409b7788435927ec67389e422e6e32e600d/1750952697/hls_264_master.m3u8?t=1752189853"
+          ]
+        },
+        "parsed_at": "2026-12-29T00:19:18+03:00"
+      }
+    ]
+  }
+}

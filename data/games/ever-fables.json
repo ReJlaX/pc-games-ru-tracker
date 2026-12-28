@@ -1,0 +1,43 @@
+{
+  "id": "ever-fables",
+  "title": "Ever Fables",
+  "cover_url": "https://images.stopgame.ru/news/2026/12/28/yUqZKju.jpg",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "ПК-игра",
+  "is_free": false,
+  "price_text": "",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-29T00:19:18+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "StopGame.ru",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Вьетнамская инди-студия NorthStar Games представила приключение Ever Fables. Сроки релиза разработчики не обозначили.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://images.stopgame.ru/news/2026/12/28/yUqZKju.jpg"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2026-12-29T00:19:18+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "rad-new-world",
+  "title": "Rad New World",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957250/aa32116863f65701a1cba112842ac36ebe528672/header.jpg?t=1793589348",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Приключенческие игры, Инди, Ролевые игры",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Ранний доступ",
+  "has_conflict": false,
+  "updated_at": "2026-12-29T00:19:18+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [
+      {
+        "source": "GoHa.ru",
+        "date_start": null,
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Независимая студия Frontline: Games Series готовит к скорому выходу в ранний доступ Steam постапокалиптическую ролевую игру Rad New World.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957250/c7a0f2b222c66802b4662fb3c3adbc31238b8c37/ss_c7a0f2b222c66802b4662fb3c3adbc31238b8c37.1920x1080.jpg?t=1793589348",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957250/538dc68c1534e38cfabf497438d561b29c339907/ss_538dc68c1534e38cfabf497438d561b29c339907.1920x1080.jpg?t=1793589348",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957250/5bb35ed4557f2970ddf6b6aee2e1668dbe32c29b/ss_5bb35ed4557f2970ddf6b6aee2e1668dbe32c29b.1920x1080.jpg?t=1793589348",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957250/46dfb86b98221a2533977cf316e6ae5c9b761b8e/ss_46dfb86b98221a2533977cf316e6ae5c9b761b8e.1920x1080.jpg?t=1793589348",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957250/0c46ca01ddc237e7318378dc1dc14e89b5d8427b/ss_0c46ca01ddc237e7318378dc1dc14e89b5d8427b.1920x1080.jpg?t=1793589348",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957250/97bc968d520dd3de47988b966d87dd8b3a26e7bc/ss_97bc968d520dd3de47988b966d87dd8b3a26e7bc.1920x1080.jpg?t=1793589348",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957250/50cf2f93c325d96b8eb5500afc7fa8b18a43e928/ss_50cf2f93c325d96b8eb5500afc7fa8b18a43e928.1920x1080.jpg?t=1793589348",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957250/c92cafd6bccc4ec29a7846a751b445a7f1b5994a/ss_c92cafd6bccc4ec29a7846a751b445a7f1b5994a.1920x1080.jpg?t=1793589348",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957250/8e8c722515c1bcc8bf7ce7445dd65e023ce6205f/ss_8e8c722515c1bcc8bf7ce7445dd65e023ce6205f.1920x1080.jpg?t=1793589348",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957250/fe41260d3d0364d79dbe92545528ac7d0a79ce10/ss_fe41260d3d0364d79dbe92545528ac7d0a79ce10.1920x1080.jpg?t=1793589348"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/4957250/1294878601/052b0a302f3c680ab59ae985f8e47fe404fdfaad/1784082644/hls_264_master.m3u8?t=1787650867"
+          ]
+        },
+        "parsed_at": "2026-12-29T00:19:18+03:00"
+      }
+    ],
+    "Релиз": []
+  }
+}
