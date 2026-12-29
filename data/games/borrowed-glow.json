@@ -1,0 +1,41 @@
+{
+  "id": "borrowed-glow",
+  "title": "Borrowed Glow",
+  "cover_url": "",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "ПК-игра",
+  "is_free": false,
+  "price_text": "",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-29T21:29:18+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "GoHa.ru",
+        "date_start": "2026-12-28",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Состоялся релиз мистической 2.5D-адвенчуры Borrowed Glow в Steam с полным русским дубляжем.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [],
+          "videos": []
+        },
+        "parsed_at": "2026-12-29T21:29:18+03:00"
+      }
+    ]
+  }
+}

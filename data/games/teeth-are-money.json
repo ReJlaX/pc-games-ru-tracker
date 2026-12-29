@@ -1,0 +1,52 @@
+{
+  "id": "teeth-are-money",
+  "title": "Teeth Are Money",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/b843708867fa3c374474bba56b89a449c9895693/header.jpg?t=1798567203",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди, Симуляторы",
+  "is_free": false,
+  "price_text": "~272 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-29T21:29:18+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-29",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "Демо-прогресс не переносится в полную версию игры.",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Состоялся релиз игры Teeth Are Money в Steam. Полная версия игры содержит шесть ворот и концовку.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/b674cc30c99b826bb7f909a167d680e3dc0407ae/ss_b674cc30c99b826bb7f909a167d680e3dc0407ae.1920x1080.jpg?t=1798567203",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/7889fbad35a641f70fa5a86fefd550c32d58b5b4/ss_7889fbad35a641f70fa5a86fefd550c32d58b5b4.1920x1080.jpg?t=1798567203",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/8f3492a5d305d93aa3608da96815926cd9fec59d/ss_8f3492a5d305d93aa3608da96815926cd9fec59d.1920x1080.jpg?t=1798567203",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/2914c14c77d58a885dba696b3349dca0d14f7532/ss_2914c14c77d58a885dba696b3349dca0d14f7532.1920x1080.jpg?t=1798567203",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/ee752718c2f84cbec0a070661812ba6a27614b74/ss_ee752718c2f84cbec0a070661812ba6a27614b74.1920x1080.jpg?t=1798567203",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/4fc021e1ae8409f00517bf4a565dbdab285432f7/ss_4fc021e1ae8409f00517bf4a565dbdab285432f7.1920x1080.jpg?t=1798567203",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/ee3d06e38a33928dde2856e04c7704603c217016/ss_ee3d06e38a33928dde2856e04c7704603c217016.1920x1080.jpg?t=1798567203",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/662eb2f4c54ce1b38eaac200344f827f627d0cec/ss_662eb2f4c54ce1b38eaac200344f827f627d0cec.1920x1080.jpg?t=1798567203"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5295920/1689510097/304a7bfb1ecfe029d5b6feb80519c66ad9f0d235/1798311392/hls_264_master.m3u8?t=1798312316"
+          ]
+        },
+        "parsed_at": "2026-12-29T21:29:18+03:00"
+      }
+    ]
+  }
+}

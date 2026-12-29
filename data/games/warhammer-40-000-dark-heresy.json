@@ -1,0 +1,53 @@
+{
+  "id": "warhammer-40-000-dark-heresy",
+  "title": "Warhammer 40,000: Dark Heresy",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1798556536",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Приключенческие игры, Инди, Ролевые игры",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-29T21:29:18+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "GoHa.ru",
+        "date_start": "2027-02-25",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Релиз игры перенесен на 25 февраля 2027 года для доработки игровых механик. Отправка коллекционных изданий начнется вскоре после этой даты.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/cd2229a7ff133a38176eeec7db0272ad21269d7f/ss_cd2229a7ff133a38176eeec7db0272ad21269d7f.1920x1080.jpg?t=1798556536",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/8a4de106b383c0cb9baf9b07a590d129f63699f9/ss_8a4de106b383c0cb9baf9b07a590d129f63699f9.1920x1080.jpg?t=1798556536",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/cdccddcdb50955d35623a7ffeeb6df5a443b57d6/ss_cdccddcdb50955d35623a7ffeeb6df5a443b57d6.1920x1080.jpg?t=1798556536",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/76bbcf269f2c44eddea00b75f1449b22e8c5c077/ss_76bbcf269f2c44eddea00b75f1449b22e8c5c077.1920x1080.jpg?t=1798556536",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/323276c66871769f8b2e81dc129e7547ff5e9a30/ss_323276c66871769f8b2e81dc129e7547ff5e9a30.1920x1080.jpg?t=1798556536",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/8f0d8caf65cd82b938c72469d5acb068c928c1ad/ss_8f0d8caf65cd82b938c72469d5acb068c928c1ad.1920x1080.jpg?t=1798556536",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/6e3fae5412527c1f8b94dbfe2a0d477fd982e33e/ss_6e3fae5412527c1f8b94dbfe2a0d477fd982e33e.1920x1080.jpg?t=1798556536",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/cc41db268d9a4821f1364451cf69ef06279f9291/ss_cc41db268d9a4821f1364451cf69ef06279f9291.1920x1080.jpg?t=1798556536"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/3710600/218248039/b2ace8408cdd23b410b74b7ac7db05bcabca25ce/1794231859/hls_264_master.m3u8?t=1796815222",
+            "https://video.akamai.steamstatic.com/store_trailers/3710600/299273963/d202fcdda27a7e3a8d7d5f2b2fbb86657640e0c6/1750428064/hls_264_master.m3u8?t=1747928456"
+          ]
+        },
+        "parsed_at": "2026-12-29T21:29:18+03:00"
+      }
+    ]
+  }
+}

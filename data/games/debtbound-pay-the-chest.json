@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-22T20:58:24+03:00",
+  "updated_at": "2026-12-29T21:29:18+03:00",
   "stages": {
     "Анонс": [
       {
@@ -59,7 +59,7 @@
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра вышла в Steam 22 декабря 2026 года. Поддерживает русский язык.",
+        "summary": "Игра вышла в релиз в Steam 22 декабря 2026 года. Поддерживает русский язык.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -78,7 +78,7 @@
             "https://video.akamai.steamstatic.com/store_trailers/5667730/948154375/5cd4b20e03823dae8ab5c87185e31b37b1413e6a/1796647555/hls_264_master.m3u8?t=1796649367"
           ]
         },
-        "parsed_at": "2026-12-22T20:58:24+03:00"
+        "parsed_at": "2026-12-29T21:29:18+03:00"
       }
     ]
   }

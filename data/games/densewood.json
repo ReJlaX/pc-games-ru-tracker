@@ -1,0 +1,50 @@
+{
+  "id": "densewood",
+  "title": "DENSEWOOD",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773210/20e0e37f484fca8ca5bd8c30a98f304b854aaadd/header.jpg?t=1797265650",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-29T21:29:18+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Пиксельная игра о бобре с бензопилой и постепенной прокачкой находится в разработке, статус в Steam — скоро выйдет.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773210/7aad585d0d86a598fdcba66d326c5c9a22ce1ac1/ss_7aad585d0d86a598fdcba66d326c5c9a22ce1ac1.1920x1080.jpg?t=1797265650",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773210/fa4b3bcff48becc985ad5f2b8ca505f1ab62db62/ss_fa4b3bcff48becc985ad5f2b8ca505f1ab62db62.1920x1080.jpg?t=1797265650",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773210/a67f46231f61067ce2b42d3aa1b445b960b0e93a/ss_a67f46231f61067ce2b42d3aa1b445b960b0e93a.1920x1080.jpg?t=1797265650",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773210/b60b9e2dde9fa41a899fedbd861e9bc3522f7403/ss_b60b9e2dde9fa41a899fedbd861e9bc3522f7403.1920x1080.jpg?t=1797265650",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773210/468cbf3a6df0fb53e441a84e424081c38b554204/ss_468cbf3a6df0fb53e441a84e424081c38b554204.1920x1080.jpg?t=1797265650",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773210/949c67d2d2c51cdc3b7096c83d0bb0045c32f7bb/ss_949c67d2d2c51cdc3b7096c83d0bb0045c32f7bb.1920x1080.jpg?t=1797265650"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5773210/200024659/3e962b7efe348f840f86a3cf53d44cf626b2d204/1795976502/hls_264_master.m3u8?t=1797265649"
+          ]
+        },
+        "parsed_at": "2026-12-29T21:29:18+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}
