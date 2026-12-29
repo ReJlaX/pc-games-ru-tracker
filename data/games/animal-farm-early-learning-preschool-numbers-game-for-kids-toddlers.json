@@ -1,0 +1,54 @@
+{
+  "id": "animal-farm-early-learning-preschool-numbers-game-for-kids-toddlers",
+  "title": "Animal Farm Early Learning Preschool Numbers Game for Kids & Toddlers",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795750/b59fa0514e06dda80198462611909ce2a6938abd/header.jpg?t=1798006919",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Казуальные игры, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-29T21:50:14+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-29",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в стадии анонса с датой выхода в Steam 29 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795750/e978e97a47c42a8a0631e5646ad7c21d6c928742/ss_e978e97a47c42a8a0631e5646ad7c21d6c928742.1920x1080.jpg?t=1798006919",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795750/f7e719738f281e66687127894dee1beeac618638/ss_f7e719738f281e66687127894dee1beeac618638.1920x1080.jpg?t=1798006919",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795750/e0d9871de021aca81f3095f7929af8aa0fcd1cf8/ss_e0d9871de021aca81f3095f7929af8aa0fcd1cf8.1920x1080.jpg?t=1798006919",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795750/2dab653fb610bc1048a33c6a8f0d1e39965e9e40/ss_2dab653fb610bc1048a33c6a8f0d1e39965e9e40.1920x1080.jpg?t=1798006919",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795750/5035cad15a66204935b0a8ec250e390ec777ac24/ss_5035cad15a66204935b0a8ec250e390ec777ac24.1920x1080.jpg?t=1798006919",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795750/f32c82aa78ba0cbb362354238df92f0e72b7c2af/ss_f32c82aa78ba0cbb362354238df92f0e72b7c2af.1920x1080.jpg?t=1798006919",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795750/6bc72e512255905f74778fd231d07b27d599c86b/ss_6bc72e512255905f74778fd231d07b27d599c86b.1920x1080.jpg?t=1798006919",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795750/6ffecf148d274199b88a645c5553d25a3bf08821/ss_6ffecf148d274199b88a645c5553d25a3bf08821.1920x1080.jpg?t=1798006919",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795750/d6f931b990510240b4b34bf4791d264125cf5e98/ss_d6f931b990510240b4b34bf4791d264125cf5e98.1920x1080.jpg?t=1798006919",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795750/66fc802231152fe6cd46405ed312f54db35cce84/ss_66fc802231152fe6cd46405ed312f54db35cce84.1920x1080.jpg?t=1798006919"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5795750/539275832/eb1439ed426fe07b9c69877b05677ecb387353a0/1796656285/hls_264_master.m3u8?t=1797450801"
+          ]
+        },
+        "parsed_at": "2026-12-29T21:50:14+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}
