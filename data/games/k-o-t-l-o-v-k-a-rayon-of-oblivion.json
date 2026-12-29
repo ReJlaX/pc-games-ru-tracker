@@ -1,0 +1,55 @@
+{
+  "id": "k-o-t-l-o-v-k-a-rayon-of-oblivion",
+  "title": "K.O.T.L.O.V.K.A.: Rayon of Oblivion",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436960/e9aa17861030e6da033b3828aa20948146a7db27/header.jpg?t=1798569068",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Ролевые игры",
+  "is_free": false,
+  "price_text": "~199 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-29T22:00:23+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-29",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Анонсирована дата выхода игры на 29 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436960/725dffeb741ca2a634bef621527d73e33ebe149b/ss_725dffeb741ca2a634bef621527d73e33ebe149b.1920x1080.jpg?t=1798569068",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436960/c1afb1e572c760a5377112169bf87169ab362f87/ss_c1afb1e572c760a5377112169bf87169ab362f87.1920x1080.jpg?t=1798569068",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436960/f22bd34e1e050f3ef2b2d4b76e9c6761a9adf6f9/ss_f22bd34e1e050f3ef2b2d4b76e9c6761a9adf6f9.1920x1080.jpg?t=1798569068",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436960/e42221860e67aaf5790411e8cd52a554a0196a3a/ss_e42221860e67aaf5790411e8cd52a554a0196a3a.1920x1080.jpg?t=1798569068",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436960/23498a2cb07599ccd54afd5a31db67774aae0cc9/ss_23498a2cb07599ccd54afd5a31db67774aae0cc9.1920x1080.jpg?t=1798569068",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436960/a96f6edbaa70de769ba6f648ac941084e61d2566/ss_a96f6edbaa70de769ba6f648ac941084e61d2566.1920x1080.jpg?t=1798569068",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436960/282f5e9a275a755ad569cabc44ce492c19b7be48/ss_282f5e9a275a755ad569cabc44ce492c19b7be48.1920x1080.jpg?t=1798569068",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436960/a05d0396ab7c14e1bdbff0abe2454c6f384cf074/ss_a05d0396ab7c14e1bdbff0abe2454c6f384cf074.1920x1080.jpg?t=1798569068",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436960/2028a9dd7f617d82fa9175d1f08cc9bae0f9978d/ss_2028a9dd7f617d82fa9175d1f08cc9bae0f9978d.1920x1080.jpg?t=1798569068",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436960/cffb62a43f5803e74bbf333c2948cc17e2151fe3/ss_cffb62a43f5803e74bbf333c2948cc17e2151fe3.1920x1080.jpg?t=1798569068"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5436960/642861765/87ce985120192cf155dafa7691dd56a9164177b3/1796907042/hls_264_master.m3u8?t=1796907659",
+            "https://video.akamai.steamstatic.com/store_trailers/5436960/27411015/2a573513526915e0ebe97df0a4a6b19a1e0d7520/1791988267/hls_264_master.m3u8?t=1796907752"
+          ]
+        },
+        "parsed_at": "2026-12-29T22:00:23+03:00"
+      }
+    ]
+  }
+}

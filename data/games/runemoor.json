@@ -1,0 +1,54 @@
+{
+  "id": "runemoor",
+  "title": "Runemoor",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/0515680c329d130ccfad5a06b638ff1af5d1eec6/header.jpg?t=1798045418",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Инди, Многопользовательские игры",
+  "is_free": true,
+  "price_text": "Бесплатно",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-29T22:00:23+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-23",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра вышла 23 декабря 2026 года. В декабре 2026 года в игре появились два новых чемпиона — Brawnkeep и Stewmonger, доведя общее число персонажей до 33.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/9db47bc43e7c205a943e3ccf452cfeeb41761bd8/ss_9db47bc43e7c205a943e3ccf452cfeeb41761bd8.1920x1080.jpg?t=1798045418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/3a0b1d40cc04f414f4c223c17f8275ba1a03d054/ss_3a0b1d40cc04f414f4c223c17f8275ba1a03d054.1920x1080.jpg?t=1798045418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/fb352343aa1866cdfb00068c4868310397f4e28a/ss_fb352343aa1866cdfb00068c4868310397f4e28a.1920x1080.jpg?t=1798045418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/c758c086dc93ee0c64578fb191e86a3250aa8828/ss_c758c086dc93ee0c64578fb191e86a3250aa8828.1920x1080.jpg?t=1798045418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/8e644350f7258435b20cf508850e823064b8472c/ss_8e644350f7258435b20cf508850e823064b8472c.1920x1080.jpg?t=1798045418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/ecbf5b04433313a24a4c14a0ad764865fcaea5d7/ss_ecbf5b04433313a24a4c14a0ad764865fcaea5d7.1920x1080.jpg?t=1798045418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/8b55b68ad2641d19cbe9019e84c8d587938a1178/ss_8b55b68ad2641d19cbe9019e84c8d587938a1178.1920x1080.jpg?t=1798045418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/a3e8f75e0bed92fa4a8b56b9f04742a223420112/ss_a3e8f75e0bed92fa4a8b56b9f04742a223420112.1920x1080.jpg?t=1798045418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/e5f96751532edac051b2e4e2d70e824239d35c8d/ss_e5f96751532edac051b2e4e2d70e824239d35c8d.1920x1080.jpg?t=1798045418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/0386c7c746d876d4da1fdab6fa3acbc0ccfefe7a/ss_0386c7c746d876d4da1fdab6fa3acbc0ccfefe7a.1920x1080.jpg?t=1798045418"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5403550/1132894507/3786deae9ab4f5e40450ab8188b33fbaa571d733/1795004367/hls_264_master.m3u8?t=1795005543"
+          ]
+        },
+        "parsed_at": "2026-12-29T22:00:23+03:00"
+      }
+    ]
+  }
+}
