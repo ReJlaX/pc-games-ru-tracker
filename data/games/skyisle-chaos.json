@@ -1,0 +1,50 @@
+{
+  "id": "skyisle-chaos",
+  "title": "Skyisle Chaos",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667530/b13e5a85d3dd060f8fb836e7664b9de7bb20e5ed/header.jpg?t=1798662187",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Инди",
+  "is_free": false,
+  "price_text": "~117 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-31T02:00:04+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-30",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Анонсирована ПК-игра Skyisle Chaos, дата выхода в Steam запланирована на 30 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667530/b5e8a735fc9ed7d84650ed2f10bb91c31a28cb51/ss_b5e8a735fc9ed7d84650ed2f10bb91c31a28cb51.1920x1080.jpg?t=1798662187",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667530/9dedb5da32e36e60a7f02a59b4b2e89282fe556a/ss_9dedb5da32e36e60a7f02a59b4b2e89282fe556a.1920x1080.jpg?t=1798662187",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667530/12179bf5fcaea105f37cf74942344e056eb2b788/ss_12179bf5fcaea105f37cf74942344e056eb2b788.1920x1080.jpg?t=1798662187",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667530/910e9c57cac5271cbe44bff021b4a6a910bcf22d/ss_910e9c57cac5271cbe44bff021b4a6a910bcf22d.1920x1080.jpg?t=1798662187",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667530/5ef034f08ace575783cbc111ff3a81d1bcb9c096/ss_5ef034f08ace575783cbc111ff3a81d1bcb9c096.1920x1080.jpg?t=1798662187",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667530/c65bad4fc9b337ad80a1ae5cc8a2ba06f831a050/ss_c65bad4fc9b337ad80a1ae5cc8a2ba06f831a050.1920x1080.jpg?t=1798662187"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5667530/1573031511/a5c500caa66eb431599ca3098abba5f1dc2e2996/1796906262/hls_264_master.m3u8?t=1797529252"
+          ]
+        },
+        "parsed_at": "2026-12-31T02:00:04+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "loopialike",
+  "title": "LoopiaLike",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460390/8fbd926d970a6a823ac93ba1be22f03e24fda87b/header.jpg?t=1798666619",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Инди",
+  "is_free": true,
+  "price_text": "Бесплатно",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-31T02:00:04+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-31",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "открытый",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра LoopiaLike покинула ранний доступ и вышла в полноценный релиз. Обновление включает переработку графики, звука, интерфейса и контента.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460390/75d33b38024099cee4fcd06f91cd37dbf5b60591/ss_75d33b38024099cee4fcd06f91cd37dbf5b60591.1920x1080.jpg?t=1798666619",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460390/d8534a28d1a484dac34a72ec010142093bd477f1/ss_d8534a28d1a484dac34a72ec010142093bd477f1.1920x1080.jpg?t=1798666619",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460390/b5a4149e70306e7d847c07a17cc1e57882ea5abe/ss_b5a4149e70306e7d847c07a17cc1e57882ea5abe.1920x1080.jpg?t=1798666619",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460390/ccee39d5fb9356fe612097c5860be684781c33fa/ss_ccee39d5fb9356fe612097c5860be684781c33fa.1920x1080.jpg?t=1798666619",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460390/c95c6c58797e7e553de964def854cf1ba545af9c/ss_c95c6c58797e7e553de964def854cf1ba545af9c.1920x1080.jpg?t=1798666619",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460390/3a60a03c32ecf628f7c6b404ea323e5c54e30e17/ss_3a60a03c32ecf628f7c6b404ea323e5c54e30e17.1920x1080.jpg?t=1798666619",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460390/b7414a4cdf43da877de39435250d3240740f6cfc/ss_b7414a4cdf43da877de39435250d3240740f6cfc.1920x1080.jpg?t=1798666619",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460390/62236df4b25a0efd5d45917f3a7a1f8d29867e42/ss_62236df4b25a0efd5d45917f3a7a1f8d29867e42.1920x1080.jpg?t=1798666619",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460390/b6183e5b9d0cfe56439dd1c6669b1b06335ad446/ss_b6183e5b9d0cfe56439dd1c6669b1b06335ad446.1920x1080.jpg?t=1798666619",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460390/58b35cacb438f47fc30f09827b78a6474d595d3a/ss_58b35cacb438f47fc30f09827b78a6474d595d3a.1920x1080.jpg?t=1798666619"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/4460390/2092295272/ad682768cb900c673b1bb1cd4e6b5b8ac5b7a0ba/1798664458/hls_264_master.m3u8?t=1798666503",
+            "https://video.akamai.steamstatic.com/store_trailers/4460390/1359744585/0cac6afa8234683abba09b7c731b6beb39c50080/1772968365/hls_264_master.m3u8?t=1772969280"
+          ]
+        },
+        "parsed_at": "2026-12-31T02:00:04+03:00"
+      }
+    ]
+  }
+}
