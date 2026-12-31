@@ -1,12 +1,12 @@
 {
   "black-myth-wukong:Steam": "39ae2956cc168f50507cbc8f03cb13187181bbdd3a97a4f547a04db02d7ed528",
   "palworld:Steam": "3e9b6124fba3a829356249549d8f3eb91835e94fddafcf8de99fcfc50920f1ab",
-  "the-first-descendant:Steam": "cbf8a133bee504e9b5858f81bbe3359eecf1dade2a4e836064bdf7f132b478ea",
-  "once-human:Steam": "bae679e77824a53aa26f480042ac193ea79d6267374977329ba77f9110cc1fbd",
+  "the-first-descendant:Steam": "5b4f9df143a04e8a1218ff89704f38cf0cb7b14931c48766d1f09a7b4b85b109",
+  "once-human:Steam": "d4b2ec8f961317bedfec74dadabcef46437e0b58300085c08753b6a0662d4020",
   "music-studio-tycoon:Steam": "9b0a0b80946b0dd47ec7be62bde274a3c0e8d385caa92ea62b348460b08e1884",
-  "priklyucheniya-alisy-na-rabochem-stole:Steam": "63e982fad60d25587783d5a9e952210a090ab8b277537d6aca9583bc86c3480c",
-  "elden-ring:Steam": "a2003a374bbb1626c6b59f5b6e2e6cadb2d705eaa6553c7e5312d6433d241f1a",
-  "baldur-s-gate-3:Steam": "2dc87cb355991337df25d29eb4ebbd676530277e1cfd2de5bf3ebb1cc6e1ec98",
+  "priklyucheniya-alisy-na-rabochem-stole:Steam": "c941a7d18f8ffeea37c591f750bca7c6dd8003907cd8bbd9b884c44449a20e3e",
+  "elden-ring:Steam": "7a0248656e118731fddb339027b057ba9abb1e0c15b7f49678a8f35246261b31",
+  "baldur-s-gate-3:Steam": "bc29ae3281a5188b1011dddc046711cb030c65238bfb282c5cab27f5987c975f",
   "astellia:MMO13": "3af6b85a79f883d4a8c54d03b14d4a3f94f10f705248ab68f17ecbd2dcfdab28",
   "mir-korabley:MMO13": "3871893b1ef097b787927110b3c6e867217e757556e61b67b9ae8c5789b910e7",
   "allods-online:MMO13": "334718d78f44419c3e1d731715113ff18faf04f50bfb2f0fd0384d4c64c289b7",
@@ -43,7 +43,7 @@
   "prodazhi-mortal-shell-ii-prevysili-million-kopiy:StopGame.ru": "13a3367c4d056e4a7a5d5dfd8bb9913d04314d9f0935989fa61da75ebff46230",
   "little-shit-farm:Steam": "1e6d8186ed1dcc75336578a93ecfcffc71308bf77667d08d6e049f44d16a5d2c",
   "debtbound-pay-the-chest:Steam": "c3dddc0c734a53d46aec3051a4919985b0ae6cfded40b0d459b9eb18f4de2f47",
-  "stoneera:Steam": "fef0a10e24e268ad40e4effc03b01001b1b4708f1258f88adb5563fffcbc0bce",
+  "stoneera:Steam": "5e3ccb2640451b1874a82147258e87b4bfe24347c98513192df4728085aa9022",
   "clayboo:Steam": "e7a7ed147f8319f2eb4b569403a73678874000cbf1ebabdcdac0d78a1bd70c4e",
   "final-buzzer-idle-basketball-manager:Steam": "123b4819b5f3a69256db3ac513cb18ed9d5f70e2be8114058fb431fd15ab122b",
   "sort-them-bears:Steam": "3c130db3080bad4541d17cc86099a97bd784e355f8aeebe962a152332c5787b0",
@@ -150,5 +150,6 @@
   "fallow-age-medieval-survival:Steam": "2f04c89a375f5c5f8916754ca016d05f9eb8ed48f2986f67844ae4849a9b64ff",
   "brawlmoot:Steam": "0a17a66bb0924e3bcf833d13fdcaccfb4a2bcbe9eb7df6ab1088d668e9fd5228",
   "astra-tvoy-virtualnyy-assistent:Steam": "3d1f78c1e4258ae7135cd88c0ddf01d2f13478e877f66e1fd1e7cacf69e9b12b",
-  "game:Steam": "7ae46143a167a6e3c74b2b72c6d5fd18886099fadc7c5fb1bac1cca1c2d89e06"
+  "game:Steam": "7ae46143a167a6e3c74b2b72c6d5fd18886099fadc7c5fb1bac1cca1c2d89e06",
+  "moto-city-life:Steam": "a4b5dd9061374de2d5e320b49cd6ea7aff0a081f21d1a5912cd712c443bd114f"
 }

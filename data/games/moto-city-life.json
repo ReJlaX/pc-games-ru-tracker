@@ -1,0 +1,55 @@
+{
+  "id": "moto-city-life",
+  "title": "Moto City Life",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874060/5be5b0887e30b3c2eca655f069a34e6a440198ac/header.jpg?t=1798375963",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Симуляторы, Бесплатные",
+  "is_free": true,
+  "price_text": "Бесплатно",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-31T21:56:11+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Moto City Life находится в разработке, статус в Steam — скоро выйдет.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874060/4af0e400af868ab11f4e9143433891fc46b9c1e2/ss_4af0e400af868ab11f4e9143433891fc46b9c1e2.1920x1080.jpg?t=1798375963",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874060/59502435412de05bc5b5011763f03b0f81ba7c9a/ss_59502435412de05bc5b5011763f03b0f81ba7c9a.1920x1080.jpg?t=1798375963",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874060/817707b28f219abc61b590ce8338e6662ec24462/ss_817707b28f219abc61b590ce8338e6662ec24462.1920x1080.jpg?t=1798375963",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874060/965ff26f6e557d599a332fef90de5350b2f5e6cc/ss_965ff26f6e557d599a332fef90de5350b2f5e6cc.1920x1080.jpg?t=1798375963",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874060/3fc1873ebcb64ed0167a6a21b450faa634a07ec7/ss_3fc1873ebcb64ed0167a6a21b450faa634a07ec7.1920x1080.jpg?t=1798375963",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874060/0dc966f75305a9ad5d6d38afb7eb21c5ab572bf0/ss_0dc966f75305a9ad5d6d38afb7eb21c5ab572bf0.1920x1080.jpg?t=1798375963",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874060/a6447683829e6a50fa431360f5d7a474df9657fd/ss_a6447683829e6a50fa431360f5d7a474df9657fd.1920x1080.jpg?t=1798375963",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874060/51f5faaa1dae32d935d9dd078fd081c072b8b219/ss_51f5faaa1dae32d935d9dd078fd081c072b8b219.1920x1080.jpg?t=1798375963",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874060/51e367a01b4fd9f7d4b69ab5f98e0df07c8165dc/ss_51e367a01b4fd9f7d4b69ab5f98e0df07c8165dc.1920x1080.jpg?t=1798375963",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874060/369c1b51360384cefd64e56ba50f50ad6dec54c0/ss_369c1b51360384cefd64e56ba50f50ad6dec54c0.1920x1080.jpg?t=1798375963"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5874060/504476001/e7a0435c5b9c34304d8ac4e5fb70f2dfd8f65820/1798375592/hls_264_master.m3u8?t=1798375963",
+            "https://video.akamai.steamstatic.com/store_trailers/5874060/713516049/4b53b79a7128b7026a6015bcca2d63440370bc5c/1797266772/hls_264_master.m3u8?t=1797706074"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:56:11+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}
