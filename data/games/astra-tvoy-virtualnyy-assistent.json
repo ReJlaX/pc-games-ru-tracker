@@ -1,0 +1,52 @@
+{
+  "id": "astra-tvoy-virtualnyy-assistent",
+  "title": "Астра: Твой Виртуальный Ассистент",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853440/95ac8f327de92bb593c3cee4f8a5f572fd24b273/header.jpg?t=1798734929",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Утилиты, Ранний доступ",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-31T21:45:56+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-31",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "предзаказ",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Анонсирован ИИ-компаньон для Windows и Linux с поддержкой голосового и текстового управления, выход запланирован на 31 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853440/fef05cb46260eabb86d59a23baa7efe355ae12af/ss_fef05cb46260eabb86d59a23baa7efe355ae12af.1920x1080.jpg?t=1798734929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853440/39bb5da26dc0c33b0e5fef3965fcf3b20e299da3/ss_39bb5da26dc0c33b0e5fef3965fcf3b20e299da3.1920x1080.jpg?t=1798734929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853440/f19461bdf7b210d8f63f393f614e4b7b8f8d25d9/ss_f19461bdf7b210d8f63f393f614e4b7b8f8d25d9.1920x1080.jpg?t=1798734929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853440/9d80f3ea52ca17490fbfe64ab55b3b6b7294c082/ss_9d80f3ea52ca17490fbfe64ab55b3b6b7294c082.1920x1080.jpg?t=1798734929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853440/a00c94e4e040806d1284db7b798e43493515d6f9/ss_a00c94e4e040806d1284db7b798e43493515d6f9.1920x1080.jpg?t=1798734929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853440/41879c1f2f3aa5b6dd7d6a25d62a9836c690568d/ss_41879c1f2f3aa5b6dd7d6a25d62a9836c690568d.1920x1080.jpg?t=1798734929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853440/c4f0684994a6982605ef4d3925add1bb75b1ad5e/ss_c4f0684994a6982605ef4d3925add1bb75b1ad5e.1920x1080.jpg?t=1798734929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853440/99c0e0f7172b33a405eb93f1957db0acf1a118c1/ss_99c0e0f7172b33a405eb93f1957db0acf1a118c1.1920x1080.jpg?t=1798734929"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/3853440/2121447644/4b18ec4d0cbeb0b596e9d3210fdbb715a670df38/1796913882/hls_264_master.m3u8?t=1796914364"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:45:56+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

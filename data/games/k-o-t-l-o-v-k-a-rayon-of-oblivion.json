@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-29T22:00:23+03:00",
+  "updated_at": "2026-12-31T21:45:56+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -23,12 +23,12 @@
         "source": "Steam",
         "date_start": "2026-12-29",
         "date_end": null,
-        "region": "Не указан",
-        "access_type": "не указано",
+        "region": "Глобальный с РФ",
+        "access_type": "открытый",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Анонсирована дата выхода игры на 29 декабря 2026 года.",
+        "summary": "Игра вышла в релиз, разработчики выпускают первые патчи с улучшением боевой системы и исправлением ошибок.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -48,7 +48,7 @@
             "https://video.akamai.steamstatic.com/store_trailers/5436960/27411015/2a573513526915e0ebe97df0a4a6b19a1e0d7520/1791988267/hls_264_master.m3u8?t=1796907752"
           ]
         },
-        "parsed_at": "2026-12-29T22:00:23+03:00"
+        "parsed_at": "2026-12-31T21:45:56+03:00"
       }
     ]
   }

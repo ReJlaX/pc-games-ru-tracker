@@ -1,46 +1,46 @@
 {
   "id": "bomber",
   "title": "Bomber",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/e5eb14abbee6ae6b989817604d1dda2f27bcddce/header.jpg?t=1797581654",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/e5eb14abbee6ae6b989817604d1dda2f27bcddce/header.jpg?t=1798741865",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Экшены, Приключенческие игры, Инди",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~238 руб.",
   "beta_how_to": "",
   "beta_url": "",
   "current_stage": "Анонс",
   "has_conflict": false,
-  "updated_at": "2026-12-31T21:21:51+03:00",
+  "updated_at": "2026-12-31T21:45:56+03:00",
   "stages": {
     "Анонс": [
       {
         "source": "Steam",
-        "date_start": null,
+        "date_start": "2026-12-31",
         "date_end": null,
         "region": "Не указан",
         "access_type": "не указано",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра находится в разработке, в Steam указан статус «Скоро выйдет». Проект поддерживает одиночный режим и кооператив до 4 игроков.",
+        "summary": "Игра Bomber находится в разработке, выход запланирован на 31 декабря 2026 года.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/910efc2f225a6b870019ac99c14574c6549bcce7/ss_910efc2f225a6b870019ac99c14574c6549bcce7.1920x1080.jpg?t=1797581654",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/3abc1ee26720b8462a41ecc43898b4f637642a86/ss_3abc1ee26720b8462a41ecc43898b4f637642a86.1920x1080.jpg?t=1797581654",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/491b39706361c8ed9abeac701b1efaa569669231/ss_491b39706361c8ed9abeac701b1efaa569669231.1920x1080.jpg?t=1797581654",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/499cb89a199e461da956658be44df8bb26d530e5/ss_499cb89a199e461da956658be44df8bb26d530e5.1920x1080.jpg?t=1797581654",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/a29ed5039a810047d97770398abf8a40e7603fd0/ss_a29ed5039a810047d97770398abf8a40e7603fd0.1920x1080.jpg?t=1797581654",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/7f6638d7f018a8973069f948c95cd3e4f9da6e5a/ss_7f6638d7f018a8973069f948c95cd3e4f9da6e5a.1920x1080.jpg?t=1797581654",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/0a50d79d58b333723153f447a3aa1c32ed9bfaff/ss_0a50d79d58b333723153f447a3aa1c32ed9bfaff.1920x1080.jpg?t=1797581654"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/910efc2f225a6b870019ac99c14574c6549bcce7/ss_910efc2f225a6b870019ac99c14574c6549bcce7.1920x1080.jpg?t=1798741865",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/3abc1ee26720b8462a41ecc43898b4f637642a86/ss_3abc1ee26720b8462a41ecc43898b4f637642a86.1920x1080.jpg?t=1798741865",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/491b39706361c8ed9abeac701b1efaa569669231/ss_491b39706361c8ed9abeac701b1efaa569669231.1920x1080.jpg?t=1798741865",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/499cb89a199e461da956658be44df8bb26d530e5/ss_499cb89a199e461da956658be44df8bb26d530e5.1920x1080.jpg?t=1798741865",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/a29ed5039a810047d97770398abf8a40e7603fd0/ss_a29ed5039a810047d97770398abf8a40e7603fd0.1920x1080.jpg?t=1798741865",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/7f6638d7f018a8973069f948c95cd3e4f9da6e5a/ss_7f6638d7f018a8973069f948c95cd3e4f9da6e5a.1920x1080.jpg?t=1798741865",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846630/0a50d79d58b333723153f447a3aa1c32ed9bfaff/ss_0a50d79d58b333723153f447a3aa1c32ed9bfaff.1920x1080.jpg?t=1798741865"
           ],
           "videos": [
             "https://video.akamai.steamstatic.com/store_trailers/5846630/1401421473/a042eabf289d4144858e9c847cc61cdc06a9a713/1796874581/hls_264_master.m3u8?t=1797270742",
             "https://video.akamai.steamstatic.com/store_trailers/5846630/1903424430/513d991965724ee286b13a603f64cfe9742ef0d8/1796873171/hls_264_master.m3u8?t=1797270744"
           ]
         },
-        "parsed_at": "2026-12-31T21:21:51+03:00"
+        "parsed_at": "2026-12-31T21:45:56+03:00"
       }
     ],
     "Альфа": [],

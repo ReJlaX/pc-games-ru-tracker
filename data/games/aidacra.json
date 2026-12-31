@@ -1,7 +1,7 @@
 {
   "id": "aidacra",
   "title": "Aidacra",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/e2cf4be4a6c96827bfdc935b11392435ef631287/header.jpg?t=1797364143",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/e2cf4be4a6c96827bfdc935b11392435ef631287/header.jpg?t=1798619623",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Бесплатные",
@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Анонс",
   "has_conflict": false,
-  "updated_at": "2026-12-29T21:50:14+03:00",
+  "updated_at": "2026-12-31T21:45:56+03:00",
   "stages": {
     "Анонс": [
       {
@@ -23,25 +23,25 @@
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра находится в разработке, выход в Steam запланирован на 29 декабря 2026 года.",
+        "summary": "Игра Aidacra заявлена к выходу 29 декабря 2026 года. Это коллекционная карточная игра с бесплатной моделью распространения.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/4a333af939a67e747d7e689f875f336eacf2d2ec/ss_4a333af939a67e747d7e689f875f336eacf2d2ec.1920x1080.jpg?t=1797364143",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/0759e8caf8dad4b3eae1d1fcc9e2a16776635f94/ss_0759e8caf8dad4b3eae1d1fcc9e2a16776635f94.1920x1080.jpg?t=1797364143",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/bc389308dfa87a376da8cad55f468658a5e8c817/ss_bc389308dfa87a376da8cad55f468658a5e8c817.1920x1080.jpg?t=1797364143",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/8eee2f1a82ca137a1f9ab7106fc557d20eb0a384/ss_8eee2f1a82ca137a1f9ab7106fc557d20eb0a384.1920x1080.jpg?t=1797364143",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/0ee616f997292e1562724c4b20e5f95a69e4725e/ss_0ee616f997292e1562724c4b20e5f95a69e4725e.1920x1080.jpg?t=1797364143",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/9a030d561a26d53bb85fe8d4ee1aace38f69acd8/ss_9a030d561a26d53bb85fe8d4ee1aace38f69acd8.1920x1080.jpg?t=1797364143",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/b96fae9ad2823e6a56c8d6745a4926ffa02bfc76/ss_b96fae9ad2823e6a56c8d6745a4926ffa02bfc76.1920x1080.jpg?t=1797364143",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/7efedb80ee8923424645b02dee8756db1735c7fb/ss_7efedb80ee8923424645b02dee8756db1735c7fb.1920x1080.jpg?t=1797364143",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/65385b103d4f9a1ad2a5e24420d2ae0760561828/ss_65385b103d4f9a1ad2a5e24420d2ae0760561828.1920x1080.jpg?t=1797364143"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/4a333af939a67e747d7e689f875f336eacf2d2ec/ss_4a333af939a67e747d7e689f875f336eacf2d2ec.1920x1080.jpg?t=1798619623",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/0759e8caf8dad4b3eae1d1fcc9e2a16776635f94/ss_0759e8caf8dad4b3eae1d1fcc9e2a16776635f94.1920x1080.jpg?t=1798619623",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/bc389308dfa87a376da8cad55f468658a5e8c817/ss_bc389308dfa87a376da8cad55f468658a5e8c817.1920x1080.jpg?t=1798619623",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/8eee2f1a82ca137a1f9ab7106fc557d20eb0a384/ss_8eee2f1a82ca137a1f9ab7106fc557d20eb0a384.1920x1080.jpg?t=1798619623",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/0ee616f997292e1562724c4b20e5f95a69e4725e/ss_0ee616f997292e1562724c4b20e5f95a69e4725e.1920x1080.jpg?t=1798619623",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/9a030d561a26d53bb85fe8d4ee1aace38f69acd8/ss_9a030d561a26d53bb85fe8d4ee1aace38f69acd8.1920x1080.jpg?t=1798619623",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/b96fae9ad2823e6a56c8d6745a4926ffa02bfc76/ss_b96fae9ad2823e6a56c8d6745a4926ffa02bfc76.1920x1080.jpg?t=1798619623",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/7efedb80ee8923424645b02dee8756db1735c7fb/ss_7efedb80ee8923424645b02dee8756db1735c7fb.1920x1080.jpg?t=1798619623",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/65385b103d4f9a1ad2a5e24420d2ae0760561828/ss_65385b103d4f9a1ad2a5e24420d2ae0760561828.1920x1080.jpg?t=1798619623"
           ],
           "videos": [
-            "https://video.akamai.steamstatic.com/store_trailers/5817250/225835694/bbce066c69fae764cc731aca7718e1807ecedc1f/1796716617/hls_264_master.m3u8?t=1797362087"
+            "https://video.akamai.steamstatic.com/store_trailers/5817250/764224077/6ac28be188cbd13961e1e712e9ac41ea9fdb4e8e/1798619306/hls_264_master.m3u8?t=1798619622"
           ]
         },
-        "parsed_at": "2026-12-29T21:50:14+03:00"
+        "parsed_at": "2026-12-31T21:45:56+03:00"
       }
     ],
     "Альфа": [],
