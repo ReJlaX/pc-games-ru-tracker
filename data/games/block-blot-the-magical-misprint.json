@@ -1,17 +1,17 @@
 {
   "id": "block-blot-the-magical-misprint",
   "title": "Block & Blot: The Magical Misprint",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/c710c978f0fd87af54e43ec86fcb88105065d299/header.jpg?t=1798187553",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/c710c978f0fd87af54e43ec86fcb88105065d299/header.jpg?t=1798663379",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Казуальные игры, Инди, Стратегии",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~445 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Анонс",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-29T00:19:18+03:00",
+  "updated_at": "2026-12-31T21:21:51+03:00",
   "stages": {
     "Анонс": [
       {
@@ -51,6 +51,39 @@
     "ЗБТ": [],
     "ОБТ": [],
     "Ранний доступ": [],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-30",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра заявлена к выходу в Steam 30 декабря 2026 года. Поддерживает одиночный режим с сюжетом и локальный мультиплеер для двоих.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/22ac4547b8a40c1eb4bb244ac4cc293070b491b5/ss_22ac4547b8a40c1eb4bb244ac4cc293070b491b5.1920x1080.jpg?t=1798663379",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/a7c28cc510cdf610dcd695cd231ea3de4addcaf2/ss_a7c28cc510cdf610dcd695cd231ea3de4addcaf2.1920x1080.jpg?t=1798663379",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/2e4d99c4853957e1051a5e59a745b8ec7573323d/ss_2e4d99c4853957e1051a5e59a745b8ec7573323d.1920x1080.jpg?t=1798663379",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/22567242f5bc70fea56b31b9a234b585571145b6/ss_22567242f5bc70fea56b31b9a234b585571145b6.1920x1080.jpg?t=1798663379",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/5f807a2f981541c88fa0bce8832ad3b027f5c84d/ss_5f807a2f981541c88fa0bce8832ad3b027f5c84d.1920x1080.jpg?t=1798663379",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/96cc1119b4a9e5caf427bddf3409de11a6e53e8c/ss_96cc1119b4a9e5caf427bddf3409de11a6e53e8c.1920x1080.jpg?t=1798663379",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/655c847b219178eb5e0558e6b1c1cf9ae45cc211/ss_655c847b219178eb5e0558e6b1c1cf9ae45cc211.1920x1080.jpg?t=1798663379",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/aa761169f5617536f741c2bcc25c176a33644be4/ss_aa761169f5617536f741c2bcc25c176a33644be4.1920x1080.jpg?t=1798663379",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/1561f696fa4bfbbf7860bb17a4909602263af3b3/ss_1561f696fa4bfbbf7860bb17a4909602263af3b3.1920x1080.jpg?t=1798663379",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806570/a21874eeffdf5032b1568bf6faa10b78e0ffad3d/ss_a21874eeffdf5032b1568bf6faa10b78e0ffad3d.1920x1080.jpg?t=1798663379"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5806570/1750627190/4b43b71cbecba91163eb625b7c170712e92829ca/1796331499/hls_264_master.m3u8?t=1797367386",
+            "https://video.akamai.steamstatic.com/store_trailers/5806570/458314626/4e6ab834b32ab1e3ac9c091bda96c871c0d3fc4f/1796337199/hls_264_master.m3u8?t=1797367387",
+            "https://video.akamai.steamstatic.com/store_trailers/5806570/1925815426/6be1c057498bba4994c27f286f1e8320179268c2/1796328559/hls_264_master.m3u8?t=1797367388"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:21:51+03:00"
+      }
+    ]
   }
 }

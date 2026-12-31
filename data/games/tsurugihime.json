@@ -1,0 +1,56 @@
+{
+  "id": "tsurugihime",
+  "title": "Tsurugihime",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220860/8031878e4afc0d73a9b446b93ae9aa614708888b/header.jpg?t=1794331506",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Экшены, Инди, Ролевые игры",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Ранний доступ",
+  "has_conflict": false,
+  "updated_at": "2026-12-31T21:21:51+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [
+      {
+        "source": "GoHa.ru",
+        "date_start": "2027-01-01",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Выход экшена Tsurugihime в ранний доступ Steam перенесен разработчиками на 2027 год.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220860/ss_6c1b57e02ea5b3ca16e0b16f4f7d334639c5352f.1920x1080.jpg?t=1794331506",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220860/a95aa44893209cda95c2503feed6305c536db2e2/ss_a95aa44893209cda95c2503feed6305c536db2e2.1920x1080.jpg?t=1794331506",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220860/244e877b0f279d4173ab94cd6aaefc74c5300057/ss_244e877b0f279d4173ab94cd6aaefc74c5300057.1920x1080.jpg?t=1794331506",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220860/94cd2f274838c84d94f49436587bed49529cbf4e/ss_94cd2f274838c84d94f49436587bed49529cbf4e.1920x1080.jpg?t=1794331506",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220860/39ee011ee70a1cacc7ba97d998ca530ea8a9cece/ss_39ee011ee70a1cacc7ba97d998ca530ea8a9cece.1920x1080.jpg?t=1794331506",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220860/ff89b5ac8c1e6ccf5b7d9b0ec9b9ebba00e00795/ss_ff89b5ac8c1e6ccf5b7d9b0ec9b9ebba00e00795.1920x1080.jpg?t=1794331506",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220860/ec878553433e06522e222a4a7ab61e0ed287dd0a/ss_ec878553433e06522e222a4a7ab61e0ed287dd0a.1920x1080.jpg?t=1794331506",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220860/ss_a10ea728e7ab275e1626c498edca0f242b95f725.1920x1080.jpg?t=1794331506",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220860/ss_60be5cc2bb840bd4a1ddc0cb1f48787a30c420e6.1920x1080.jpg?t=1794331506",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2220860/ss_7267d9e646d0993895b6acfc4dd287c3fe5fc1c3.1920x1080.jpg?t=1794331506"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/2220860/737954391/f8bd98851cbcaacf0e1aa5ce8630e6875b485d5e/1764255575/hls_264_master.m3u8?t=1764411894",
+            "https://video.akamai.steamstatic.com/store_trailers/2220860/868823/5729c7db1c510144ea9e73b40e9e81102d262177/1751091799/hls_264_master.m3u8?t=1744445629",
+            "https://video.akamai.steamstatic.com/store_trailers/2220860/868818/945bc4d225ddcb7ba0812b5de76b7db821f58cda/1751091798/hls_264_master.m3u8?t=1744445623"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:21:51+03:00"
+      }
+    ],
+    "Релиз": []
+  }
+}

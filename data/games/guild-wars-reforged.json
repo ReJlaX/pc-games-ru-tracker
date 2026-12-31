@@ -10,8 +10,8 @@
   "beta_how_to": "",
   "beta_url": "",
   "current_stage": "Релиз",
-  "has_conflict": false,
-  "updated_at": "2026-12-31T02:00:04+03:00",
+  "has_conflict": true,
+  "updated_at": "2026-12-31T21:21:51+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -47,6 +47,36 @@
           ]
         },
         "parsed_at": "2026-12-31T02:00:04+03:00"
+      },
+      {
+        "source": "StopGame.ru",
+        "date_start": "2026-01-20",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Релиз дополнения Afterlife для Guild Wars Reforged был перенесен с 13 января на 20 января.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/29720/5ae6f133d5de61e893d2680b42c3ce9f4d3a04d7/ss_5ae6f133d5de61e893d2680b42c3ce9f4d3a04d7.1920x1080.jpg?t=1798583079",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/29720/300a60b875aff4466dea2898e396397e9cccb882/ss_300a60b875aff4466dea2898e396397e9cccb882.1920x1080.jpg?t=1798583079",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/29720/4e05473f7fd992b6ac0451368c7e6cc137e00d59/ss_4e05473f7fd992b6ac0451368c7e6cc137e00d59.1920x1080.jpg?t=1798583079",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/29720/61b1816201384ea066970043944655909fb597e3/ss_61b1816201384ea066970043944655909fb597e3.1920x1080.jpg?t=1798583079",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/29720/963e6570341e915e6e099406269f70987400fa9c/ss_963e6570341e915e6e099406269f70987400fa9c.1920x1080.jpg?t=1798583079",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/29720/eea4e34097ec2e7de3132179043743df35aa70d4/ss_eea4e34097ec2e7de3132179043743df35aa70d4.1920x1080.jpg?t=1798583079",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/29720/0f77177492d92c2bb013afa31dbc5572d449b6e5/ss_0f77177492d92c2bb013afa31dbc5572d449b6e5.1920x1080.jpg?t=1798583079",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/29720/9772fac9c34f231351720eb678c96476b3b9655e/ss_9772fac9c34f231351720eb678c96476b3b9655e.1920x1080.jpg?t=1798583079",
+            "https://images.stopgame.ru/news/2026/12/30/m8F0oQ273.jpg"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/29720/883351193/5362c63ed40e7a7d7fafa7fdc9c071bf2f81229c/1765401183/hls_264_master.m3u8?t=1765402017",
+            "https://video.akamai.steamstatic.com/store_trailers/29720/1235572040/47e934cfd7c6b486af4f48cd72d5b48c8a415826/1793841060/hls_264_master.m3u8?t=1793847076"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:21:51+03:00"
       }
     ]
   }

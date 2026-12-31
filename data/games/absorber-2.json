@@ -1,7 +1,7 @@
 {
   "id": "absorber-2",
   "title": "Absorber 2",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660370/780b1cbc19951e92a1c085d1a1c920d212327125/header.jpg?t=1798485558",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660370/780b1cbc19951e92a1c085d1a1c920d212327125/header.jpg?t=1798680026",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Экшены, Ролевые игры",
@@ -9,9 +9,9 @@
   "price_text": "~216 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Анонс",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-29T00:19:18+03:00",
+  "updated_at": "2026-12-31T21:21:51+03:00",
   "stages": {
     "Анонс": [
       {
@@ -45,6 +45,33 @@
     "ЗБТ": [],
     "ОБТ": [],
     "Ранний доступ": [],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-28",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Выход игры Absorber 2 запланирован на декабрь 2026 года в Steam.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660370/1288bec66474a22ab227ef9c35335e72e3afdf0d/ss_1288bec66474a22ab227ef9c35335e72e3afdf0d.1920x1080.jpg?t=1798680026",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660370/621f2afe9d0e158ba6442f9c4de0ca595f0b878c/ss_621f2afe9d0e158ba6442f9c4de0ca595f0b878c.1920x1080.jpg?t=1798680026",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660370/1fb5f9cb7035aa4f9758b4f482a3e182e4ff6939/ss_1fb5f9cb7035aa4f9758b4f482a3e182e4ff6939.1920x1080.jpg?t=1798680026",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660370/8dfa58aacc279c94d63b260806567e814c4f4c52/ss_8dfa58aacc279c94d63b260806567e814c4f4c52.1920x1080.jpg?t=1798680026",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660370/b6c9e78554c4b3b3623ae308a0b5c9bb83660fef/ss_b6c9e78554c4b3b3623ae308a0b5c9bb83660fef.1920x1080.jpg?t=1798680026",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660370/694b2ee23f49aa86edbd450525a9acce0634a52d/ss_694b2ee23f49aa86edbd450525a9acce0634a52d.1920x1080.jpg?t=1798680026"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/3660370/1627966886/27242b21940b42853bd89cd3de60d70383051383/1790945093/hls_264_master.m3u8?t=1793031248"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:21:51+03:00"
+      }
+    ]
   }
 }

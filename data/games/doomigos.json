@@ -1,0 +1,49 @@
+{
+  "id": "doomigos",
+  "title": "Doomigos",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475000/9ac75965d7a5b4331338a630503c8ec884c1554e/header.jpg?t=1797533066",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-31T21:21:51+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": null,
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра входит в финальную стадию разработки перед полноценным релизом 1.0, разработчики занимаются полировкой и оптимизацией, доступна бесплатная демоверсия.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475000/804bd0ab93030b96f471242a348e93d42a095d64/ss_804bd0ab93030b96f471242a348e93d42a095d64.1920x1080.jpg?t=1797533066",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475000/a812bba7f3b34b6f88a7d243b553514b5087ca78/ss_a812bba7f3b34b6f88a7d243b553514b5087ca78.1920x1080.jpg?t=1797533066",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475000/76e995b1bdfb9713657b1cba733b6c71c43e7336/ss_76e995b1bdfb9713657b1cba733b6c71c43e7336.1920x1080.jpg?t=1797533066",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475000/1d7fef75a17abbaa1e1d4ab7e8f797c7f7691cc2/ss_1d7fef75a17abbaa1e1d4ab7e8f797c7f7691cc2.1920x1080.jpg?t=1797533066",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475000/08f75df8fa3b4bfeb613148a8683fbc86cd18e2b/ss_08f75df8fa3b4bfeb613148a8683fbc86cd18e2b.1920x1080.jpg?t=1797533066"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5475000/2084161772/2f285db7444b2950f31f18f050ef22bf9798716f/1795443844/hls_264_master.m3u8?t=1795445235"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:21:51+03:00"
+      }
+    ]
+  }
+}

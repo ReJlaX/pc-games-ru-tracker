@@ -1,0 +1,56 @@
+{
+  "id": "brawlmoot",
+  "title": "Brawlmoot",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/ba0154ccdc06fb0792faf8812bca3e72cac04ae2/header.jpg?t=1798728056",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Инди, Стратегии, Ранний доступ",
+  "is_free": false,
+  "price_text": "~220 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-31T21:21:51+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-29",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра вышла в Steam 29 декабря 2026 года и регулярно получает обновления с балансными правками и новым контентом.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/fb8152dceccd2b986e3b5ebc90888d3e4370fc79/ss_fb8152dceccd2b986e3b5ebc90888d3e4370fc79.1920x1080.jpg?t=1798728056",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/7d2d4ff9a8b85a72514724c18f084ff17517228b/ss_7d2d4ff9a8b85a72514724c18f084ff17517228b.1920x1080.jpg?t=1798728056",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/bff7cfe26a048c89128719f25424cf196faa5700/ss_bff7cfe26a048c89128719f25424cf196faa5700.1920x1080.jpg?t=1798728056",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/c3c0f7c0eaef1e93639b74c4b7147b6a37339f4f/ss_c3c0f7c0eaef1e93639b74c4b7147b6a37339f4f.1920x1080.jpg?t=1798728056",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/b9e24fbd05f92cd5dc537c8d01beb6421d161bec/ss_b9e24fbd05f92cd5dc537c8d01beb6421d161bec.1920x1080.jpg?t=1798728056",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/97fd4a5c647d375b005f14cf57730b05130f46cf/ss_97fd4a5c647d375b005f14cf57730b05130f46cf.1920x1080.jpg?t=1798728056",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/bf48a2f7cbb5d8be620089ead9a8761f1defa6e9/ss_bf48a2f7cbb5d8be620089ead9a8761f1defa6e9.1920x1080.jpg?t=1798728056",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/c8dbe47a11e3044ca41f1c1770abee46e9dcbfbc/ss_c8dbe47a11e3044ca41f1c1770abee46e9dcbfbc.1920x1080.jpg?t=1798728056",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/b89af049d5b0b1d8419f593774b6db2032554a13/ss_b89af049d5b0b1d8419f593774b6db2032554a13.1920x1080.jpg?t=1798728056",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/6169c708b2e0678a35b27e4e1103018708b16bab/ss_6169c708b2e0678a35b27e4e1103018708b16bab.1920x1080.jpg?t=1798728056"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5644740/988295905/9465f1408f3a4749833b49ecb61f8e4709c68395/1798589185/hls_264_master.m3u8?t=1798591024",
+            "https://video.akamai.steamstatic.com/store_trailers/5644740/91818360/c32903bbf5c946bb164042e7fb6c34ab44e67a96/1798589245/hls_264_master.m3u8?t=1798591025",
+            "https://video.akamai.steamstatic.com/store_trailers/5644740/782986882/a6f3626287eef67aff892059f9623bac33d03fb2/1798184700/hls_264_master.m3u8?t=1798186314"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:21:51+03:00"
+      }
+    ]
+  }
+}

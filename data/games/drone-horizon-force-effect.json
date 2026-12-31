@@ -1,0 +1,51 @@
+{
+  "id": "drone-horizon-force-effect",
+  "title": "Drone Horizon: Force & Effect",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139400/a58d0ce670f4d4e2395ab85e983b8244cf9e56da/header.jpg?t=1798740906",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Симуляторы",
+  "is_free": false,
+  "price_text": "~179 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2026-12-31T21:21:51+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-31",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Релиз игры Drone Horizon: Force & Effect запланирован на 31 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139400/8fc7088f792a7d1e68b9150e404e85bb7b3cfc0d/ss_8fc7088f792a7d1e68b9150e404e85bb7b3cfc0d.1920x1080.jpg?t=1798740906",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139400/32d9a1eb67234b68085a5917c45d507d4e659dc8/ss_32d9a1eb67234b68085a5917c45d507d4e659dc8.1920x1080.jpg?t=1798740906",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139400/5d0414c1315364e7719e8e0d914b0fb9c9086301/ss_5d0414c1315364e7719e8e0d914b0fb9c9086301.1920x1080.jpg?t=1798740906",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139400/1734e42ebf06b5c999e3b999e2d582aa8e3f81a4/ss_1734e42ebf06b5c999e3b999e2d582aa8e3f81a4.1920x1080.jpg?t=1798740906",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139400/c0d7a9b3fa460e677c43a6fc065a9f09660f7a29/ss_c0d7a9b3fa460e677c43a6fc065a9f09660f7a29.1920x1080.jpg?t=1798740906",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139400/996f2cbd7297026246c690607f28395a7e7e6661/ss_996f2cbd7297026246c690607f28395a7e7e6661.1920x1080.jpg?t=1798740906",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5139400/2fd89c55537b904ed980ef711ac89610d1e3738f/ss_2fd89c55537b904ed980ef711ac89610d1e3738f.1920x1080.jpg?t=1798740906"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5139400/850445981/6a3a68155d643ff9e5fbe2aac1b74ee1d0d11404/1796428671/hls_264_master.m3u8?t=1796433113"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:21:51+03:00"
+      }
+    ]
+  }
+}

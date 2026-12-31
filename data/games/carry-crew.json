@@ -1,17 +1,17 @@
 {
   "id": "carry-crew",
   "title": "Carry Crew",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/8cff59bdf1a88c77b277033a801a65f34bd45602/header.jpg?t=1798093415",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/8cff59bdf1a88c77b277033a801a65f34bd45602/header.jpg?t=1798525487",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Приключенческие игры, Казуальные игры, Инди",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~288 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Анонс",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-29T00:19:18+03:00",
+  "updated_at": "2026-12-31T21:21:51+03:00",
   "stages": {
     "Анонс": [
       {
@@ -49,6 +49,37 @@
     "ЗБТ": [],
     "ОБТ": [],
     "Ранний доступ": [],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-29",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра вышла в релиз 29 декабря 2026 года. Доступна скидка 10% в честь запуска.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/3cfadb11ad06447000e4b6af44e7a10fe32ef8f7/ss_3cfadb11ad06447000e4b6af44e7a10fe32ef8f7.1920x1080.jpg?t=1798525487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/902d09e69d9763fe690fec118e5c5b61b3e90d1f/ss_902d09e69d9763fe690fec118e5c5b61b3e90d1f.1920x1080.jpg?t=1798525487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/415a957e8cc101acd66b2e968d6d7505e9af1ed7/ss_415a957e8cc101acd66b2e968d6d7505e9af1ed7.1920x1080.jpg?t=1798525487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/d4f82ca944bd83a235c30d97246fd3787e088fae/ss_d4f82ca944bd83a235c30d97246fd3787e088fae.1920x1080.jpg?t=1798525487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/44ceb90819bd05398c12e0ce824fcf8df95d35b1/ss_44ceb90819bd05398c12e0ce824fcf8df95d35b1.1920x1080.jpg?t=1798525487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/05f7bead93c309f032775272ea04fa1bf6562f4f/ss_05f7bead93c309f032775272ea04fa1bf6562f4f.1920x1080.jpg?t=1798525487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/8b394c4aa8a5786dd99496171ace812db60fcbdd/ss_8b394c4aa8a5786dd99496171ace812db60fcbdd.1920x1080.jpg?t=1798525487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/fbc5734acf16fc62b7674f6bebe81505aa28fe61/ss_fbc5734acf16fc62b7674f6bebe81505aa28fe61.1920x1080.jpg?t=1798525487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/d13e1e76c1986cd0190534b402d6517489fcf500/ss_d13e1e76c1986cd0190534b402d6517489fcf500.1920x1080.jpg?t=1798525487",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603020/a46b75584e6378fd5d13f5095370eb5a060888a6/ss_a46b75584e6378fd5d13f5095370eb5a060888a6.1920x1080.jpg?t=1798525487"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5603020/757488174/deec04d4df34ea9de02cbe735cb219b5611e5f01/1798519434/hls_264_master.m3u8?t=1798525486"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:21:51+03:00"
+      }
+    ]
   }
 }

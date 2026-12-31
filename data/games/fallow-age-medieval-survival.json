@@ -1,0 +1,51 @@
+{
+  "id": "fallow-age-medieval-survival",
+  "title": "Fallow Age: Medieval Survival",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558340/22f91f8caacd19b9ad8534ce6d18d62de9ff727d/header.jpg?t=1798741303",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Инди",
+  "is_free": false,
+  "price_text": "~216 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-31T21:21:51+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-31",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в разработке, выход в Steam запланирован на 31 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558340/7c7d9a67c9a1bc71828b203ebb20d7ae29728243/ss_7c7d9a67c9a1bc71828b203ebb20d7ae29728243.1920x1080.jpg?t=1798741303",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558340/7a3bb2e46511d2463ff52063366639ea300ffa06/ss_7a3bb2e46511d2463ff52063366639ea300ffa06.1920x1080.jpg?t=1798741303",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558340/c8c3c7cc5111d0dcd037537856a0006dccc93bcf/ss_c8c3c7cc5111d0dcd037537856a0006dccc93bcf.1920x1080.jpg?t=1798741303",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558340/f6e4d093a7405cbbd8c2d8f9c46c6d5d97953d6e/ss_f6e4d093a7405cbbd8c2d8f9c46c6d5d97953d6e.1920x1080.jpg?t=1798741303",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558340/8644287e5ac375bb9f24836236eb76ee1fcdc78c/ss_8644287e5ac375bb9f24836236eb76ee1fcdc78c.1920x1080.jpg?t=1798741303",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558340/303fdcdb9617da5f1f7cd99469491548fcad9809/ss_303fdcdb9617da5f1f7cd99469491548fcad9809.1920x1080.jpg?t=1798741303",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558340/1fa4b665754df1498ea38cdf2b8f4cb991f32651/ss_1fa4b665754df1498ea38cdf2b8f4cb991f32651.1920x1080.jpg?t=1798741303"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5558340/255287740/bf07eeb1ca4e23445af246ca1ca6f4cbb0478f1f/1797237161/hls_264_master.m3u8?t=1797239026"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:21:51+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

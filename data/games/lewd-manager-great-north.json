@@ -1,17 +1,17 @@
 {
   "id": "lewd-manager-great-north",
   "title": "Lewd Manager : Great North",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/97b7ce7b35ef7251eb8187481fbac22b5e8a09a0/header.jpg?t=1797039164",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/97b7ce7b35ef7251eb8187481fbac22b5e8a09a0/header.jpg?t=1798495525",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Казуальные игры, Инди, Симуляторы",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~535 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Анонс",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-29T00:19:18+03:00",
+  "updated_at": "2026-12-31T21:21:51+03:00",
   "stages": {
     "Анонс": [
       {
@@ -49,6 +49,37 @@
     "ЗБТ": [],
     "ОБТ": [],
     "Ранний доступ": [],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-29",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Lewd Manager : Great North вышла в релиз на Steam 29 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/23f0a0a7a200eb25b4dc145aa0928e917695d99d/ss_23f0a0a7a200eb25b4dc145aa0928e917695d99d.1920x1080.jpg?t=1798495525",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/c0f82288a6a6438bf062f0fa1de8ce7427656ea8/ss_c0f82288a6a6438bf062f0fa1de8ce7427656ea8.1920x1080.jpg?t=1798495525",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/1be09c6ec01124ff869a343f610720e29172508a/ss_1be09c6ec01124ff869a343f610720e29172508a.1920x1080.jpg?t=1798495525",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/87cea024476865038e136e6bcd59d5cb5882edbb/ss_87cea024476865038e136e6bcd59d5cb5882edbb.1920x1080.jpg?t=1798495525",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/73276b91ee14699a5b045374429fb4138ad9023e/ss_73276b91ee14699a5b045374429fb4138ad9023e.1920x1080.jpg?t=1798495525",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/6b81924ac32ad0eefce57ee3bf1e13286a228b06/ss_6b81924ac32ad0eefce57ee3bf1e13286a228b06.1920x1080.jpg?t=1798495525",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/ca6c30a6aa01346b5831dc8094aa87e90ca55b50/ss_ca6c30a6aa01346b5831dc8094aa87e90ca55b50.1920x1080.jpg?t=1798495525",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/b878c7292ecd6179ea539d57d3de77afff0ba6c3/ss_b878c7292ecd6179ea539d57d3de77afff0ba6c3.1920x1080.jpg?t=1798495525",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/4627a527e805c00518f06db9cdad92ad58515f59/ss_4627a527e805c00518f06db9cdad92ad58515f59.1920x1080.jpg?t=1798495525",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733780/41b13b1285b967bb5a55b8a5e1eb83db49a222d1/ss_41b13b1285b967bb5a55b8a5e1eb83db49a222d1.1920x1080.jpg?t=1798495525"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5733780/1323084226/9ac2343c0c0e2477f6c4a4687b5febfd012f2a53/1795803279/hls_264_master.m3u8?t=1796916813"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:21:51+03:00"
+      }
+    ]
   }
 }

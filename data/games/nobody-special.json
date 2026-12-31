@@ -1,0 +1,51 @@
+{
+  "id": "nobody-special",
+  "title": "Nobody Special",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533820/c7810322b9107c72fc83320785c6fc00bddd0cd7/header.jpg?t=1797692441",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Приключенческие игры, Инди, Ролевые игры",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2026-12-31T21:21:51+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в разработке, статус в Steam — 'Скоро выйдет'. Это ролевая игра с элементами выживания в условиях эпидемии.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533820/d2fc9c6ec6945d88022329adb8ad0f6b37e56ae5/ss_d2fc9c6ec6945d88022329adb8ad0f6b37e56ae5.1920x1080.jpg?t=1797692441",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533820/f5f6f7898b6004a91b0ac83f7083a7c349c7143b/ss_f5f6f7898b6004a91b0ac83f7083a7c349c7143b.1920x1080.jpg?t=1797692441",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533820/ceb1e88b0baecee176d6d3cd50c8507b99d6bba6/ss_ceb1e88b0baecee176d6d3cd50c8507b99d6bba6.1920x1080.jpg?t=1797692441",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533820/61a0bd9ee88b7d1ece789a60b0f3b8b677dd5115/ss_61a0bd9ee88b7d1ece789a60b0f3b8b677dd5115.1920x1080.jpg?t=1797692441",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533820/d0633b4b62a068f6d7929f625e30e7d305f4d394/ss_d0633b4b62a068f6d7929f625e30e7d305f4d394.1920x1080.jpg?t=1797692441",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533820/fd26a33edcfee1ae32000abfeacb66b4d7681180/ss_fd26a33edcfee1ae32000abfeacb66b4d7681180.1920x1080.jpg?t=1797692441",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533820/6e9dd9f5f3182472f669992a1ff6b00ff1ca0da3/ss_6e9dd9f5f3182472f669992a1ff6b00ff1ca0da3.1920x1080.jpg?t=1797692441"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5533820/298631962/4d2990a9e35cdd559e59ade5abb5f8790513a7af/1797691941/hls_264_master.m3u8?t=1797692430"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:21:51+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

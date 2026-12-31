@@ -1,7 +1,7 @@
 {
   "id": "capy-of-gods",
   "title": "Capy of Gods",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/0ee71e1597d3efd4ba4ec71b4d7318c6fc3b69b7/header_alt_assets_0.jpg?t=1798566737",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/0ee71e1597d3efd4ba4ec71b4d7318c6fc3b69b7/header_alt_assets_0.jpg?t=1798572672",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Экшены, Приключенческие игры, Казуальные игры",
@@ -9,9 +9,9 @@
   "price_text": "~144 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Ранний доступ",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-29T21:29:18+03:00",
+  "updated_at": "2026-12-31T21:21:51+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -50,6 +50,37 @@
         "parsed_at": "2026-12-29T21:29:18+03:00"
       }
     ],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-29",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "Прогресс сохраняется при переходе к версии 1.0",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра вышла из раннего доступа в версию 1.0. Добавлены онлайн-кооператив до 4 игроков, бесконечный режим и новый контент.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/d95d8ffd5cb8ac9421aa13202a917da09e56f4e7/ss_d95d8ffd5cb8ac9421aa13202a917da09e56f4e7.1920x1080.jpg?t=1798572672",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/953bec76bdd8da6d4a3e5e22542de294af9fb338/ss_953bec76bdd8da6d4a3e5e22542de294af9fb338.1920x1080.jpg?t=1798572672",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/db26effb2fb4cc647940f1cb0cf237ba61460a6d/ss_db26effb2fb4cc647940f1cb0cf237ba61460a6d.1920x1080.jpg?t=1798572672",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/2a80eeb6085de2bd642435859ed0d6cc0a1eef44/ss_2a80eeb6085de2bd642435859ed0d6cc0a1eef44.1920x1080.jpg?t=1798572672",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/7f867400fadf4966ed5aa406ae127ec9708f3664/ss_7f867400fadf4966ed5aa406ae127ec9708f3664.1920x1080.jpg?t=1798572672",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/1e48ebadec0a6f0a535ef508a9b26f113c505ba2/ss_1e48ebadec0a6f0a535ef508a9b26f113c505ba2.1920x1080.jpg?t=1798572672",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/8c3b1dbd9cb73be310358d21ab2abc8beef558fb/ss_8c3b1dbd9cb73be310358d21ab2abc8beef558fb.1920x1080.jpg?t=1798572672",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/b40d68d18173de8faffb5fcef61b3c445e5a79cb/ss_b40d68d18173de8faffb5fcef61b3c445e5a79cb.1920x1080.jpg?t=1798572672",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/9512cd6f9c9399ee485c52eaf51b460b2f267c18/ss_9512cd6f9c9399ee485c52eaf51b460b2f267c18.1920x1080.jpg?t=1798572672",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/9dee076b5a8647977ef33214fc33671e22773dbc/ss_9dee076b5a8647977ef33214fc33671e22773dbc.1920x1080.jpg?t=1798572672"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/4955600/1824242943/b4285f5300191dea1c3374b091a719327e54eb32/1798245330/hls_264_master.m3u8?t=1798572667"
+          ]
+        },
+        "parsed_at": "2026-12-31T21:21:51+03:00"
+      }
+    ]
   }
 }
