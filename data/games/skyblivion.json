@@ -1,0 +1,43 @@
+{
+  "id": "skyblivion",
+  "title": "Skyblivion",
+  "cover_url": "https://images.stopgame.ru/news/2027/01/01/hciIhnS5.jpg",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "ПК-игра",
+  "is_free": false,
+  "price_text": "",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2027-01-01T21:41:41+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "StopGame.ru",
+        "date_start": "2025-03-20",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Авторы глобальной модификации Skyblivion объявили точную дату выхода игры, которая состоится 20 марта, и опубликовали новый видеодневник.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://images.stopgame.ru/news/2027/01/01/hciIhnS5.jpg"
+          ],
+          "videos": []
+        },
+        "parsed_at": "2027-01-01T21:41:41+03:00"
+      }
+    ]
+  }
+}

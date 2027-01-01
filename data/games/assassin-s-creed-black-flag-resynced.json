@@ -1,0 +1,41 @@
+{
+  "id": "assassin-s-creed-black-flag-resynced",
+  "title": "Assassin’s Creed Black Flag Resynced",
+  "cover_url": "",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "ПК-игра",
+  "is_free": false,
+  "price_text": "",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2027-01-01T21:41:41+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "GoHa.ru",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Ubisoft подвела статистические итоги 2026 года для игры Assassin’s Creed Black Flag Resynced, отражающие достижения сообщества с момента релиза.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [],
+          "videos": []
+        },
+        "parsed_at": "2027-01-01T21:41:41+03:00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "anima-playdex",
+  "title": "Anima PlayDEX",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/dde0457c15678208c6943569b686c09cddee9eee/header.jpg?t=1798664929",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Казуальные игры, Инди",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Анонс",
+  "has_conflict": false,
+  "updated_at": "2027-01-01T21:41:41+03:00",
+  "stages": {
+    "Анонс": [
+      {
+        "source": "Steam",
+        "date_start": "2027-01-01",
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в разработке, выход в Steam запланирован на 1 января 2027 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/2ba15ff64ec06e767517fb5933bf8960541be23b/ss_2ba15ff64ec06e767517fb5933bf8960541be23b.1920x1080.jpg?t=1798664929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/e37275a5fd43c7a51a793cd150ddc143b7ea9b24/ss_e37275a5fd43c7a51a793cd150ddc143b7ea9b24.1920x1080.jpg?t=1798664929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/e0ecd207876f2c01be4902b23e49cafd14b16f32/ss_e0ecd207876f2c01be4902b23e49cafd14b16f32.1920x1080.jpg?t=1798664929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/a3be2e229a096bb18884f958d5a3cbdf0f60a076/ss_a3be2e229a096bb18884f958d5a3cbdf0f60a076.1920x1080.jpg?t=1798664929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/265c5a88343e4543f42b36d9819a85e4d2c67a99/ss_265c5a88343e4543f42b36d9819a85e4d2c67a99.1920x1080.jpg?t=1798664929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/2180f205da3a70164649312704fb361551406aeb/ss_2180f205da3a70164649312704fb361551406aeb.1920x1080.jpg?t=1798664929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/1a7650d7760db0b1ee8e1ce65b426c5284e5ae9c/ss_1a7650d7760db0b1ee8e1ce65b426c5284e5ae9c.1920x1080.jpg?t=1798664929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/a5e007a8eeaeebdc7d881924e5172d587f69b392/ss_a5e007a8eeaeebdc7d881924e5172d587f69b392.1920x1080.jpg?t=1798664929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/e80136ccfbb4000b4c7d481cd093a83784161142/ss_e80136ccfbb4000b4c7d481cd093a83784161142.1920x1080.jpg?t=1798664929",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/4582b4da69c3e89d0860987d3a281260dd4ad436/ss_4582b4da69c3e89d0860987d3a281260dd4ad436.1920x1080.jpg?t=1798664929"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5190360/806475778/cf66e76ef49ebcbd149b8a58fcbd2168ae1372cc/1798569955/hls_264_master.m3u8?t=1798572083",
+            "https://video.akamai.steamstatic.com/store_trailers/5190360/643001254/66cab1c19d2399c6f1884bd958ddbe985b9399da/1798570945/hls_264_master.m3u8?t=1798572085"
+          ]
+        },
+        "parsed_at": "2027-01-01T21:41:41+03:00"
+      }
+    ],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": []
+  }
+}

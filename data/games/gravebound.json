@@ -1,0 +1,51 @@
+{
+  "id": "gravebound",
+  "title": "Gravebound",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614170/b448278a59ab1b12677c154ddaf2a42f37cc19d8/header.jpg?t=1795932467",
+  "store": "ПК-клиент",
+  "ru_localization": true,
+  "genre": "Ролевые игры",
+  "is_free": false,
+  "price_text": "Скоро",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2027-01-01T21:41:41+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "GoHa.ru",
+        "date_start": null,
+        "date_end": null,
+        "region": "Не указан",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Gravebound официально покинула ранний доступ и добралась до версии 1.0. Разработчики планируют продолжить развитие проекта.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614170/549e061ac94a01bda738bc47d4105871dfe7244a/ss_549e061ac94a01bda738bc47d4105871dfe7244a.1920x1080.jpg?t=1795932467",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614170/eaf424c2f3cd1d3a1c9d3d8d667b0de83db087bc/ss_eaf424c2f3cd1d3a1c9d3d8d667b0de83db087bc.1920x1080.jpg?t=1795932467",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614170/2f9c1be77ce652a7f38f33fc1416512f8192f0c0/ss_2f9c1be77ce652a7f38f33fc1416512f8192f0c0.1920x1080.jpg?t=1795932467",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614170/438fca02b21ceb0ebcf86a83d8161aeabfec58e7/ss_438fca02b21ceb0ebcf86a83d8161aeabfec58e7.1920x1080.jpg?t=1795932467",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614170/7b9abc87325696acc5740412177cf7daf5e7599e/ss_7b9abc87325696acc5740412177cf7daf5e7599e.1920x1080.jpg?t=1795932467",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614170/c371c8d7263ff306a85091f66817fbe6d7fbac6f/ss_c371c8d7263ff306a85091f66817fbe6d7fbac6f.1920x1080.jpg?t=1795932467",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614170/a83f284ec1c732889c9edced47c0a569f3768917/ss_a83f284ec1c732889c9edced47c0a569f3768917.1920x1080.jpg?t=1795932467"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5614170/1454635860/51e565921d2b1f1a848eb6a0edaea2c8bb6422cd/1795932042/hls_264_master.m3u8?t=1795932466"
+          ]
+        },
+        "parsed_at": "2027-01-01T21:41:41+03:00"
+      }
+    ]
+  }
+}
