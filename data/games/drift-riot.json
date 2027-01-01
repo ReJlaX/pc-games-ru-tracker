@@ -1,17 +1,17 @@
 {
   "id": "drift-riot",
   "title": "Drift Riot",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/600907ec440a6329d5d55b28aa6fec18118922b5/header.jpg?t=1798558671",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/0d54c7657578e291945e2ccc6ef67ffa43586454/header.jpg?t=1798648764",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Гонки",
   "is_free": false,
-  "price_text": "~462 руб.",
+  "price_text": "~690 руб.",
   "beta_how_to": "",
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-29T21:50:14+03:00",
+  "updated_at": "2027-01-01T21:58:09+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -28,23 +28,23 @@
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра находится в стадии релиза, активно получает обновления с визуальными улучшениями и новыми игровыми механиками.",
+        "summary": "Игра уже вышла (доступна в Steam), регулярно получает крупные обновления с визуальными переработками, новыми трассами и улучшением ИИ.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/1054f6bce82861c1b026d5e190facfea6c33f99a/ss_1054f6bce82861c1b026d5e190facfea6c33f99a.1920x1080.jpg?t=1798558671",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/ff4f58a0272190d03a186e0a64d987bd28bfc7e3/ss_ff4f58a0272190d03a186e0a64d987bd28bfc7e3.1920x1080.jpg?t=1798558671",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/3d538e91a4797fd832f3a8b4eb6823897c23a064/ss_3d538e91a4797fd832f3a8b4eb6823897c23a064.1920x1080.jpg?t=1798558671",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/51e1c91d3dfa94dc41510e26fabeb16dcae052f8/ss_51e1c91d3dfa94dc41510e26fabeb16dcae052f8.1920x1080.jpg?t=1798558671",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/f43ac6f06efa2b1bd83fb222a5011c24434bfb05/ss_f43ac6f06efa2b1bd83fb222a5011c24434bfb05.1920x1080.jpg?t=1798558671",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/130f3feccd2765ba00b0e2c917021e8a39df2287/ss_130f3feccd2765ba00b0e2c917021e8a39df2287.1920x1080.jpg?t=1798558671",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/741b9f839210635832033b8bf948525a8f55939e/ss_741b9f839210635832033b8bf948525a8f55939e.1920x1080.jpg?t=1798558671"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/1054f6bce82861c1b026d5e190facfea6c33f99a/ss_1054f6bce82861c1b026d5e190facfea6c33f99a.1920x1080.jpg?t=1798648764",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/ff4f58a0272190d03a186e0a64d987bd28bfc7e3/ss_ff4f58a0272190d03a186e0a64d987bd28bfc7e3.1920x1080.jpg?t=1798648764",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/3d538e91a4797fd832f3a8b4eb6823897c23a064/ss_3d538e91a4797fd832f3a8b4eb6823897c23a064.1920x1080.jpg?t=1798648764",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/51e1c91d3dfa94dc41510e26fabeb16dcae052f8/ss_51e1c91d3dfa94dc41510e26fabeb16dcae052f8.1920x1080.jpg?t=1798648764",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/f43ac6f06efa2b1bd83fb222a5011c24434bfb05/ss_f43ac6f06efa2b1bd83fb222a5011c24434bfb05.1920x1080.jpg?t=1798648764",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/130f3feccd2765ba00b0e2c917021e8a39df2287/ss_130f3feccd2765ba00b0e2c917021e8a39df2287.1920x1080.jpg?t=1798648764",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/741b9f839210635832033b8bf948525a8f55939e/ss_741b9f839210635832033b8bf948525a8f55939e.1920x1080.jpg?t=1798648764"
           ],
           "videos": [
             "https://video.akamai.steamstatic.com/store_trailers/5300330/1796301763/22c7f0d667c08f8a0e35dd5fd70dd5c0cb38f095/1798556306/hls_264_master.m3u8?t=1798557126"
           ]
         },
-        "parsed_at": "2026-12-29T21:50:14+03:00"
+        "parsed_at": "2027-01-01T21:58:09+03:00"
       }
     ]
   }

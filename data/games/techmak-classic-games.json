@@ -1,7 +1,7 @@
 {
   "id": "techmak-classic-games",
   "title": "Techmak Classic Games",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/e73584b0d81c5d366917d196caaabd52968c0601/header.jpg?t=1798283487",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/e73584b0d81c5d366917d196caaabd52968c0601/header.jpg?t=1798819902",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Казуальные игры, Инди, Стратегии",
@@ -11,7 +11,7 @@
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-26T19:51:47+03:00",
+  "updated_at": "2027-01-01T21:58:09+03:00",
   "stages": {
     "Анонс": [
       {
@@ -59,25 +59,28 @@
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Коллекция классических игр (шахматы, бильярд, нарды и др.) с поддержкой игры против ботов и онлайн в Steam.",
+        "summary": "Игра вышла в Steam 24 декабря 2026 года и включает набор из 10 классических настольных и карточных игр с возможностью игры против ботов или по сети.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/c429ad1481b8b40abbac71a55c1eb8ee91c00e5b/ss_c429ad1481b8b40abbac71a55c1eb8ee91c00e5b.1920x1080.jpg?t=1798283487",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/1635f3580a6c80577b48bcbe16042eccd767d499/ss_1635f3580a6c80577b48bcbe16042eccd767d499.1920x1080.jpg?t=1798283487",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/bfb55775b668cd6f5482b2b05fb12b39429efd87/ss_bfb55775b668cd6f5482b2b05fb12b39429efd87.1920x1080.jpg?t=1798283487",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/96836d56751bfe13835be6f2d2cc9217208c44e2/ss_96836d56751bfe13835be6f2d2cc9217208c44e2.1920x1080.jpg?t=1798283487",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/cbaf581ca65ebacb8e08ddb2d49aee05b8f3e666/ss_cbaf581ca65ebacb8e08ddb2d49aee05b8f3e666.1920x1080.jpg?t=1798283487",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/788cc079e646611916a6104111e498a2e953f2b1/ss_788cc079e646611916a6104111e498a2e953f2b1.1920x1080.jpg?t=1798283487",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/245a75da8435de9e0304a3a746656646024ef9cc/ss_245a75da8435de9e0304a3a746656646024ef9cc.1920x1080.jpg?t=1798283487",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/40cda08df40a3cf1648c3d0f4c62806466fa1b89/ss_40cda08df40a3cf1648c3d0f4c62806466fa1b89.1920x1080.jpg?t=1798283487",
-            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/ae4471c20ddf2aeb70a6bffef0e8ffdacb081e4a/ss_ae4471c20ddf2aeb70a6bffef0e8ffdacb081e4a.1920x1080.jpg?t=1798283487"
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/1fcf3b98db1e46355d03bc7d4a037bab0a2742ed/ss_1fcf3b98db1e46355d03bc7d4a037bab0a2742ed.1920x1080.jpg?t=1798819902",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/f06676cdf38b408d6b31fdbe82b084937e4f0906/ss_f06676cdf38b408d6b31fdbe82b084937e4f0906.1920x1080.jpg?t=1798819902",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/0134463b176cdaca4dd494e8e66f4ffe9603b16a/ss_0134463b176cdaca4dd494e8e66f4ffe9603b16a.1920x1080.jpg?t=1798819902",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/2ef8fe0426bd951f179c271cd2b124909d5798c6/ss_2ef8fe0426bd951f179c271cd2b124909d5798c6.1920x1080.jpg?t=1798819902",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/e4ef6985c6c5662a6b26b467e3f96c07aed4eb43/ss_e4ef6985c6c5662a6b26b467e3f96c07aed4eb43.1920x1080.jpg?t=1798819902",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/306c150bcaeb7690d663ffe82630bf7d5d189ef5/ss_306c150bcaeb7690d663ffe82630bf7d5d189ef5.1920x1080.jpg?t=1798819902",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/56354c9e02e43f6db59e9cc5a0777ae2d6a37fb4/ss_56354c9e02e43f6db59e9cc5a0777ae2d6a37fb4.1920x1080.jpg?t=1798819902",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/d74e106dac584965b78e263ee416606e4cf89f13/ss_d74e106dac584965b78e263ee416606e4cf89f13.1920x1080.jpg?t=1798819902",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/4e6ccac71920c79fcef3f2d6b331d9dc94c4e95f/ss_4e6ccac71920c79fcef3f2d6b331d9dc94c4e95f.1920x1080.jpg?t=1798819902"
           ],
           "videos": [
-            "https://video.akamai.steamstatic.com/store_trailers/5707090/1226274659/9d54b3d286cfc9b2a5261eafca3d40f354bdafd7/1798283101/hls_264_master.m3u8?t=1798283485"
+            "https://video.akamai.steamstatic.com/store_trailers/5707090/1428616208/b328a43ee4eb7e1bb885e427af1f88df66d37815/1798378293/hls_264_master.m3u8?t=1798378855",
+            "https://video.akamai.steamstatic.com/store_trailers/5707090/1432811299/d523cf4857c4f1dd145da55a2a3a1b3557c38bcd/1798803990/hls_264_master.m3u8?t=1798806735",
+            "https://video.akamai.steamstatic.com/store_trailers/5707090/262621775/1653aada202d3b53693b6453a4e5028257c5a090/1798804530/hls_264_master.m3u8?t=1798806145",
+            "https://video.akamai.steamstatic.com/store_trailers/5707090/478259762/0af233df4d270cce33e6d4f838e04ddf30c6517e/1798804500/hls_264_master.m3u8?t=1798806732"
           ]
         },
-        "parsed_at": "2026-12-26T19:51:47+03:00"
+        "parsed_at": "2027-01-01T21:58:09+03:00"
       }
     ]
   }

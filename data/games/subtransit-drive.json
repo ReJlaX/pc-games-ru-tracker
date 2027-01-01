@@ -6,12 +6,12 @@
   "ru_localization": true,
   "genre": "Инди, Симуляторы",
   "is_free": false,
-  "price_text": "~1349 руб.",
+  "price_text": "~1499 руб.",
   "beta_how_to": "",
   "beta_url": "",
   "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-26T19:45:41+03:00",
+  "updated_at": "2027-01-01T21:58:09+03:00",
   "stages": {
     "Анонс": [],
     "Альфа": [],
@@ -21,14 +21,14 @@
     "Релиз": [
       {
         "source": "Steam",
-        "date_start": "2026-12-22",
+        "date_start": "2026-12-31",
         "date_end": null,
         "region": "Глобальный с РФ",
         "access_type": "не указано",
         "wipe_info": "нет данных",
         "beta_how_to": "",
         "beta_url": "",
-        "summary": "Игра Subtransit Drive вышла 22 декабря 2026 года в Steam с поддержкой кроссплатформенного мультиплеера и кросс-прогрессии между ПК и мобильными устройствами.",
+        "summary": "Состоялся релиз реалистичного симулятора метро Subtransit Drive на ПК и мобильных устройствах. Авторы планируют добавлять новые линии бесплатно без выпуска в виде платны DLC.",
         "confidence": "confirmed",
         "media": {
           "screenshots": [
@@ -48,7 +48,7 @@
             "https://video.akamai.steamstatic.com/store_trailers/720830/1817032297/953083a6ed5873641751252bb8197c63ebd84621/1794248360/hls_264_master.m3u8?t=1794249701"
           ]
         },
-        "parsed_at": "2026-12-26T19:45:41+03:00"
+        "parsed_at": "2027-01-01T21:58:09+03:00"
       }
     ]
   }
