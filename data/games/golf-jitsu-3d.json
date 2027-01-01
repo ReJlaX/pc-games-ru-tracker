@@ -1,17 +1,17 @@
 {
   "id": "golf-jitsu-3d",
   "title": "Golf-Jitsu 3D",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702340/46e02f0f254ed079504ccaf61089527ab0df89a1/header.jpg?t=1798225676",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702340/46e02f0f254ed079504ccaf61089527ab0df89a1/header.jpg?t=1798745891",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Экшены, Спорт",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~445 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Анонс",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-26T19:45:41+03:00",
+  "updated_at": "2027-01-01T21:51:47+03:00",
   "stages": {
     "Анонс": [
       {
@@ -45,6 +45,33 @@
     "ЗБТ": [],
     "ОБТ": [],
     "Ранний доступ": [],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-31",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Golf-Jitsu 3D запланирована к выходу 31 декабря 2026 года в Steam.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702340/651c02481f66280bfe6027c20e82e2f5dbbf7046/ss_651c02481f66280bfe6027c20e82e2f5dbbf7046.1920x1080.jpg?t=1798745891",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702340/7f503246871ba568d0f2cac650b3ee2756dd9f29/ss_7f503246871ba568d0f2cac650b3ee2756dd9f29.1920x1080.jpg?t=1798745891",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702340/fa9ccc43b5eb053ee77788c9cdc32c8083e808f4/ss_fa9ccc43b5eb053ee77788c9cdc32c8083e808f4.1920x1080.jpg?t=1798745891",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702340/502509dca6536bf2c54cb1f3f4bef551c0af708c/ss_502509dca6536bf2c54cb1f3f4bef551c0af708c.1920x1080.jpg?t=1798745891",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702340/788c8ef725ccaa84e4da379791bd4e7ce4c94a6e/ss_788c8ef725ccaa84e4da379791bd4e7ce4c94a6e.1920x1080.jpg?t=1798745891"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5702340/1016767792/bf5f0a90551666da94f83a40cb8f22fa2a920a6b/1798744258/hls_264_master.m3u8?t=1798745755",
+            "https://video.akamai.steamstatic.com/store_trailers/5702340/1432688293/41ccc7c1c6ce4a3562dcd0b20077552439ebae9b/1798744198/hls_264_master.m3u8?t=1798745760"
+          ]
+        },
+        "parsed_at": "2027-01-01T21:51:47+03:00"
+      }
+    ]
   }
 }

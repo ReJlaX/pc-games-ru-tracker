@@ -1,0 +1,54 @@
+{
+  "id": "catnip-wars-2-empires",
+  "title": "Catnip Wars 2: Empires",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484370/4471c450f62981224b1907b034ffd009f70705aa/header.jpg?t=1798814418",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Инди, Многопользовательские игры, Симуляторы",
+  "is_free": false,
+  "price_text": "~534 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2027-01-01T21:51:47+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": null,
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "открытый",
+        "wipe_info": "Официальный сервер был вайпнут 1 января 2027 года, игроки начинают заново в новой галактике.",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится в релизе, добавлена поддержка 13 языков включая русский, а также проведен вайп официального сервера с бонусами для основателей.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484370/9904414b09cc594a22f3e202f0630675abba4107/ss_9904414b09cc594a22f3e202f0630675abba4107.1920x1080.jpg?t=1798814418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484370/43e2948d34e46028d07870e277bd6669fe93200b/ss_43e2948d34e46028d07870e277bd6669fe93200b.1920x1080.jpg?t=1798814418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484370/687bdb12e78e97aeb76333149ac46b0b94d34f7a/ss_687bdb12e78e97aeb76333149ac46b0b94d34f7a.1920x1080.jpg?t=1798814418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484370/8a23f79f265b08ee4946a16b5f00b79201ade339/ss_8a23f79f265b08ee4946a16b5f00b79201ade339.1920x1080.jpg?t=1798814418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484370/455576c27589b469c9337ae87643a13aebf9f4f4/ss_455576c27589b469c9337ae87643a13aebf9f4f4.1920x1080.jpg?t=1798814418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484370/a0235bacaac34244137e543edd7970972229c584/ss_a0235bacaac34244137e543edd7970972229c584.1920x1080.jpg?t=1798814418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484370/42f8fb0112f4ef2aef474672d49fc6c68adb27a2/ss_42f8fb0112f4ef2aef474672d49fc6c68adb27a2.1920x1080.jpg?t=1798814418",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484370/70c8840809c42c425d6cbac4b9380661e615d1e6/ss_70c8840809c42c425d6cbac4b9380661e615d1e6.1920x1080.jpg?t=1798814418"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5484370/918953370/f4d21545d745783b6551f21d0d8622d9b70e0484/1797432195/hls_264_master.m3u8?t=1797953232",
+            "https://video.akamai.steamstatic.com/store_trailers/5484370/830259128/43202149d40296613400329524a802b73313104d/1796407551/hls_264_master.m3u8?t=1796419641",
+            "https://video.akamai.steamstatic.com/store_trailers/5484370/101876200/fcde62aacbe504496ed6bf66590a43b1d8ff4e72/1797813833/hls_264_master.m3u8?t=1797860044"
+          ]
+        },
+        "parsed_at": "2027-01-01T21:51:47+03:00"
+      }
+    ]
+  }
+}

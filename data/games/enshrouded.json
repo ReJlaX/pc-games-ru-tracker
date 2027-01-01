@@ -1,0 +1,55 @@
+{
+  "id": "enshrouded",
+  "title": "Enshrouded",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+  "store": "Steam",
+  "ru_localization": true,
+  "genre": "Экшены, Приключенческие игры, Инди",
+  "is_free": false,
+  "price_text": "~1279 руб.",
+  "beta_how_to": "",
+  "beta_url": "",
+  "current_stage": "Релиз",
+  "has_conflict": false,
+  "updated_at": "2027-01-01T21:51:47+03:00",
+  "stages": {
+    "Анонс": [],
+    "Альфа": [],
+    "ЗБТ": [],
+    "ОБТ": [],
+    "Ранний доступ": [],
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": null,
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра находится на стадии релиза, выходят регулярные хотфиксы и контентные обновления.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/09a1e99c47ba7ffb2413c4708a9f5fbef1397652/ss_09a1e99c47ba7ffb2413c4708a9f5fbef1397652.1920x1080.jpg?t=1797346238",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/5d3de290f5b9fc2b850260c73483e15f501087f7/ss_5d3de290f5b9fc2b850260c73483e15f501087f7.1920x1080.jpg?t=1797346238",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/962286f68343e1d42d6868079b617b7e7e384fca/ss_962286f68343e1d42d6868079b617b7e7e384fca.1920x1080.jpg?t=1797346238",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/507e6719722e1094417e953a1274110deecc3397/ss_507e6719722e1094417e953a1274110deecc3397.1920x1080.jpg?t=1797346238",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/f214fd4869c74e1f99c18b03f771e9c624814188/ss_f214fd4869c74e1f99c18b03f771e9c624814188.1920x1080.jpg?t=1797346238",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/c591ae8cfbb033f7930eb22d1482691da648d324/ss_c591ae8cfbb033f7930eb22d1482691da648d324.1920x1080.jpg?t=1797346238",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/a16f05bbcc2467059221fcf1ba7fbe70c1950947/ss_a16f05bbcc2467059221fcf1ba7fbe70c1950947.1920x1080.jpg?t=1797346238",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/8426d7278bd4b2a4af2d2c5bee0f5fbf854581d8/ss_8426d7278bd4b2a4af2d2c5bee0f5fbf854581d8.1920x1080.jpg?t=1797346238",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/cf69c3a0ee24e51c590876bbde271fbd73353b93/ss_cf69c3a0ee24e51c590876bbde271fbd73353b93.1920x1080.jpg?t=1797346238",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/7456a0a06f554c4e9a9855e4a2e45f9fb2978afd/ss_7456a0a06f554c4e9a9855e4a2e45f9fb2978afd.1920x1080.jpg?t=1797346238"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/1203620/857842467/c7f915630fec65980651e009266b02acdbeb060f/1791996968/hls_264_master.m3u8?t=1792000003",
+            "https://video.akamai.steamstatic.com/store_trailers/1203620/1245750690/ff0d3eb6a271e14df7fdc0ba47a748b152f56981/1762762821/hls_264_master.m3u8?t=1762780500"
+          ]
+        },
+        "parsed_at": "2027-01-01T21:51:47+03:00"
+      }
+    ]
+  }
+}

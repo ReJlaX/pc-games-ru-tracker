@@ -1,17 +1,17 @@
 {
   "id": "sacred-details",
   "title": "Sacred Details",
-  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/0fe375aa0146dbdb346e091deb0c8f389b894abb/header.jpg?t=1797964928",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/0fe375aa0146dbdb346e091deb0c8f389b894abb/header.jpg?t=1798552360",
   "store": "Steam",
   "ru_localization": true,
   "genre": "Приключенческие игры, Казуальные игры, Инди",
   "is_free": false,
-  "price_text": "Скоро",
+  "price_text": "~130 руб.",
   "beta_how_to": "",
   "beta_url": "",
-  "current_stage": "Анонс",
+  "current_stage": "Релиз",
   "has_conflict": false,
-  "updated_at": "2026-12-24T20:44:34+03:00",
+  "updated_at": "2027-01-01T21:51:47+03:00",
   "stages": {
     "Анонс": [
       {
@@ -45,6 +45,33 @@
     "ЗБТ": [],
     "ОБТ": [],
     "Ранний доступ": [],
-    "Релиз": []
+    "Релиз": [
+      {
+        "source": "Steam",
+        "date_start": "2026-12-29",
+        "date_end": null,
+        "region": "Глобальный с РФ",
+        "access_type": "не указано",
+        "wipe_info": "нет данных",
+        "beta_how_to": "",
+        "beta_url": "",
+        "summary": "Игра Sacred Details представляет собой 2D-головоломку в жанре поиска скрытых предметов. Релиз в Steam запланирован на 29 декабря 2026 года.",
+        "confidence": "confirmed",
+        "media": {
+          "screenshots": [
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/630462535d2fd776e57d356be3cf85fa1f41f473/ss_630462535d2fd776e57d356be3cf85fa1f41f473.1920x1080.jpg?t=1798552360",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/c69b7f5db869425cf96b4981214a27962b185da1/ss_c69b7f5db869425cf96b4981214a27962b185da1.1920x1080.jpg?t=1798552360",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/ddf70cc69ebff748a950238da4ee094ea24ef3d6/ss_ddf70cc69ebff748a950238da4ee094ea24ef3d6.1920x1080.jpg?t=1798552360",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/639f8ec199729c3f8578227866d0958812cc7494/ss_639f8ec199729c3f8578227866d0958812cc7494.1920x1080.jpg?t=1798552360",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/199177595a2ba915a27974a6b1e9f804f90b5e31/ss_199177595a2ba915a27974a6b1e9f804f90b5e31.1920x1080.jpg?t=1798552360",
+            "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551370/c442c3be6bed3fe388d84aa83e08e56189bc8c50/ss_c442c3be6bed3fe388d84aa83e08e56189bc8c50.1920x1080.jpg?t=1798552360"
+          ],
+          "videos": [
+            "https://video.akamai.steamstatic.com/store_trailers/5551370/634388721/dc4cb8558ba744b141c0c66857bdec58144916f2/1795635037/hls_264_master.m3u8?t=1797107911"
+          ]
+        },
+        "parsed_at": "2027-01-01T21:51:47+03:00"
+      }
+    ]
   }
 }
